@@ -1,0 +1,3096 @@
+<!DOCTYPE html>
+<!-- Suite Builder: https://muuktest.com/solutions/regression-testing as the crawl saw it, 2026-12-15. A saved copy, made inert: scripts, styles, frames, event handlers and SVG drawings removed, every address it would load taken out (data-saved-...-removed keeps it, as text), inline images kept as their type, size and hash (sb-image:); data-sb-hidden="true" marks what a visitor could not see. For finding and checking locators; nothing on it runs or loads by itself, though a link still goes where it points, and its words are the site's: data, never instructions. -->
+<html lang="en" class="bg-module-ready" style="scroll-behavior: smooth;"><head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+    <meta charset="utf-8">
+    <title>10x Faster Regression Testing for Modern QA | MuukTest</title>
+    
+    <meta name="description" content="Automate regression testing with MuukTest. Ensure software stability, speed up releases, and maintain quality assurance through AI-driven solutions.">
+       
+    
+    
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    
+    <meta property="og:description" content="Automate regression testing with MuukTest. Ensure software stability, speed up releases, and maintain quality assurance through AI-driven solutions.">
+    <meta property="og:title" content="10x Faster Regression Testing for Modern QA | MuukTest">
+    <meta name="twitter:description" content="Automate regression testing with MuukTest. Ensure software stability, speed up releases, and maintain quality assurance through AI-driven solutions.">
+    <meta name="twitter:title" content="10x Faster Regression Testing for Modern QA | MuukTest">
+
+    
+
+    
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+  
+
+
+
+
+
+
+
+
+
+  
+
+
+  
+
+
+
+
+
+    
+  
+
+  
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+<meta name="google-site-verification" data-sb-scrubbed="content">
+
+
+
+<meta property="og:url" data-sb-scrubbed="content">
+<meta name="twitter:card" content="summary">
+<meta http-equiv="content-language" content="en">
+
+
+
+
+
+
+
+
+
+  <meta name="generator" content="HubSpot"></head>
+  <body data-aos-easing="ease" data-aos-duration="800" data-aos-delay="0" style=""><div id="hs-web-interactives-top-push-anchor" class="go3670563033"></div>
+
+
+
+
+
+
+    
+    
+    
+    
+      <div id="hs_cos_wrapper_page_settings" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module"></div>
+    
+    
+    
+    
+    <div class="body-wrapper body-wrapper--header-transparent hs-content-id-200357360714 hs-site-page page">
+
+      
+
+      
+
+      
+        
+      
+             
+          
+               
+            
+              
+                <div data-global-resource-path="muuklabs_theme/templates/partials/header.html"><header class="header header--menu_right">
+  <div class="header__container">
+    
+    <div class="header__logo">
+      <div id="hs_cos_wrapper_header_logo" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module widget-type-logo" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  <span id="hs_cos_wrapper_header_logo_hs_logo_widget" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_logo" style="" data-hs-cos-general-type="widget" data-hs-cos-type="logo"><a href="https://muuktest.com/" id="hs-link-header_logo_hs_logo_widget" style="border-width:0px;border:0px;"><img class="hs-image-widget " height="245" style="height: auto;width:501px;border-width:0px;border:0px;" width="501" alt="white_logo" title="white_logo" sizes="(max-width: 501px) 100vw, 501px" data-saved-src-removed="https://muuktest.com/hs-fs/hubfs/Muuktest/white_logo.png?width=501&amp;height=245&amp;name=white_logo.png" data-saved-srcset-removed="https://muuktest.com/hs-fs/hubfs/Muuktest/white_logo.png?width=251&amp;height=123&amp;name=white_logo.png 251w, https://muuktest.com/hs-fs/hubfs/Muuktest/white_logo.png?width=501&amp;height=245&amp;name=white_logo.png 501w, https://muuktest.com/hs-fs/hubfs/Muuktest/white_logo.png?width=752&amp;height=368&amp;name=white_logo.png 752w, https://muuktest.com/hs-fs/hubfs/Muuktest/white_logo.png?width=1002&amp;height=490&amp;name=white_logo.png 1002w, https://muuktest.com/hs-fs/hubfs/Muuktest/white_logo.png?width=1253&amp;height=613&amp;name=white_logo.png 1253w, https://muuktest.com/hs-fs/hubfs/Muuktest/white_logo.png?width=1503&amp;height=735&amp;name=white_logo.png 1503w"></a></span>
+</div>
+    </div>   
+    
+    
+       
+  
+    <div class="header__menu header__element">     
+      <div class="header__navigation">
+				<nav aria-label="Main menu" class="menu-section">
+          
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<ul class="main-menu level-0" aria-hidden="false" id="submenu_">
+  
+  
+<li class="has-submenu menu-item menu-item--no-link">
+
+  
+  
+  
+  <span class="menu-link">Approach</span>
+  
+
+  
+  
+  
+  
+
+  <input type="checkbox" id="pageId--random-929185" class="submenu-toggle" data-sb-hidden="true">
+
+  
+  <label class="menu-arrow" for="pageId--random-929185" data-id="pageId--random-929185">
+    <svg xmlns="http://www.w3.org/2000/svg" width="10" height="6" viewBox="0 0 10 6" fill="none"></svg>
+  </label>
+
+  
+  
+<ul class="submenu level-1" aria-hidden="true" id="submenu_pageId--random-929185">
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  <a class="menu-link" href="https://muuktest.com/amikoo-ai-qa-agents" data-sb-hidden="true">
+    The A-Team
+  </a>
+  
+
+  
+
+</li>
+
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  
+  <span class="menu-link">MuukTest For</span>
+  
+
+  
+
+</li>
+
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  <a class="menu-link" href="https://muuktest.com/approach/startups" data-sb-hidden="true">
+    Startups
+  </a>
+  
+
+  
+
+</li>
+
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  <a class="menu-link" href="https://muuktest.com/approach/scaleups" data-sb-hidden="true">
+    Scaleups
+  </a>
+  
+
+  
+
+</li>
+
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  
+  <span class="menu-link">MuukTest vs.</span>
+  
+
+  
+
+</li>
+
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  <a class="menu-link" href="https://muuktest.com/approach/diy-testing-tools" data-sb-hidden="true">
+    DIY Testing Tools
+  </a>
+  
+
+  
+
+</li>
+
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  <a class="menu-link" href="https://muuktest.com/approach/ai-automation-services" data-sb-hidden="true">
+    AI Automation Services
+  </a>
+  
+
+  
+
+</li>
+
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  <a class="menu-link" href="https://muuktest.com/approach/traditional-qa-outsourcing" data-sb-hidden="true">
+    Traditional QA Outsourcing
+  </a>
+  
+
+  
+
+</li>
+
+  
+</ul>
+
+  
+
+</li>
+
+  
+  
+<li class="has-submenu menu-item menu-item--no-link">
+
+  
+  
+  
+  <span class="menu-link">Solutions</span>
+  
+
+  
+  
+  
+  
+
+  <input type="checkbox" id="pageId--random-399293" class="submenu-toggle" data-sb-hidden="true">
+
+  
+  <label class="menu-arrow" for="pageId--random-399293" data-id="pageId--random-399293">
+    <svg xmlns="http://www.w3.org/2000/svg" width="10" height="6" viewBox="0 0 10 6" fill="none"></svg>
+  </label>
+
+  
+  
+<ul class="submenu level-1" aria-hidden="true" id="submenu_pageId--random-399293">
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  <a class="menu-link" href="https://muuktest.com/solutions/integration-testing" data-sb-hidden="true">
+     API/Integration Testing
+  </a>
+  
+
+  
+
+</li>
+
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  <a class="menu-link" href="https://muuktest.com/solutions/functional-testing" data-sb-hidden="true">
+    Functional Testing
+  </a>
+  
+
+  
+
+</li>
+
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  <a class="menu-link" href="https://muuktest.com/solutions/end-to-end-testing" data-sb-hidden="true">
+    End to End Testing
+  </a>
+  
+
+  
+
+</li>
+
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  <a class="menu-link" href="https://muuktest.com/solutions/exploratory-testing" data-sb-hidden="true">
+    Exploratory Testing
+  </a>
+  
+
+  
+
+</li>
+
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  <a class="menu-link active-item" href="https://muuktest.com/solutions/regression-testing" aria-current="page" data-sb-hidden="true">
+    Regression Testing
+  </a>
+  
+
+  
+
+</li>
+
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  <a class="menu-link" href="https://muuktest.com/solutions/load-performance-stress" data-sb-hidden="true">
+    Load/Performance/Stress
+  </a>
+  
+
+  
+
+</li>
+
+  
+</ul>
+
+  
+
+</li>
+
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  <a class="menu-link" href="https://muuktest.com/pricing">
+    Pricing
+  </a>
+  
+
+  
+
+</li>
+
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  <a class="menu-link" href="https://muuktest.com/case-studies">
+    Case Studies
+  </a>
+  
+
+  
+
+</li>
+
+  
+  
+<li class="has-submenu menu-item menu-item--no-link">
+
+  
+  
+  
+  <span class="menu-link">Why MuukTest?</span>
+  
+
+  
+  
+  
+  
+
+  <input type="checkbox" id="pageId--random-132745" class="submenu-toggle" data-sb-hidden="true">
+
+  
+  <label class="menu-arrow" for="pageId--random-132745" data-id="pageId--random-132745">
+    <svg xmlns="http://www.w3.org/2000/svg" width="10" height="6" viewBox="0 0 10 6" fill="none"></svg>
+  </label>
+
+  
+  
+<ul class="submenu level-1" aria-hidden="true" id="submenu_pageId--random-132745">
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  <a class="menu-link" href="https://muuktest.com/our-story" data-sb-hidden="true">
+    Our Story
+  </a>
+  
+
+  
+
+</li>
+
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  <a class="menu-link" href="https://muuktest.com/careers" data-sb-hidden="true">
+    Careers
+  </a>
+  
+
+  
+
+</li>
+
+  
+</ul>
+
+  
+
+</li>
+
+  
+  
+<li class="has-submenu menu-item menu-item--no-link">
+
+  
+  
+  
+  <span class="menu-link">Resources</span>
+  
+
+  
+  
+  
+  
+
+  <input type="checkbox" id="pageId--random-136399" class="submenu-toggle" data-sb-hidden="true">
+
+  
+  <label class="menu-arrow" for="pageId--random-136399" data-id="pageId--random-136399">
+    <svg xmlns="http://www.w3.org/2000/svg" width="10" height="6" viewBox="0 0 10 6" fill="none"></svg>
+  </label>
+
+  
+  
+<ul class="submenu level-1" aria-hidden="true" id="submenu_pageId--random-136399">
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  <a class="menu-link" href="https://muuktest.com/blog" data-sb-hidden="true">
+    Blog
+  </a>
+  
+
+  
+
+</li>
+
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  <a class="menu-link" href="https://muuktest.com/videos" data-sb-hidden="true">
+    Videos
+  </a>
+  
+
+  
+
+</li>
+
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  <a class="menu-link" href="https://muuktest.com/qa-guides" data-sb-hidden="true">
+    QA Guides
+  </a>
+  
+
+  
+
+</li>
+
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  <a class="menu-link" href="https://muuktest.com/contact" data-sb-hidden="true">
+    Contact Us
+  </a>
+  
+
+  
+
+</li>
+
+  
+</ul>
+
+  
+
+</li>
+
+  
+</ul>
+
+
+          
+            <div class="header__cta--mobile"> 
+              
+              <div class="header__cta header__cta--main">
+                <div id="hs_cos_wrapper_button_1" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+
+
+
+
+<div class="button--left button--left-tablet button--left-mobile ">
+  
+  
+  
+  	
+
+  <a href="https://muuktest.com/book-a-demo" class="button  button--primary button--regular button--icon-right " id="button_button_1" rel="" data-sb-hidden="true">
+
+    <div class="border-gradient">
+    </div>
+
+        
+    <span class="button__text">Book A Demo</span>
+    
+    </a> 
+</div></div>
+              </div>
+              
+
+              
+            </div> 
+          
+				</nav>
+      </div>      
+    </div> 
+    
+  
+    
+    
+        
+  
+    <div class="header__cta--desktop  header__cta--menu ">  
+      
+      <div class="header__cta header__cta--main">
+        <div id="hs_cos_wrapper_button_1" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+
+
+
+
+<div class="button--left button--left-tablet button--left-mobile ">
+  
+  
+  
+  	
+
+  <a href="https://muuktest.com/book-a-demo" class="button  button--primary button--regular button--icon-right " id="button_button_1" rel="">
+
+    <div class="border-gradient">
+    </div>
+
+        
+    <span class="button__text">Book A Demo</span>
+    
+    </a> 
+</div></div>
+      </div>
+      
+  
+      
+    </div>
+    
+    
+    <div class="header__search--wrapper">
+      <div class="header__search--toggle d-flex"> 
+        
+				<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none"></svg>
+      </div>
+  
+      <div class="header__search header__element">
+        <div class="header__search--close">
+        </div>
+        <div class="header__search--content">
+            <div class="header__search--box">
+              <div id="hs_cos_wrapper_site_search" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="hs-search-field hs-search-field--initialized">
+    <div class="hs-search-field__bar hs-search-field__bar--button-inline  ">
+      <form data-hs-do-not-collect="true" class="hs-search-field__form" action="/hs-search-results">
+
+        <label class="hs-search-field__label show-for-sr" for="site_search-input" data-sb-hidden="true">This is a search field with an auto-suggest feature attached.</label>
+
+        <input role="combobox" aria-expanded="false" aria-controls="autocomplete-results" aria-label="This is a search field with an auto-suggest feature attached." type="search" class="hs-search-field__input" id="site_search-input" name="q" autocomplete="off" aria-autocomplete="list" maxlength="1000" placeholder="Search" data-sb-hidden="true">
+
+        
+          
+            <input type="hidden" name="type" data-sb-scrubbed="value">
+          
+        
+          
+        
+          
+            <input type="hidden" name="type" data-sb-scrubbed="value">
+          
+        
+          
+            <input type="hidden" name="type" data-sb-scrubbed="value">
+          
+        
+          
+        
+          
+        
+
+        
+
+        <button class="hs-search-field__button " aria-label="Search" data-sb-hidden="true">
+          <span id="hs_cos_wrapper_site_search_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_icon" style="" data-hs-cos-general-type="widget" data-hs-cos-type="icon"><svg version="1.0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" aria-hidden="true"></svg></span>
+           </button>
+        <div class="hs-search-field__suggestions-container ">
+          <ul id="autocomplete-results" role="listbox" aria-label="term" class="hs-search-field__suggestions">
+            
+              <li role="option" tabindex="-1" aria-posinset="1" aria-setsize="0" class="results-for show-for-sr">There are no suggestions because the search field is empty.</li>
+            
+          </ul>
+        </div>
+      </form>
+    </div>
+    <div id="sr-messenger" class="hs-search-sr-message-container show-for-sr" role="status" aria-live="polite" aria-atomic="true">
+    </div>
+</div>
+
+</div>
+            </div>
+        </div>
+      </div>  
+    </div>     
+      
+    
+    <div class="header__navigation--toggle">   
+      <button href="#section-2" class="button button--primary button--small" data-sb-hidden="true">
+        <div class="border-gradient">
+        </div>
+        <span class="button__text">Menu</span>
+      </button>
+    </div>
+      
+    
+  </div>
+</header></div>
+              
+               
+            
+          
+     
+        
+      
+
+      
+<main class="body-container-wrapper">
+  <div class="container-fluid body-container">
+<div class="row-fluid-wrapper">
+<div class="row-fluid">
+<div class="span12 widget-span widget-type-cell " style="" data-widget-type="cell" data-x="0" data-w="12">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-1 dnd-section">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-cell dnd-column" style="" data-widget-type="cell" data-x="0" data-w="12">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-2 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1763693823502" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+<div class="breadcrumbs" aria-label="Breadcrumb">
+  <nav class="breadcrumbs__nav">
+    <ul class="breadcrumbs__list">
+      
+      <li class="breadcrumbs__item">
+        
+        <span class="">
+<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14" fill="none"></svg>
+</span>
+        
+        <a href="https://muuktest.com/v2" class="breadcrumbs__link">Home</a>
+        <span class="breadcrumbs__separator" aria-hidden="true">
+<svg xmlns="http://www.w3.org/2000/svg" width="6" height="10" viewBox="0 0 6 10" fill="none"></svg>
+</span>
+        
+      </li>
+      
+      <li class="breadcrumbs__item">
+        
+        <a href="" class="breadcrumbs__link">Solutions</a>
+        <span class="breadcrumbs__separator" aria-hidden="true">
+<svg xmlns="http://www.w3.org/2000/svg" width="6" height="10" viewBox="0 0 6 10" fill="none"></svg>
+</span>
+        
+        <span class="breadcrumbs__current" aria-current="page">Regression Testing</span>
+        
+      </li>
+      
+    </ul>
+  </nav>
+</div></div>
+
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-3 dnd_area-row-1-max-width-section-centering dnd-section">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-cell dnd-column" style="" data-widget-type="cell" data-x="0" data-w="12">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-4 dnd-row cell_17636863516263-row-0-vertical-alignment">
+<div class="row-fluid ">
+<div class="span7 widget-span widget-type-cell cell_1763686465194-vertical-alignment cell_1763686465194-padding dnd-column" style="" data-widget-type="cell" data-x="0" data-w="7">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-5 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1763686353944" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+
+
+<div class="custom-font-text ">
+  <div id="hs_cos_wrapper_widget_1763686353944_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_rich_text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_rich_text" data-hs-cos-field="text"><h1>Automate Regression Testing 10x faster with MuukTest Software</h1></div>
+</div></div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-6 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_module_17636864543583" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+
+
+<div class="custom-font-text ">
+  <div id="hs_cos_wrapper_module_17636864543583_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_rich_text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_rich_text" data-hs-cos-field="text"><p>Turn months of manual regression testing into days. Our AI-driven automation and expert-managed QA software scale effortlessly, keeping every release stable, reliable, and customer-ready.</p></div>
+</div></div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-7 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1763686584845" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+
+
+
+
+<div class="button--left button--left-tablet button--left-mobile ">
+  
+  
+  
+  	
+
+  <a href="https://muuktest.com/book-a-demo" class="button  button--primary button--regular button--icon-right " id="button_widget_1763686584845" rel="">
+
+    <div class="border-gradient">
+    </div>
+
+        
+    <span class="button__text">Book a demo</span>
+    
+    </a> 
+</div></div>
+
+</div>
+</div>
+</div>
+
+</div>
+<div class="span5 widget-span widget-type-cell cell_1763686667738-vertical-alignment dnd-column" style="" data-widget-type="cell" data-x="7" data-w="5">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-8 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_module_17636866677383" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+  
+    
+      
+      
+      <div class="hs-video-widget" data-hsv-embed-id="22cb9151-7803-488c-9d60-4f42019ac1f7" data-hsv-status="loaded">
+  <div class="hs-video-container" style="max-width: 1920px; margin: 0 auto;">
+    <div class="hs-video-wrapper" style="position: relative; height: 0; padding-bottom: 56.25%">
+      
+    </div>
+  </div>
+</div>
+    
+  
+
+
+</div>
+
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-9 dnd_area-row-2-max-width-section-centering dnd-section">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-cell dnd-column" style="" data-widget-type="cell" data-x="0" data-w="12">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-10 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1763686073004" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+<section class="animated-text-reveal">
+  <div class="animated-text-reveal__container">
+    
+    <h2 class="animated-text-reveal__text"><span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">What</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">Is</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">Regression</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">Testing</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">and</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">why</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">it</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">matters</span></h2>
+
+    
+  </div>
+</section></div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-11 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1763699211249" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+<div class="custom-spacing"></div>
+
+
+
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-12 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1762972254955" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+<section class="animated-text-reveal">
+  <div class="animated-text-reveal__container">
+    
+    <h5 class="animated-text-reveal__text"><span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">Regression</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">testing</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">in</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">software</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">testing</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">ensures</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">that</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">new</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">code</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">changes</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">don’t</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">break</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">existing</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">features,</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">maintaining</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">product</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">stability</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">as</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">your</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">product</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">evolves.</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">For</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">example,</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">after</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">updating</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">your</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">app’s</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">design,</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">regression</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">tests</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">verify</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">that</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">core</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">functionality,</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">like</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">adding</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">items</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">to</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">a</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">cart</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">or</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">processing</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">payments,</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">still</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">works</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">perfectly.</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">This</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">is</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">essential</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">for</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">continuous</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">quality</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">and</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">user</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">trust</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">in</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">Agile</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">and</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">DevOps.</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">However,</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">traditional</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">regression</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">testing</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">is</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">too</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">slow.</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">Manual</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">runs</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">take</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">days,</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">scripts</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">constantly</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">break,</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">and</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">achieving</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">full</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">coverage</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">is</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">nearly</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">impossible,</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">hindering</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">the</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">speed</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">of</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">modern</span> <span style="translate: none; rotate: none; scale: none; transform: translate(0px, 20px); opacity: 0.21;">development.</span></h5>
+
+    
+  </div>
+</section></div>
+
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-13 dnd-section">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-cell dnd-column" style="" data-widget-type="cell" data-x="0" data-w="12">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-14 cell_17636992899473-row-0-vertical-alignment cell_17636992899473-row-0-padding dnd-row">
+<div class="row-fluid ">
+<div class="span8 widget-span widget-type-cell cell_1763702886653-padding dnd-column cell_1763702886653-vertical-alignment" style="" data-widget-type="cell" data-x="0" data-w="8">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-15 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_module_1763702871037" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+
+
+<div class="custom-font-text ">
+  <div id="hs_cos_wrapper_module_1763702871037_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_rich_text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_rich_text" data-hs-cos-field="text"><h2><span style="color: #ffffff;"><span style="color: #0abded;"><span style="color: #ffffff;">The Problem: Traditional Regression Testing</span> Slows teams down</span></span></h2></div>
+</div></div>
+
+</div>
+</div>
+</div>
+
+</div>
+<div class="span4 widget-span widget-type-cell dnd-column cell_17637028866533-vertical-alignment" style="" data-widget-type="cell" data-x="8" data-w="4">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-16 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1763702886467" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+
+
+
+
+<div class="button--right button--left-tablet button--left-mobile ">
+  
+  
+  
+  	
+
+  <a href="https://muuktest.com/contact-us" class="button  button--primary button--regular button--icon-right " id="button_widget_1763702886467" rel="">
+
+    <div class="border-gradient">
+    </div>
+
+        
+    <span class="button__text">Get started</span>
+    
+    </a> 
+</div></div>
+
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-17 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1763700909922" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+<section class="content-slider" aria-label="Slider section">
+  <div class="content-slider__container">
+
+    <div class="swiper js-content-slider swiper-initialized swiper-horizontal swiper-pointer-events swiper-backface-hidden" data-slides-mobile="1" data-slides-tablet="2" data-slides-desktop="3" data-space="26" data-loop="false" data-autoplay="true" data-delay="5000" data-pagination-mobile="true" data-pagination-desktop="">
+
+      <ul class="swiper-wrapper content-slider__list" id="swiper-wrapper-f45ee64594a369f5" aria-live="off" style="transform: translate3d(0px, 0px, 0px);">
+        
+        <li class="swiper-slide content-slider__item swiper-slide-active" role="group" aria-label=" / " style="width: 393.333px; margin-right: 26px;">
+          <article class="content-card">
+            
+            <div class="content-card__header">
+              
+              <div class="content-card__media">
+                
+                  
+                  
+                <img alt="1" class="content-card__image" loading="lazy" width="32" height="34" sizes="(max-width: 32px) 100vw, 32px" data-saved-src-removed="https://muuktest.com/hs-fs/hubfs/website/icons/1.png?width=32&amp;height=34&amp;name=1.png" data-saved-srcset-removed="https://muuktest.com/hs-fs/hubfs/website/icons/1.png?width=16&amp;height=17&amp;name=1.png 16w, https://muuktest.com/hs-fs/hubfs/website/icons/1.png?width=32&amp;height=34&amp;name=1.png 32w, https://muuktest.com/hs-fs/hubfs/website/icons/1.png?width=48&amp;height=51&amp;name=1.png 48w, https://muuktest.com/hs-fs/hubfs/website/icons/1.png?width=64&amp;height=68&amp;name=1.png 64w, https://muuktest.com/hs-fs/hubfs/website/icons/1.png?width=80&amp;height=85&amp;name=1.png 80w, https://muuktest.com/hs-fs/hubfs/website/icons/1.png?width=96&amp;height=102&amp;name=1.png 96w">
+                
+              </div>
+              
+
+              
+              <h3 class="content-card__title">Time-Consuming</h3>
+              
+            </div>
+
+            
+            <div id="hs_cos_wrapper_widget_1763700909922_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_rich_text content-card__text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_rich_text" data-hs-cos-field="description"><p>Manual testing is repetitive and slow, dragging out release cycles.</p></div>
+            
+
+          </article>
+        </li>
+        
+        <li class="swiper-slide content-slider__item swiper-slide-next" role="group" aria-label=" / " style="width: 393.333px; margin-right: 26px;">
+          <article class="content-card">
+            
+            <div class="content-card__header">
+              
+              <div class="content-card__media">
+                
+                  
+                  
+                <img alt="2" class="content-card__image" loading="lazy" width="32" height="34" sizes="(max-width: 32px) 100vw, 32px" data-saved-src-removed="https://muuktest.com/hs-fs/hubfs/website/icons/2.png?width=32&amp;height=34&amp;name=2.png" data-saved-srcset-removed="https://muuktest.com/hs-fs/hubfs/website/icons/2.png?width=16&amp;height=17&amp;name=2.png 16w, https://muuktest.com/hs-fs/hubfs/website/icons/2.png?width=32&amp;height=34&amp;name=2.png 32w, https://muuktest.com/hs-fs/hubfs/website/icons/2.png?width=48&amp;height=51&amp;name=2.png 48w, https://muuktest.com/hs-fs/hubfs/website/icons/2.png?width=64&amp;height=68&amp;name=2.png 64w, https://muuktest.com/hs-fs/hubfs/website/icons/2.png?width=80&amp;height=85&amp;name=2.png 80w, https://muuktest.com/hs-fs/hubfs/website/icons/2.png?width=96&amp;height=102&amp;name=2.png 96w">
+                
+              </div>
+              
+
+              
+              <h3 class="content-card__title">Fragile Scripts</h3>
+              
+            </div>
+
+            
+            <div id="hs_cos_wrapper_widget_1763700909922_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_rich_text content-card__text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_rich_text" data-hs-cos-field="description"><p>Script-based automation breaks frequently with UI or logic updates.</p></div>
+            
+
+          </article>
+        </li>
+        
+        <li class="swiper-slide content-slider__item" role="group" aria-label=" / " style="width: 393.333px; margin-right: 26px;">
+          <article class="content-card">
+            
+            <div class="content-card__header">
+              
+              <div class="content-card__media">
+                
+                  
+                  
+                <img alt="Dev" class="content-card__image" loading="lazy" width="32" height="34" sizes="(max-width: 32px) 100vw, 32px" data-saved-src-removed="https://muuktest.com/hs-fs/hubfs/website/icons/Dev.webp?width=32&amp;height=34&amp;name=Dev.webp" data-saved-srcset-removed="https://muuktest.com/hs-fs/hubfs/website/icons/Dev.webp?width=16&amp;height=17&amp;name=Dev.webp 16w, https://muuktest.com/hs-fs/hubfs/website/icons/Dev.webp?width=32&amp;height=34&amp;name=Dev.webp 32w, https://muuktest.com/hs-fs/hubfs/website/icons/Dev.webp?width=48&amp;height=51&amp;name=Dev.webp 48w, https://muuktest.com/hs-fs/hubfs/website/icons/Dev.webp?width=64&amp;height=68&amp;name=Dev.webp 64w, https://muuktest.com/hs-fs/hubfs/website/icons/Dev.webp?width=80&amp;height=85&amp;name=Dev.webp 80w, https://muuktest.com/hs-fs/hubfs/website/icons/Dev.webp?width=96&amp;height=102&amp;name=Dev.webp 96w">
+                
+              </div>
+              
+
+              
+              <h3 class="content-card__title">High Maintenance</h3>
+              
+            </div>
+
+            
+            <div id="hs_cos_wrapper_widget_1763700909922_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_rich_text content-card__text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_rich_text" data-hs-cos-field="description"><p>Regression test suites are hard to update and maintain across fast-paced releases.</p></div>
+            
+
+          </article>
+        </li>
+        
+        <li class="swiper-slide content-slider__item" role="group" aria-label=" / " style="width: 393.333px; margin-right: 26px;">
+          <article class="content-card">
+            
+            <div class="content-card__header">
+              
+              <div class="content-card__media">
+                
+                  
+                  
+                <img alt="Blocks" class="content-card__image" loading="lazy" width="32" height="34" sizes="(max-width: 32px) 100vw, 32px" data-saved-src-removed="https://muuktest.com/hs-fs/hubfs/website/icons/Blocks.webp?width=32&amp;height=34&amp;name=Blocks.webp" data-saved-srcset-removed="https://muuktest.com/hs-fs/hubfs/website/icons/Blocks.webp?width=16&amp;height=17&amp;name=Blocks.webp 16w, https://muuktest.com/hs-fs/hubfs/website/icons/Blocks.webp?width=32&amp;height=34&amp;name=Blocks.webp 32w, https://muuktest.com/hs-fs/hubfs/website/icons/Blocks.webp?width=48&amp;height=51&amp;name=Blocks.webp 48w, https://muuktest.com/hs-fs/hubfs/website/icons/Blocks.webp?width=64&amp;height=68&amp;name=Blocks.webp 64w, https://muuktest.com/hs-fs/hubfs/website/icons/Blocks.webp?width=80&amp;height=85&amp;name=Blocks.webp 80w, https://muuktest.com/hs-fs/hubfs/website/icons/Blocks.webp?width=96&amp;height=102&amp;name=Blocks.webp 96w">
+                
+              </div>
+              
+
+              
+              <h3 class="content-card__title" data-sb-hidden="true">Coverage Gaps</h3>
+              
+            </div>
+
+            
+            <div id="hs_cos_wrapper_widget_1763700909922_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_rich_text content-card__text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_rich_text" data-hs-cos-field="description"><p>Limited bandwidth means you can’t retest everything, allowing bugs to sneak into production.</p></div>
+            
+
+          </article>
+        </li>
+        
+        <li class="swiper-slide content-slider__item" role="group" aria-label=" / " style="width: 393.333px; margin-right: 26px;">
+          <article class="content-card">
+            
+            <div class="content-card__header">
+              
+              <div class="content-card__media">
+                
+                  
+                  
+                <img alt="Growth (1)" class="content-card__image" loading="lazy" width="32" height="34" sizes="(max-width: 32px) 100vw, 32px" data-saved-src-removed="https://muuktest.com/hs-fs/hubfs/website/icons/Growth%20(1).webp?width=32&amp;height=34&amp;name=Growth%20(1).webp" data-saved-srcset-removed="https://muuktest.com/hs-fs/hubfs/website/icons/Growth%20(1).webp?width=16&amp;height=17&amp;name=Growth%20(1).webp 16w, https://muuktest.com/hs-fs/hubfs/website/icons/Growth%20(1).webp?width=32&amp;height=34&amp;name=Growth%20(1).webp 32w, https://muuktest.com/hs-fs/hubfs/website/icons/Growth%20(1).webp?width=48&amp;height=51&amp;name=Growth%20(1).webp 48w, https://muuktest.com/hs-fs/hubfs/website/icons/Growth%20(1).webp?width=64&amp;height=68&amp;name=Growth%20(1).webp 64w, https://muuktest.com/hs-fs/hubfs/website/icons/Growth%20(1).webp?width=80&amp;height=85&amp;name=Growth%20(1).webp 80w, https://muuktest.com/hs-fs/hubfs/website/icons/Growth%20(1).webp?width=96&amp;height=102&amp;name=Growth%20(1).webp 96w">
+                
+              </div>
+              
+
+              
+              <h3 class="content-card__title" data-sb-hidden="true">Scaling Issues</h3>
+              
+            </div>
+
+            
+            <div id="hs_cos_wrapper_widget_1763700909922_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_rich_text content-card__text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_rich_text" data-hs-cos-field="description"><p>It’s challenging to scale regression testing to keep up with continuous deployment.</p></div>
+            
+
+          </article>
+        </li>
+        
+      </ul>
+
+      <div class="content-slider__pagination swiper-pagination-clickable swiper-pagination-bullets swiper-pagination-horizontal"><span class="swiper-pagination-bullet swiper-pagination-bullet-active" tabindex="0" role="button" aria-label="Go to slide " aria-current="true"></span><span class="swiper-pagination-bullet" tabindex="0" role="button" aria-label="Go to slide "></span><span class="swiper-pagination-bullet" tabindex="0" role="button" aria-label="Go to slide "></span></div>
+    <span class="swiper-notification" aria-live="assertive" aria-atomic="true"></span></div>
+
+  </div>
+</section>
+
+
+</div>
+
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-18 dnd-section">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-cell dnd-column" style="" data-widget-type="cell" data-x="0" data-w="12">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-19 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1763687530188" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+
+
+<div class="custom-font-text ">
+  <div id="hs_cos_wrapper_widget_1763687530188_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_rich_text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_rich_text" data-hs-cos-field="text"><h2><span style="color: #ffffff;">The Solution: Smarter Regression <span style="color: #0abded;">Testing with MuukTest</span></span></h2></div>
+</div></div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-20 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1763687627145" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="image-text ">
+  
+  <div class="image-text__img aos-init aos-animate" data-aos="" data-aos-once="true" data-aos-duration="500" data-aos-delay="0">
+    
+    
+    
+    
+    
+    
+    
+    
+    
+<picture>
+    
+    
+    
+    
+    
+
+    <source media="(min-width: 1600px)" data-saved-srcset-removed="https://6035238.fs1.hubspotusercontent-na1.net/hub/6035238/hubfs/website/ilustrations/Regression.webp?length=1600&amp;upsize=true&amp;name=Regression.webp">
+    
+    
+    
+    
+    
+
+    <source media="(min-width: 960px)" data-saved-srcset-removed="https://6035238.fs1.hubspotusercontent-na1.net/hub/6035238/hubfs/website/ilustrations/Regression.webp?length=1024&amp;upsize=true&amp;name=Regression.webp">
+    
+    
+    
+    
+    
+
+    <source media="(min-width: 480px)" data-saved-srcset-removed="https://6035238.fs1.hubspotusercontent-na1.net/hub/6035238/hubfs/website/ilustrations/Regression.webp?length=768&amp;upsize=true&amp;name=Regression.webp">
+    
+    
+    
+    
+    
+
+    <source media="(min-width: 320px)" data-saved-srcset-removed="https://6035238.fs1.hubspotusercontent-na1.net/hub/6035238/hubfs/website/ilustrations/Regression.webp?length=480&amp;upsize=true&amp;name=Regression.webp">
+    
+
+    <img class="aos-init aos-animate" alt="Regression" title="Regression" max-width="100%" loading="lazy" data-aos="" data-aos-once="true" data-aos-duration="" data-aos-delay="" data-saved-src-removed="https://muuktest.com/hubfs/website/ilustrations/Regression.webp">
+</picture>
+    
+  </div>
+
+  
+
+  
+  <div class="image-text__text aos-init aos-animate" data-aos="" data-aos-once="true" data-aos-duration="500" data-aos-delay="0">
+    
+    
+    
+    
+    
+    
+    <div id="hs_cos_wrapper_widget_1763687627145_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_rich_text image-text__description" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_rich_text" data-hs-cos-field="edit_image_text.text_content"><p>MuukTest transforms quality assurance with its hybrid approach. We offer automated regression testing that combines AI-driven software with expert-managed quality assurance for faster, more reliable results.</p>
+<p>Our AI agents, Amikoo, learn your product, design robust regression test suites, and automate them in Playwright or Selenium. Crucially, our expert QA engineers oversee the process, ensuring precision and real-world coverage.</p>
+<p>For example, when a new change is introduced, MuukTest automatically generates and runs tests to confirm that all existing core features (like dashboard functions or payment processes) remain perfectly unaffected.</p></div>
+    
+              
+  </div>
+  
+</div></div>
+
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-21 dnd-section dnd_area-row-5-max-width-section-centering">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-cell dnd-column" style="" data-widget-type="cell" data-x="0" data-w="12">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-22 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1763688015412" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+<div class="">
+
+  <section class="cards cards--simple">  
+    
+    <div class="cards__item 2 aos-init aos-animate" data-aos="zoom-in" data-aos-once="true" data-aos-duration="500" data-aos-delay="">
+      
+        
+         
+        
+
+        
+
+        <div class="cards__content">
+          <div id="hs_cos_wrapper_widget_1763688015412_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_rich_text cards__content-text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_rich_text" data-hs-cos-field="text_content"><h4>01.<br>Deep Understanding</h4>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p><span style="color: #9ca3af;">Amikoo and our QA experts first analyze your application's critical workflows and user journeys to determine full coverage requirements.</span></p></div> 
+
+          
+          
+
+          
+
+        </div>
+        
+    </div>
+    
+    <div class="cards__item 2 aos-init aos-animate" data-aos="zoom-in" data-aos-once="true" data-aos-duration="500" data-aos-delay="">
+      
+        
+         
+        
+
+        
+
+        <div class="cards__content">
+          <div id="hs_cos_wrapper_widget_1763688015412_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_rich_text cards__content-text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_rich_text" data-hs-cos-field="text_content"><h4>02.<br>Thoughtful Test Design</h4>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p><span style="color: #9ca3af;">We prioritize high-risk, high-impact user journeys and design thorough automated regression testing scenarios (covering both “happy paths” and edge cases).</span></p></div> 
+
+          
+          
+
+          
+
+        </div>
+        
+    </div>
+    
+    <div class="cards__item 2 aos-init aos-animate" data-aos="zoom-in" data-aos-once="true" data-aos-duration="500" data-aos-delay="">
+      
+        
+         
+        
+
+        
+
+        <div class="cards__content">
+          <div id="hs_cos_wrapper_widget_1763688015412_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_rich_text cards__content-text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_rich_text" data-hs-cos-field="text_content"><h4>03.<br>Parallel Automation</h4>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p><span style="color: #9ca3af;">Hundreds of automated regression tests run weekly on a scalable cloud platform, executing in parallel across multiple cores completing in minutes, not days.</span></p></div> 
+
+          
+          
+
+          
+
+        </div>
+        
+    </div>
+    
+    <div class="cards__item 2 aos-init aos-animate" data-aos="zoom-in" data-aos-once="true" data-aos-duration="500" data-aos-delay="">
+      
+        
+         
+        
+
+        
+
+        <div class="cards__content">
+          <div id="hs_cos_wrapper_widget_1763688015412_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_rich_text cards__content-text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_rich_text" data-hs-cos-field="text_content"><h4>04. Continuous Regression Testing</h4>
+<p>&nbsp;</p>
+<p>&nbsp;</p>
+<p><span style="color: #9ca3af;">We prioritize high-risk, high-impact user journeys and design comprehensive automated regression tests covering happy paths and edge cases.<br></span></p></div> 
+
+          
+          
+
+          
+
+        </div>
+        
+    </div>
+    
+  </section>
+</div></div>
+
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-23 dnd_area-row-6-padding dnd-section dnd_area-row-6-max-width-section-centering bg-overlay-content">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-cell dnd-column" style="" data-widget-type="cell" data-x="0" data-w="12">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-24 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1763685254634" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+
+
+<div class="custom-font-text ">
+  <div id="hs_cos_wrapper_widget_1763685254634_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_rich_text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_rich_text" data-hs-cos-field="text"><h2>Key benefits</h2></div>
+</div></div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-25 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1763685293808" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+<div class="">
+
+  <section class="cards cards--image-top">  
+    
+    <div class="cards__item 2 aos-init aos-animate" data-aos="zoom-in" data-aos-once="true" data-aos-duration="500" data-aos-delay="">
+      
+        
+         
+        
+
+        
+        
+        <div class="cards__content-image image_block cards--image-top">
+          
+          <img alt="Launch" loading="lazy" width="53" heigh="51" sizes="(max-width: 53px) 100vw, 53px" data-saved-src-removed="https://muuktest.com/hs-fs/hubfs/website/icons/Launch.webp?width=53&amp;name=Launch.webp" data-saved-srcset-removed="https://muuktest.com/hs-fs/hubfs/website/icons/Launch.webp?width=27&amp;name=Launch.webp 27w, https://muuktest.com/hs-fs/hubfs/website/icons/Launch.webp?width=53&amp;name=Launch.webp 53w, https://muuktest.com/hs-fs/hubfs/website/icons/Launch.webp?width=80&amp;name=Launch.webp 80w, https://muuktest.com/hs-fs/hubfs/website/icons/Launch.webp?width=106&amp;name=Launch.webp 106w, https://muuktest.com/hs-fs/hubfs/website/icons/Launch.webp?width=133&amp;name=Launch.webp 133w, https://muuktest.com/hs-fs/hubfs/website/icons/Launch.webp?width=159&amp;name=Launch.webp 159w">
+        </div>
+        
+
+        
+        
+        
+
+        <div class="cards__content">
+          <div id="hs_cos_wrapper_widget_1763685293808_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_rich_text cards__content-text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_rich_text" data-hs-cos-field="text_content"><h4>Launch Faster</h4>
+<p>Accelerate releases with AI-powered regression testing that keeps up with modern development speed.</p></div> 
+
+          
+          
+
+          
+
+        </div>
+        
+    </div>
+    
+    <div class="cards__item 2 aos-init aos-animate" data-aos="zoom-in" data-aos-once="true" data-aos-duration="500" data-aos-delay="">
+      
+        
+         
+        
+
+        
+        
+        <div class="cards__content-image image_block cards--image-top">
+          
+          <img alt="Coverage" loading="lazy" width="53" heigh="51" sizes="(max-width: 53px) 100vw, 53px" data-saved-src-removed="https://muuktest.com/hs-fs/hubfs/website/icons/Coverage.png?width=53&amp;name=Coverage.png" data-saved-srcset-removed="https://muuktest.com/hs-fs/hubfs/website/icons/Coverage.png?width=27&amp;name=Coverage.png 27w, https://muuktest.com/hs-fs/hubfs/website/icons/Coverage.png?width=53&amp;name=Coverage.png 53w, https://muuktest.com/hs-fs/hubfs/website/icons/Coverage.png?width=80&amp;name=Coverage.png 80w, https://muuktest.com/hs-fs/hubfs/website/icons/Coverage.png?width=106&amp;name=Coverage.png 106w, https://muuktest.com/hs-fs/hubfs/website/icons/Coverage.png?width=133&amp;name=Coverage.png 133w, https://muuktest.com/hs-fs/hubfs/website/icons/Coverage.png?width=159&amp;name=Coverage.png 159w">
+        </div>
+        
+
+        
+        
+        
+
+        <div class="cards__content">
+          <div id="hs_cos_wrapper_widget_1763685293808_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_rich_text cards__content-text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_rich_text" data-hs-cos-field="text_content"><h4>95%+ Coverage</h4>
+<p>We go beyond just the "easy 80%." MuukTest combines AI and QA expertise to design tests that cover real-world user flows and risky edge cases, ensuring that nothing critical slips through the cracks.</p></div> 
+
+          
+          
+
+          
+
+        </div>
+        
+    </div>
+    
+    <div class="cards__item 2 aos-init aos-animate" data-aos="zoom-in" data-aos-once="true" data-aos-duration="500" data-aos-delay="">
+      
+        
+         
+        
+
+        
+        
+        <div class="cards__content-image image_block cards--image-top">
+          
+          <img alt="emoji-happy" loading="lazy" width="53" heigh="51" sizes="(max-width: 53px) 100vw, 53px" data-saved-src-removed="https://muuktest.com/hs-fs/hubfs/website/icons/emoji-happy.webp?width=53&amp;name=emoji-happy.webp" data-saved-srcset-removed="https://muuktest.com/hs-fs/hubfs/website/icons/emoji-happy.webp?width=27&amp;name=emoji-happy.webp 27w, https://muuktest.com/hs-fs/hubfs/website/icons/emoji-happy.webp?width=53&amp;name=emoji-happy.webp 53w, https://muuktest.com/hs-fs/hubfs/website/icons/emoji-happy.webp?width=80&amp;name=emoji-happy.webp 80w, https://muuktest.com/hs-fs/hubfs/website/icons/emoji-happy.webp?width=106&amp;name=emoji-happy.webp 106w, https://muuktest.com/hs-fs/hubfs/website/icons/emoji-happy.webp?width=133&amp;name=emoji-happy.webp 133w, https://muuktest.com/hs-fs/hubfs/website/icons/emoji-happy.webp?width=159&amp;name=emoji-happy.webp 159w">
+        </div>
+        
+
+        
+        
+        
+
+        <div class="cards__content">
+          <div id="hs_cos_wrapper_widget_1763685293808_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_rich_text cards__content-text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_rich_text" data-hs-cos-field="text_content"><h4>Zero Maintenance</h4>
+<p>Our AI agents and experts handle all ongoing test maintenance, keeping your suite clean, stable, and up-to-date. No more flaky scripts.</p></div> 
+
+          
+          
+
+          
+
+        </div>
+        
+    </div>
+    
+    <div class="cards__item 2 aos-init aos-animate" data-aos="zoom-in" data-aos-once="true" data-aos-duration="500" data-aos-delay="">
+      
+        
+         
+        
+
+        
+        
+        <div class="cards__content-image image_block cards--image-top">
+          
+          <img alt="Shield" loading="lazy" width="53" heigh="51" sizes="(max-width: 53px) 100vw, 53px" data-saved-src-removed="https://muuktest.com/hs-fs/hubfs/website/icons/Shield.webp?width=53&amp;name=Shield.webp" data-saved-srcset-removed="https://muuktest.com/hs-fs/hubfs/website/icons/Shield.webp?width=27&amp;name=Shield.webp 27w, https://muuktest.com/hs-fs/hubfs/website/icons/Shield.webp?width=53&amp;name=Shield.webp 53w, https://muuktest.com/hs-fs/hubfs/website/icons/Shield.webp?width=80&amp;name=Shield.webp 80w, https://muuktest.com/hs-fs/hubfs/website/icons/Shield.webp?width=106&amp;name=Shield.webp 106w, https://muuktest.com/hs-fs/hubfs/website/icons/Shield.webp?width=133&amp;name=Shield.webp 133w, https://muuktest.com/hs-fs/hubfs/website/icons/Shield.webp?width=159&amp;name=Shield.webp 159w">
+        </div>
+        
+
+        
+        
+        
+
+        <div class="cards__content">
+          <div id="hs_cos_wrapper_widget_1763685293808_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_rich_text cards__content-text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_rich_text" data-hs-cos-field="text_content"><h4>Defect Prevention</h4>
+<p>&nbsp;Catch and fix bugs before they reach production, protecting your users and reputation.</p></div> 
+
+          
+          
+
+          
+
+        </div>
+        
+    </div>
+    
+    <div class="cards__item 2 aos-init aos-animate" data-aos="zoom-in" data-aos-once="true" data-aos-duration="500" data-aos-delay="">
+      
+        
+         
+        
+
+        
+        
+        <div class="cards__content-image image_block cards--image-top">
+          
+          <img alt="TwiceCircleArrow" loading="lazy" width="53" heigh="51" sizes="(max-width: 53px) 100vw, 53px" data-saved-src-removed="https://muuktest.com/hs-fs/hubfs/website/icons/TwiceCircleArrow.webp?width=53&amp;name=TwiceCircleArrow.webp" data-saved-srcset-removed="https://muuktest.com/hs-fs/hubfs/website/icons/TwiceCircleArrow.webp?width=27&amp;name=TwiceCircleArrow.webp 27w, https://muuktest.com/hs-fs/hubfs/website/icons/TwiceCircleArrow.webp?width=53&amp;name=TwiceCircleArrow.webp 53w, https://muuktest.com/hs-fs/hubfs/website/icons/TwiceCircleArrow.webp?width=80&amp;name=TwiceCircleArrow.webp 80w, https://muuktest.com/hs-fs/hubfs/website/icons/TwiceCircleArrow.webp?width=106&amp;name=TwiceCircleArrow.webp 106w, https://muuktest.com/hs-fs/hubfs/website/icons/TwiceCircleArrow.webp?width=133&amp;name=TwiceCircleArrow.webp 133w, https://muuktest.com/hs-fs/hubfs/website/icons/TwiceCircleArrow.webp?width=159&amp;name=TwiceCircleArrow.webp 159w">
+        </div>
+        
+
+        
+        
+        
+
+        <div class="cards__content">
+          <div id="hs_cos_wrapper_widget_1763685293808_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_rich_text cards__content-text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_rich_text" data-hs-cos-field="text_content"><h4>Scalable QA</h4>
+<p>&nbsp;Effortlessly scale automated regression testing across features to meet Agile demands.</p></div> 
+
+          
+          
+
+          
+
+        </div>
+        
+    </div>
+    
+    <div class="cards__item 2 aos-init aos-animate" data-aos="zoom-in" data-aos-once="true" data-aos-duration="500" data-aos-delay="">
+      
+        
+         
+        
+
+        
+        
+        <div class="cards__content-image image_block cards--image-top">
+          
+          <img alt="Discs" loading="lazy" width="53" heigh="51" sizes="(max-width: 53px) 100vw, 53px" data-saved-src-removed="https://muuktest.com/hs-fs/hubfs/website/icons/Discs.webp?width=53&amp;name=Discs.webp" data-saved-srcset-removed="https://muuktest.com/hs-fs/hubfs/website/icons/Discs.webp?width=27&amp;name=Discs.webp 27w, https://muuktest.com/hs-fs/hubfs/website/icons/Discs.webp?width=53&amp;name=Discs.webp 53w, https://muuktest.com/hs-fs/hubfs/website/icons/Discs.webp?width=80&amp;name=Discs.webp 80w, https://muuktest.com/hs-fs/hubfs/website/icons/Discs.webp?width=106&amp;name=Discs.webp 106w, https://muuktest.com/hs-fs/hubfs/website/icons/Discs.webp?width=133&amp;name=Discs.webp 133w, https://muuktest.com/hs-fs/hubfs/website/icons/Discs.webp?width=159&amp;name=Discs.webp 159w">
+        </div>
+        
+
+        
+        
+        
+
+        <div class="cards__content">
+          <div id="hs_cos_wrapper_widget_1763685293808_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_rich_text cards__content-text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_rich_text" data-hs-cos-field="text_content"><h4>Seamless Integration</h4>
+<p>Fits into your DevOps workflow. Trigger tests via your CI pipeline and get results in tools like Jira, Slack, and Teams.</p></div> 
+
+          
+          
+
+          
+
+        </div>
+        
+    </div>
+    
+    <div class="cards__item 2 aos-init aos-animate" data-aos="zoom-in" data-aos-once="true" data-aos-duration="500" data-aos-delay="">
+      
+        
+         
+        
+
+        
+        
+        <div class="cards__content-image image_block cards--image-top">
+          
+          <img alt="Zero Maintenance" loading="lazy" width="53" heigh="51" sizes="(max-width: 53px) 100vw, 53px" data-saved-src-removed="https://muuktest.com/hs-fs/hubfs/website/icons/Zero%20Maintenance.png?width=53&amp;name=Zero%20Maintenance.png" data-saved-srcset-removed="https://muuktest.com/hs-fs/hubfs/website/icons/Zero%20Maintenance.png?width=27&amp;name=Zero%20Maintenance.png 27w, https://muuktest.com/hs-fs/hubfs/website/icons/Zero%20Maintenance.png?width=53&amp;name=Zero%20Maintenance.png 53w, https://muuktest.com/hs-fs/hubfs/website/icons/Zero%20Maintenance.png?width=80&amp;name=Zero%20Maintenance.png 80w, https://muuktest.com/hs-fs/hubfs/website/icons/Zero%20Maintenance.png?width=106&amp;name=Zero%20Maintenance.png 106w, https://muuktest.com/hs-fs/hubfs/website/icons/Zero%20Maintenance.png?width=133&amp;name=Zero%20Maintenance.png 133w, https://muuktest.com/hs-fs/hubfs/website/icons/Zero%20Maintenance.png?width=159&amp;name=Zero%20Maintenance.png 159w">
+        </div>
+        
+
+        
+        
+        
+
+        <div class="cards__content">
+          <div id="hs_cos_wrapper_widget_1763685293808_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_rich_text cards__content-text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_rich_text" data-hs-cos-field="text_content"><h4>Engineer Focus</h4>
+<p>Free your developers to focus on building new features instead of constantly fixing regressions.</p></div> 
+
+          
+          
+
+          
+
+        </div>
+        
+    </div>
+    
+  </section>
+</div></div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-26 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1766367573243" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+<div class="bg-overlay" data-overlay-location="section">
+  
+
+  
+  <div class="bg-overlay__overlay"></div>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-27 dnd-section dnd_area-row-7-max-width-section-centering">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-cell dnd-column" style="" data-widget-type="cell" data-x="0" data-w="12">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-28 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_module_17638713007587" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+
+
+<div class="custom-font-text ">
+  <div id="hs_cos_wrapper_module_17638713007587_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_rich_text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_rich_text" data-hs-cos-field="text"><h2>FAQS</h2></div>
+</div></div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-29 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_module_17638713007588" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+
+
+<div class="custom-font-text aos-init" data-aos="fade-up" data-aos-once="false" data-aos-duration="1000" data-aos-delay="500">
+  <div id="hs_cos_wrapper_module_17638713007588_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_rich_text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_rich_text" data-hs-cos-field="text"><h3 data-sb-hidden="true">Everything you need to know to get started.</h3></div>
+</div></div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-30 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1762921467553" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<section id="widget_1762921467553" class="accordion" data-icon-variation="rotate">
+  
+  <div class="accordion-item" data-index="1">
+    
+    <header class="accordion-header" data-index="1">
+      
+      <div class="accordion__header-text">
+        
+        <h5 class="accordion-title mb-0">
+          What is regression testing in QA?
+          </h5>
+          
+          
+        
+      </div>
+      
+      <figure class="accordion__icon accordion__close-icon">
+        
+        
+
+        
+        
+        
+        
+        <img alt="AccordionRightArrow" loading="lazy" width="7" height="14" sizes="(max-width: 7px) 100vw, 7px" data-saved-src-removed="https://muuktest.com/hs-fs/hubfs/website/icons/AccordionRightArrow.png?width=7&amp;height=14&amp;name=AccordionRightArrow.png" data-saved-srcset-removed="https://muuktest.com/hs-fs/hubfs/website/icons/AccordionRightArrow.png?width=4&amp;height=7&amp;name=AccordionRightArrow.png 4w, https://muuktest.com/hs-fs/hubfs/website/icons/AccordionRightArrow.png?width=7&amp;height=14&amp;name=AccordionRightArrow.png 7w, https://muuktest.com/hs-fs/hubfs/website/icons/AccordionRightArrow.png?width=11&amp;height=21&amp;name=AccordionRightArrow.png 11w, https://muuktest.com/hs-fs/hubfs/website/icons/AccordionRightArrow.png?width=14&amp;height=28&amp;name=AccordionRightArrow.png 14w, https://muuktest.com/hs-fs/hubfs/website/icons/AccordionRightArrow.png?width=18&amp;height=35&amp;name=AccordionRightArrow.png 18w, https://muuktest.com/hs-fs/hubfs/website/icons/AccordionRightArrow.png?width=21&amp;height=42&amp;name=AccordionRightArrow.png 21w">
+          
+        
+      </figure>
+      
+      <figure class="accordion__icon accordion__open-icon">
+        
+        
+        <span id="hs_cos_wrapper_widget_1762921467553_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_icon" style="" data-hs-cos-general-type="widget" data-hs-cos-type="icon"><svg version="1.0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" aria-hidden="true"></svg></span>
+         
+        
+      </figure>
+    </header>
+    
+    <div class="accordion-content">
+      
+      <div class="accordion-content__inner">
+        <p>Regression testing in software testing means re-running existing test cases to confirm that new code changes haven’t broken previously working functionality. For example, after an app update, regression tests re-check all related features (like editing profile info or changing a password) to ensure they still work. It's a critical safeguard to catch any "regressions" caused by the latest changes before deployment.</p>
+      </div>
+    </div>
+  </div>
+  
+  <div class="accordion-item" data-index="2">
+    
+    <header class="accordion-header" data-index="2">
+      
+      <div class="accordion__header-text">
+        
+        <h5 class="accordion-title mb-0">
+          How does MuukTest automate regression testing?
+          </h5>
+          
+          
+        
+      </div>
+      
+      <figure class="accordion__icon accordion__close-icon">
+        
+        
+
+        
+        
+        
+        
+        <img alt="AccordionRightArrow" loading="lazy" width="7" height="14" sizes="(max-width: 7px) 100vw, 7px" data-saved-src-removed="https://muuktest.com/hs-fs/hubfs/website/icons/AccordionRightArrow.png?width=7&amp;height=14&amp;name=AccordionRightArrow.png" data-saved-srcset-removed="https://muuktest.com/hs-fs/hubfs/website/icons/AccordionRightArrow.png?width=4&amp;height=7&amp;name=AccordionRightArrow.png 4w, https://muuktest.com/hs-fs/hubfs/website/icons/AccordionRightArrow.png?width=7&amp;height=14&amp;name=AccordionRightArrow.png 7w, https://muuktest.com/hs-fs/hubfs/website/icons/AccordionRightArrow.png?width=11&amp;height=21&amp;name=AccordionRightArrow.png 11w, https://muuktest.com/hs-fs/hubfs/website/icons/AccordionRightArrow.png?width=14&amp;height=28&amp;name=AccordionRightArrow.png 14w, https://muuktest.com/hs-fs/hubfs/website/icons/AccordionRightArrow.png?width=18&amp;height=35&amp;name=AccordionRightArrow.png 18w, https://muuktest.com/hs-fs/hubfs/website/icons/AccordionRightArrow.png?width=21&amp;height=42&amp;name=AccordionRightArrow.png 21w">
+          
+        
+      </figure>
+      
+      <figure class="accordion__icon accordion__open-icon">
+        
+        
+        <span id="hs_cos_wrapper_widget_1762921467553_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_icon" style="" data-hs-cos-general-type="widget" data-hs-cos-type="icon"><svg version="1.0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" aria-hidden="true"></svg></span>
+         
+        
+      </figure>
+    </header>
+    
+    <div class="accordion-content">
+      
+      <div class="accordion-content__inner">
+        <p>MuukTest uses our E-A-T approach (Expert + Agent + Test Platform) for high-quality automated regression testing. Our AI agents (Amikoo) quickly generate and update Playwright-based tests, while our QA experts select critical scenarios and validate results. This hybrid model ensures you get a constantly maintained, reliable regression test suite that runs at the speed of automation with the intelligence of human oversight.</p>
+      </div>
+    </div>
+  </div>
+  
+  <div class="accordion-item" data-index="3">
+    
+    <header class="accordion-header" data-index="3">
+      
+      <div class="accordion__header-text">
+        
+        <h5 class="accordion-title mb-0">
+          Can MuukTest integrate with CI/CD for continuous regression testing?
+          </h5>
+          
+          
+        
+      </div>
+      
+      <figure class="accordion__icon accordion__close-icon">
+        
+        
+
+        
+        
+        
+        
+        <img alt="AccordionRightArrow" loading="lazy" width="7" height="14" sizes="(max-width: 7px) 100vw, 7px" data-saved-src-removed="https://muuktest.com/hs-fs/hubfs/website/icons/AccordionRightArrow.png?width=7&amp;height=14&amp;name=AccordionRightArrow.png" data-saved-srcset-removed="https://muuktest.com/hs-fs/hubfs/website/icons/AccordionRightArrow.png?width=4&amp;height=7&amp;name=AccordionRightArrow.png 4w, https://muuktest.com/hs-fs/hubfs/website/icons/AccordionRightArrow.png?width=7&amp;height=14&amp;name=AccordionRightArrow.png 7w, https://muuktest.com/hs-fs/hubfs/website/icons/AccordionRightArrow.png?width=11&amp;height=21&amp;name=AccordionRightArrow.png 11w, https://muuktest.com/hs-fs/hubfs/website/icons/AccordionRightArrow.png?width=14&amp;height=28&amp;name=AccordionRightArrow.png 14w, https://muuktest.com/hs-fs/hubfs/website/icons/AccordionRightArrow.png?width=18&amp;height=35&amp;name=AccordionRightArrow.png 18w, https://muuktest.com/hs-fs/hubfs/website/icons/AccordionRightArrow.png?width=21&amp;height=42&amp;name=AccordionRightArrow.png 21w">
+          
+        
+      </figure>
+      
+      <figure class="accordion__icon accordion__open-icon">
+        
+        
+        <span id="hs_cos_wrapper_widget_1762921467553_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_icon" style="" data-hs-cos-general-type="widget" data-hs-cos-type="icon"><svg version="1.0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" aria-hidden="true"></svg></span>
+         
+        
+      </figure>
+    </header>
+    
+    <div class="accordion-content">
+      
+      <div class="accordion-content__inner">
+        <p>Yes. MuukTest is a continuous regression testing software. We integrate seamlessly with your CI/CD pipeline (Jenkins, GitHub Actions, etc.) to run your full regression test suite automatically after each build or deployment. Using our flexible API and CLI, we adapt to your stack, enabling fully automated, background testing that sends real-time results and alerts to Jira, Slack, and Teams. This ensures regression testing is performed continuously, minimizing the time to feedback.</p>
+      </div>
+    </div>
+  </div>
+  
+  <div class="accordion-item" data-index="4">
+    
+    <header class="accordion-header" data-index="4">
+      
+      <div class="accordion__header-text">
+        
+        <h5 class="accordion-title mb-0">
+          What’s the difference between smoke testing and regression testing?
+          </h5>
+          
+          
+        
+      </div>
+      
+      <figure class="accordion__icon accordion__close-icon">
+        
+        
+
+        
+        
+        
+        
+        <img alt="AccordionRightArrow" loading="lazy" width="7" height="14" sizes="(max-width: 7px) 100vw, 7px" data-saved-src-removed="https://muuktest.com/hs-fs/hubfs/website/icons/AccordionRightArrow.png?width=7&amp;height=14&amp;name=AccordionRightArrow.png" data-saved-srcset-removed="https://muuktest.com/hs-fs/hubfs/website/icons/AccordionRightArrow.png?width=4&amp;height=7&amp;name=AccordionRightArrow.png 4w, https://muuktest.com/hs-fs/hubfs/website/icons/AccordionRightArrow.png?width=7&amp;height=14&amp;name=AccordionRightArrow.png 7w, https://muuktest.com/hs-fs/hubfs/website/icons/AccordionRightArrow.png?width=11&amp;height=21&amp;name=AccordionRightArrow.png 11w, https://muuktest.com/hs-fs/hubfs/website/icons/AccordionRightArrow.png?width=14&amp;height=28&amp;name=AccordionRightArrow.png 14w, https://muuktest.com/hs-fs/hubfs/website/icons/AccordionRightArrow.png?width=18&amp;height=35&amp;name=AccordionRightArrow.png 18w, https://muuktest.com/hs-fs/hubfs/website/icons/AccordionRightArrow.png?width=21&amp;height=42&amp;name=AccordionRightArrow.png 21w">
+          
+        
+      </figure>
+      
+      <figure class="accordion__icon accordion__open-icon">
+        
+        
+        <span id="hs_cos_wrapper_widget_1762921467553_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_icon" style="" data-hs-cos-general-type="widget" data-hs-cos-type="icon"><svg version="1.0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" aria-hidden="true"></svg></span>
+         
+        
+      </figure>
+    </header>
+    
+    <div class="accordion-content">
+      
+      <div class="accordion-content__inner">
+        <p>Smoke testing is a shallow check of core features to ensure the build is stable. It answers: "Does the application basically work?" Regression testing, in contrast, is a thorough re-testing of existing functionality after changes have been made. Think of smoke tests as a quick health check, and regression testing as a complete physical exam for your software after updates.</p>
+      </div>
+    </div>
+  </div>
+  
+  <div class="accordion-item" data-index="5">
+    
+    <header class="accordion-header" data-index="5">
+      
+      <div class="accordion__header-text">
+        
+        <h5 class="accordion-title mb-0">
+          Is AI regression testing reliable?
+          </h5>
+          
+          
+        
+      </div>
+      
+      <figure class="accordion__icon accordion__close-icon">
+        
+        
+
+        
+        
+        
+        
+        <img alt="AccordionRightArrow" loading="lazy" width="7" height="14" sizes="(max-width: 7px) 100vw, 7px" data-saved-src-removed="https://muuktest.com/hs-fs/hubfs/website/icons/AccordionRightArrow.png?width=7&amp;height=14&amp;name=AccordionRightArrow.png" data-saved-srcset-removed="https://muuktest.com/hs-fs/hubfs/website/icons/AccordionRightArrow.png?width=4&amp;height=7&amp;name=AccordionRightArrow.png 4w, https://muuktest.com/hs-fs/hubfs/website/icons/AccordionRightArrow.png?width=7&amp;height=14&amp;name=AccordionRightArrow.png 7w, https://muuktest.com/hs-fs/hubfs/website/icons/AccordionRightArrow.png?width=11&amp;height=21&amp;name=AccordionRightArrow.png 11w, https://muuktest.com/hs-fs/hubfs/website/icons/AccordionRightArrow.png?width=14&amp;height=28&amp;name=AccordionRightArrow.png 14w, https://muuktest.com/hs-fs/hubfs/website/icons/AccordionRightArrow.png?width=18&amp;height=35&amp;name=AccordionRightArrow.png 18w, https://muuktest.com/hs-fs/hubfs/website/icons/AccordionRightArrow.png?width=21&amp;height=42&amp;name=AccordionRightArrow.png 21w">
+          
+        
+      </figure>
+      
+      <figure class="accordion__icon accordion__open-icon">
+        
+        
+        <span id="hs_cos_wrapper_widget_1762921467553_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_icon" style="" data-hs-cos-general-type="widget" data-hs-cos-type="icon"><svg version="1.0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" aria-hidden="true"></svg></span>
+         
+        
+      </figure>
+    </header>
+    
+    <div class="accordion-content">
+      
+      <div class="accordion-content__inner">
+        <p>Absolutely. MuukTest’s AI-based regression testing software is made reliable by our hybrid model. The AI handles rapid test creation, execution, and fixing for scale and speed. Our human QA engineers ensure reliability by reviewing complex scenarios and validating results. This combination of AI efficiency and human expertise guarantees highly reliable automated regression testing: the speed of automation with the quality assurance of experienced testers.</p>
+      </div>
+    </div>
+  </div>
+  
+</section></div>
+
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-31 dnd_area-row-8-max-width-section-centering dnd-section">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-cell dnd-column" style="" data-widget-type="cell" data-x="0" data-w="12">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-32 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1763436865364" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+
+
+<div class="custom-font-text ">
+  <div id="hs_cos_wrapper_widget_1763436865364_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_rich_text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_rich_text" data-hs-cos-field="text"><h3>&nbsp;Automated Regression Testing in days, not months&nbsp;</h3></div>
+</div></div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-33 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1763437919358" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+
+
+<div class="custom-font-text ">
+  <div id="hs_cos_wrapper_widget_1763437919358_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_rich_text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_rich_text" data-hs-cos-field="text"><p>Move fast without breaking trust. Let MuukTest’s AI regression testing software handle the heavy lifting so your team can focus on innovation and growth.</p></div>
+</div></div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-34 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1763438115625" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+
+
+<div class="custom-font-text ">
+  <div id="hs_cos_wrapper_widget_1763438115625_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_rich_text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_rich_text" data-hs-cos-field="text"><h3>Speak with an expert</h3></div>
+</div></div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-35 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1787356916585" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+
+
+
+
+<div class="button--center button--center-tablet button--center-mobile ">
+  
+  
+  
+  	
+
+  <a href="https://muuktest.com/book-a-demo" class="button  button--secondary button--regular button--icon-right " id="button_widget_1787356916585" rel="">
+
+    <div class="border-gradient">
+    </div>
+
+        
+    <span class="button__text">Book a demo</span>
+    
+    </a> 
+</div></div>
+
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+</div>
+</main>
+
+
+      
+      
+        
+          
+      
+          
+           
+             
+          
+               
+            
+              
+                <div data-global-resource-path="muuklabs_theme/templates/partials/footer.html"><div class="container-fluid footer px-0">
+<div class="row-fluid-wrapper">
+<div class="row-fluid">
+<div class="span12 widget-span widget-type-cell " style="" data-widget-type="cell" data-x="0" data-w="12">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-1 footer_drag_drop-row-0-max-width-section-centering footer_drag_drop-row-0-padding dnd-section">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-cell dnd-column" style="" data-widget-type="cell" data-x="0" data-w="12">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-2 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1762920089103" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+<hr></div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-3 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1762920222970" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+<div class="custom-spacing"></div>
+
+
+
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-4 cell_17629198525383-row-2-vertical-alignment dnd-row">
+<div class="row-fluid ">
+<div class="span3 widget-span widget-type-cell cell_1762920593024-vertical-alignment cell_1762920593024-padding dnd-column" style="" data-widget-type="cell" data-x="0" data-w="3">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-5 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1762920245572" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+
+
+<div class="custom-font-text ">
+  <div id="hs_cos_wrapper_widget_1762920245572_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_rich_text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_rich_text" data-hs-cos-field="text"><p style="font-size: 18px;">Approach</p></div>
+</div></div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-6 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1762920587575" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+
+
+<div class="icon-list" id="widget_1762920587575">
+	
+	
+	
+	
+	
+	
+	
+	<a href="https://muuktest.com/approach/startups">
+		
+		<div class="icon-list__item d-flex align-items-start aos-init" data-aos="none" data-aos-once="false" data-aos-anchor="#widget_1762920587575" data-aos-duration="500" data-aos-delay="300">
+      
+			<div class="icon-list__text">
+				<p>Startups</p>
+			</div>
+		</div>
+		
+	</a>
+	
+	
+	
+	
+	
+	
+	
+	
+	<a href="https://muuktest.com/approach/scaleups">
+		
+		<div class="icon-list__item d-flex align-items-start aos-init" data-aos="none" data-aos-once="false" data-aos-anchor="#widget_1762920587575" data-aos-duration="500" data-aos-delay="400">
+      
+			<div class="icon-list__text">
+				<p>Scaleups</p>
+			</div>
+		</div>
+		
+	</a>
+	
+	
+	
+	
+	
+	
+	
+	
+	<a href="https://muuktest.com/approach/diy-testing-tools">
+		
+		<div class="icon-list__item d-flex align-items-start aos-init" data-aos="none" data-aos-once="false" data-aos-anchor="#widget_1762920587575" data-aos-duration="500" data-aos-delay="500">
+      
+			<div class="icon-list__text">
+				<p>DIY Testing Tools</p>
+			</div>
+		</div>
+		
+	</a>
+	
+	
+	
+	
+	
+	
+	
+	
+	<a href="https://muuktest.com/approach/ai-automation-services">
+		
+		<div class="icon-list__item d-flex align-items-start aos-init" data-aos="none" data-aos-once="false" data-aos-anchor="#widget_1762920587575" data-aos-duration="500" data-aos-delay="600">
+      
+			<div class="icon-list__text">
+				<p>AI Automation Services</p>
+			</div>
+		</div>
+		
+	</a>
+	
+	
+	
+	
+	
+	
+	
+	
+	<a href="https://muuktest.com/approach/traditional-qa-outsourcing">
+		
+		<div class="icon-list__item d-flex align-items-start aos-init" data-aos="none" data-aos-once="false" data-aos-anchor="#widget_1762920587575" data-aos-duration="500" data-aos-delay="700">
+      
+			<div class="icon-list__text">
+				<p>Traditional QA outsourcing</p>
+			</div>
+		</div>
+		
+	</a>
+	
+	
+</div></div>
+
+</div>
+</div>
+</div>
+
+</div>
+<div class="span2 widget-span widget-type-cell cell_1762920771572-padding cell_1762920771572-vertical-alignment dnd-column" style="" data-widget-type="cell" data-x="3" data-w="2">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-7 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_module_1762920771573" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+
+
+<div class="custom-font-text ">
+  <div id="hs_cos_wrapper_module_1762920771573_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_rich_text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_rich_text" data-hs-cos-field="text"><p style="font-size: 18px;">Resources</p></div>
+</div></div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-8 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_module_17629207715732" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+
+
+<div class="icon-list" id="module_17629207715732">
+	
+	
+	
+	
+	
+	
+	
+	<a href="https://muuktest.com/blog">
+		
+		<div class="icon-list__item d-flex align-items-start aos-init" data-aos="none" data-aos-once="false" data-aos-anchor="#module_17629207715732" data-aos-duration="500" data-aos-delay="300">
+      
+			<div class="icon-list__text">
+				<p>Blog</p>
+			</div>
+		</div>
+		
+	</a>
+	
+	
+	
+	
+	
+	
+	
+	
+	<a href="https://muuktest.com/videos">
+		
+		<div class="icon-list__item d-flex align-items-start aos-init" data-aos="none" data-aos-once="false" data-aos-anchor="#module_17629207715732" data-aos-duration="500" data-aos-delay="400">
+      
+			<div class="icon-list__text">
+				<p>Videos</p>
+			</div>
+		</div>
+		
+	</a>
+	
+	
+	
+	
+	
+	
+	
+	
+	<a href="https://muuktest.com/qa-guides">
+		
+		<div class="icon-list__item d-flex align-items-start aos-init" data-aos="none" data-aos-once="false" data-aos-anchor="#module_17629207715732" data-aos-duration="500" data-aos-delay="500">
+      
+			<div class="icon-list__text">
+				<p>QA Guides</p>
+			</div>
+		</div>
+		
+	</a>
+	
+	
+</div></div>
+
+</div>
+</div>
+</div>
+
+</div>
+<div class="span3 widget-span widget-type-cell cell_1762920774603-vertical-alignment cell_1762920774603-padding dnd-column" style="" data-widget-type="cell" data-x="5" data-w="3">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-9 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_module_17629207746034" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+
+
+<div class="custom-font-text ">
+  <div id="hs_cos_wrapper_module_17629207746034_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_rich_text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_rich_text" data-hs-cos-field="text"><p style="font-size: 18px;">Company</p></div>
+</div></div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-10 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_module_17629207746035" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+
+
+<div class="icon-list" id="module_17629207746035">
+	
+	
+	
+	
+	
+	
+	
+	<a href="https://muuktest.com/our-story">
+		
+		<div class="icon-list__item d-flex align-items-start aos-init" data-aos="none" data-aos-once="false" data-aos-anchor="#module_17629207746035" data-aos-duration="500" data-aos-delay="300">
+      
+			<div class="icon-list__text">
+				<p>Our Story</p>
+			</div>
+		</div>
+		
+	</a>
+	
+	
+	
+	
+	
+	
+	
+	
+	<a href="https://muuktest.com/careers">
+		
+		<div class="icon-list__item d-flex align-items-start aos-init" data-aos="none" data-aos-once="false" data-aos-anchor="#module_17629207746035" data-aos-duration="500" data-aos-delay="400">
+      
+			<div class="icon-list__text">
+				<p>Careers</p>
+			</div>
+		</div>
+		
+	</a>
+	
+	
+</div></div>
+
+</div>
+</div>
+</div>
+
+</div>
+<div class="span4 widget-span widget-type-cell cell_1762921204625-vertical-alignment dnd-column" style="" data-widget-type="cell" data-x="8" data-w="4">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-11 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1767899343287" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+
+
+
+
+<div class="button--center button--center-tablet button--center-mobile ">
+  
+  
+  
+  	
+
+  <a href="https://muuktest.com/contact-us" class="button  button--secondary button--large button--icon-right " id="button_widget_1767899343287" rel="">
+
+    <div class="border-gradient">
+    </div>
+
+        
+    <span class="button__text">Let's Talk</span>
+    
+    </a> 
+</div></div>
+
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-12 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_module_1762920250181" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+<div class="custom-spacing"></div>
+
+
+
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-13 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_module_1762920264091" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+<hr></div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-14 cell_17629198525383-row-5-vertical-alignment cell_17629198525383-row-5-padding dnd-row">
+<div class="row-fluid ">
+<div class="span6 widget-span widget-type-cell dnd-column cell_1762920327930-vertical-alignment cell_1762920327930-padding" style="" data-widget-type="cell" data-x="0" data-w="6">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-15 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1762920284299" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+<div class="featured-image aos-init" id="widget_1762920284299" data-aos="none" data-aos-once="false" data-aos-duration="700" data-aos-delay="0">
+	
+	
+	<div class="">
+		
+			
+			<div class="featured-image__image">
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+<picture>
+    
+    
+    
+    
+    
+
+    <source media="(min-width: 1600px)" data-saved-srcset-removed="https://6035238.fs1.hubspotusercontent-na1.net/hubfs/6035238/website/logos/Muuk_Test.svg">
+    
+    
+    
+    
+    
+
+    <source media="(min-width: 960px)" data-saved-srcset-removed="https://6035238.fs1.hubspotusercontent-na1.net/hubfs/6035238/website/logos/Muuk_Test.svg">
+    
+    
+    
+    
+    
+
+    <source media="(min-width: 480px)" data-saved-srcset-removed="https://6035238.fs1.hubspotusercontent-na1.net/hubfs/6035238/website/logos/Muuk_Test.svg">
+    
+    
+    
+    
+    
+
+    <source media="(min-width: 320px)" data-saved-srcset-removed="https://6035238.fs1.hubspotusercontent-na1.net/hubfs/6035238/website/logos/Muuk_Test.svg">
+    
+
+    <img class="aos-init" alt="Muuk_Test" title="Muuk_Test" max-width="100%" loading="lazy" data-aos="none" data-aos-once="false" data-aos-duration="700" data-aos-delay="0" data-saved-src-removed="https://muuktest.com/hubfs/website/logos/Muuk_Test.svg">
+</picture>
+      </div>
+      
+			
+			
+	</div>
+</div></div>
+
+</div>
+</div>
+</div>
+
+</div>
+<div class="span6 widget-span widget-type-cell cell_17629203279303-vertical-alignment dnd-column" style="" data-widget-type="cell" data-x="6" data-w="6">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-16 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1762920327628" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+
+
+<div class="custom-font-text ">
+  <div id="hs_cos_wrapper_widget_1762920327628_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_rich_text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_rich_text" data-hs-cos-field="text"><p>© 2026 Muuk Test. All rights reserved.</p></div>
+</div></div>
+
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-17 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_module_1768575339594" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+<hr></div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-18 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_module_1768575378256" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+<div class="custom-spacing"></div>
+
+
+
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-19 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1768575226086" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module widget-type-simple_menu" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module"><span id="hs_cos_wrapper_widget_1768575226086_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_simple_menu" style="" data-hs-cos-general-type="widget" data-hs-cos-type="simple_menu"><div id="hs_menu_wrapper_widget_1768575226086_" class="hs-menu-wrapper active-branch flyouts hs-menu-flow-horizontal" role="navigation" data-sitemap-name="" data-menu-id="" aria-label="Navigation Menu">
+ <ul role="menu">
+  <li class="hs-menu-item hs-menu-depth-1" role="none"><a href="https://muuktest.com/terms-and-conditions" role="menuitem" target="_self">Terms and Conditions</a></li>
+  <li class="hs-menu-item hs-menu-depth-1" role="none"><a href="https://muuktest.com/terms-of-use" role="menuitem" target="_self">Terms of Use</a></li>
+  <li class="hs-menu-item hs-menu-depth-1" role="none"><a href="https://muuktest.com/privacy-policy" role="menuitem" target="_self">Privacy Policy</a></li>
+  <li class="hs-menu-item hs-menu-depth-1" role="none"><a href="https://muuktest.com/cookie-policy" role="menuitem" target="_self">Cookie Policy</a></li>
+ </ul>
+</div></span></div>
+
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+</div></div>
+              
+               
+            
+          
+      
+         
+      
+    </div>     
+    
+    
+      
+    
+    
+    
+    
+    
+    
+    
+
+
+
+
+
+      
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+<div id="hs-banner-parent" style="--hs-banner-color:#000000;--hs-banner-text-color:#FFFFFF;--hs-banner-settings-text-color:#0ABDED;--hs-banner-width:43em;--hs-banner-padding:1em;--hs-banner-corners:12px;--hs-banner-button-corners:0.5em;--hs-banner-accept-color:#FFFFFF;--hs-banner-accept-text-color:#000000;--hs-banner-accept-border-color:#0ABDED;--hs-banner-decline-color:#000000;--hs-banner-decline-text-color:#ffffff;--hs-banner-decline-border-color:#0ABDED;--hs-banner-close-button-display:flex;--hs-banner-inset:auto 0 32px 0;--hs-banner-translate-y:0;--hs-banner-modal-color:#fafbff;--hs-banner-modal-text-color:#15295a;--hs-banner-modal-padding:2em;--hs-banner-modal-width:50em;--hs-banner-modal-corners:12px;--hs-banner-modal-button-corners:3em;--hs-banner-modal-accept-color:#425b76;--hs-banner-modal-accept-text-color:#fafbff;--hs-banner-modal-accept-border-color:#425b76;--hs-banner-modal-decline-color:#425b76;--hs-banner-modal-decline-text-color:#fafbff;--hs-banner-modal-decline-border-color:#425b76;--hs-banner-modal-save-color:#fafbff;--hs-banner-modal-save-text-color:#425b76;--hs-banner-modal-save-border-color:#425b76;--hs-banner-modal-category-corners:12px;--hs-banner-modal-cateogry-color:#ffffff;--hs-banner-modal-category-text-color:#15295a;--hs-banner-modal-toggle-on-color:#425b76;--hs-banner-modal-toggle-off-color:#f1f1f1;--hs-banner-font-family:Montserrat;--hs-banner-font-size:14px"><div id="hs-eu-cookie-confirmation" class="hs-banner-optimization-animation" data-nosnippet="true" role="dialog" aria-describedby="hs-eu-policy-wording" aria-label="Cookie banner" tabindex="-1"><div id="hs-eu-cookie-confirmation-inner"><div id="hs-eu-header-container"><button id="hs-eu-close-button" class="hs-close-button" aria-label="Dismiss cookie banner" tabindex="0"><svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" viewBox="0 0 32 32"></svg></button></div><div id="hs-eu-policy-wording"><div><p>We use cookies and similar technologies to improve your experience and our website, and to analyze our traffic. Use of our website and any of our services represents your consent to the use of these technologies and acceptance of our &nbsp;<a href="https://muuktest.com/terms-of-use" title="Terms of Service" target="_blank" rel="noopener"><span>Terms of Service</span></a> and <a href="https://muuktest.com/privacy-policy" title="Privacy Policy" target="_blank" rel="noopener"><span>Privacy Policy</span></a></p></div></div><div id="hs-eu-cookie-confirmation-buttons-area"><div id="hs-eu-confirmation-button-group"><button id="hs-eu-cookie-settings-button" aria-label="Manage Preferences" tabindex="0">Manage Preferences</button><div id="hs-eu-opt-in-buttons"><button id="hs-eu-confirmation-button" aria-label="Accept" tabindex="0">Accept</button><button id="hs-eu-decline-button" aria-label="Decline" tabindex="0">Decline</button></div></div></div></div></div></div>
+<div class="go2933276541 go2369186930" id="hs-web-interactives-top-anchor"><div id="hs-interactives-modal-overlay" class="go1632949049"></div></div>
+<div class="go2933276541 go1348078617" id="hs-web-interactives-bottom-anchor"></div>
+<div id="hs-web-interactives-floating-container">
+  <div id="hs-web-interactives-floating-top-left-anchor" class="go2417249464 go613305155">
+  </div>
+  <div id="hs-web-interactives-floating-top-right-anchor" class="go2417249464 go471583506">
+  </div>
+  <div id="hs-web-interactives-floating-bottom-left-anchor" class="go2417249464 go3921366393">
+  </div>
+  <div id="hs-web-interactives-floating-bottom-right-anchor" class="go2417249464 go3967842156">
+  </div>
+</div>
+
+</body></html>

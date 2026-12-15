@@ -1,0 +1,2790 @@
+{
+  "tool": "suite-builder",
+  "kind": "templates",
+  "version": 2,
+  "startUrl": "https://muuktest.com/",
+  "origin": "https://muuktest.com",
+  "pagesRead": 93,
+  "menu": [
+    {
+      "to": "https://muuktest.com/amikoo-ai-qa-agents",
+      "href": "https://muuktest.com/amikoo-ai-qa-agents",
+      "text": "The A-Team",
+      "hidden": true,
+      "region": "header",
+      "seenOn": "https://muuktest.com/",
+      "template": "amikoo-ai-qa-agents"
+    },
+    {
+      "to": "https://muuktest.com/approach/startups",
+      "href": "https://muuktest.com/approach/startups",
+      "text": "Startups",
+      "seenOn": "https://muuktest.com/",
+      "template": "approach"
+    },
+    {
+      "to": "https://muuktest.com/approach/scaleups",
+      "href": "https://muuktest.com/approach/scaleups",
+      "text": "Scaleups",
+      "seenOn": "https://muuktest.com/",
+      "template": "approach"
+    },
+    {
+      "to": "https://muuktest.com/approach/diy-testing-tools",
+      "href": "https://muuktest.com/approach/diy-testing-tools",
+      "text": "DIY Testing Tools",
+      "seenOn": "https://muuktest.com/",
+      "template": "approach"
+    },
+    {
+      "to": "https://muuktest.com/approach/ai-automation-services",
+      "href": "https://muuktest.com/approach/ai-automation-services",
+      "text": "AI Automation Services",
+      "seenOn": "https://muuktest.com/",
+      "template": "approach"
+    },
+    {
+      "to": "https://muuktest.com/approach/traditional-qa-outsourcing",
+      "href": "https://muuktest.com/approach/traditional-qa-outsourcing",
+      "text": "Traditional QA outsourcing",
+      "seenOn": "https://muuktest.com/",
+      "template": "approach"
+    },
+    {
+      "to": "https://muuktest.com/solutions/integration-testing",
+      "href": "https://muuktest.com/solutions/integration-testing",
+      "text": "API/Integration Testing",
+      "hidden": true,
+      "region": "header",
+      "seenOn": "https://muuktest.com/",
+      "template": "solution"
+    },
+    {
+      "to": "https://muuktest.com/solutions/functional-testing",
+      "href": "https://muuktest.com/solutions/functional-testing",
+      "text": "Functional Testing",
+      "hidden": true,
+      "region": "header",
+      "seenOn": "https://muuktest.com/",
+      "template": "solution"
+    },
+    {
+      "to": "https://muuktest.com/solutions/end-to-end-testing",
+      "href": "https://muuktest.com/solutions/end-to-end-testing",
+      "text": "End to End Testing",
+      "hidden": true,
+      "region": "header",
+      "seenOn": "https://muuktest.com/",
+      "template": "solution"
+    },
+    {
+      "to": "https://muuktest.com/solutions/exploratory-testing",
+      "href": "https://muuktest.com/solutions/exploratory-testing",
+      "text": "Exploratory Testing",
+      "hidden": true,
+      "region": "header",
+      "seenOn": "https://muuktest.com/",
+      "template": "solution"
+    },
+    {
+      "to": "https://muuktest.com/solutions/regression-testing",
+      "href": "https://muuktest.com/solutions/regression-testing",
+      "text": "Regression Testing",
+      "hidden": true,
+      "region": "header",
+      "seenOn": "https://muuktest.com/",
+      "template": "solution"
+    },
+    {
+      "to": "https://muuktest.com/solutions/load-performance-stress",
+      "href": "https://muuktest.com/solutions/load-performance-stress",
+      "text": "Load/Performance/Stress",
+      "hidden": true,
+      "region": "header",
+      "seenOn": "https://muuktest.com/",
+      "template": "solution"
+    },
+    {
+      "to": "https://muuktest.com/pricing",
+      "href": "https://muuktest.com/pricing",
+      "text": "Pricing",
+      "region": "header",
+      "seenOn": "https://muuktest.com/",
+      "template": "pricing"
+    },
+    {
+      "to": "https://muuktest.com/case-studies",
+      "href": "https://muuktest.com/case-studies",
+      "text": "Case Studies",
+      "region": "header",
+      "seenOn": "https://muuktest.com/",
+      "template": "case-studies-list"
+    },
+    {
+      "to": "https://muuktest.com/our-story",
+      "href": "https://muuktest.com/our-story",
+      "text": "Our Story",
+      "seenOn": "https://muuktest.com/",
+      "template": "our-story"
+    },
+    {
+      "to": "https://muuktest.com/careers",
+      "href": "https://muuktest.com/careers",
+      "text": "Careers",
+      "seenOn": "https://muuktest.com/",
+      "template": "careers"
+    },
+    {
+      "to": "https://muuktest.com/blog",
+      "href": "https://muuktest.com/blog",
+      "text": "Blog",
+      "seenOn": "https://muuktest.com/",
+      "template": "blog-list"
+    },
+    {
+      "to": "https://muuktest.com/videos",
+      "href": "https://muuktest.com/videos",
+      "text": "Videos",
+      "seenOn": "https://muuktest.com/",
+      "template": "videos"
+    },
+    {
+      "to": "https://muuktest.com/qa-guides",
+      "href": "https://muuktest.com/qa-guides",
+      "text": "QA Guides",
+      "seenOn": "https://muuktest.com/",
+      "template": "qa-guides"
+    },
+    {
+      "to": "https://muuktest.com/contact",
+      "href": "https://muuktest.com/contact",
+      "text": "Contact Us",
+      "hidden": true,
+      "region": "header",
+      "seenOn": "https://muuktest.com/",
+      "template": "contact"
+    },
+    {
+      "to": "https://muuktest.com/book-a-demo",
+      "href": "https://muuktest.com/book-a-demo",
+      "text": "Book A Demo",
+      "region": "header",
+      "seenOn": "https://muuktest.com/",
+      "template": "book-ademo"
+    },
+    {
+      "to": "https://muuktest.com/contact-us",
+      "href": "https://muuktest.com/contact-us",
+      "text": "Let's Talk",
+      "seenOn": "https://muuktest.com/",
+      "template": "contact-us"
+    },
+    {
+      "to": "https://muuktest.com/terms-and-conditions",
+      "href": "https://muuktest.com/terms-and-conditions",
+      "text": "Terms and Conditions",
+      "region": "header",
+      "seenOn": "https://muuktest.com/",
+      "template": "terms-and-conditions"
+    },
+    {
+      "to": "https://muuktest.com/terms-of-use",
+      "href": "https://muuktest.com/terms-of-use",
+      "text": "Terms of Use",
+      "region": "header",
+      "seenOn": "https://muuktest.com/",
+      "template": "terms-of-use"
+    },
+    {
+      "to": "https://muuktest.com/privacy-policy",
+      "href": "https://muuktest.com/privacy-policy",
+      "text": "Privacy Policy",
+      "region": "header",
+      "seenOn": "https://muuktest.com/",
+      "template": "privacy-policy"
+    },
+    {
+      "to": "https://muuktest.com/cookie-policy",
+      "href": "https://muuktest.com/cookie-policy",
+      "text": "Cookie Policy",
+      "region": "header",
+      "seenOn": "https://muuktest.com/",
+      "template": "cookie-policy"
+    },
+    {
+      "to": "https://muuktest.com/",
+      "href": "https://muuktest.com/",
+      "spellings": [
+        "/"
+      ],
+      "text": "white_logo",
+      "region": "header",
+      "seenOn": "https://muuktest.com/cookie-policy",
+      "template": "home"
+    }
+  ],
+  "templates": [
+    {
+      "id": "home",
+      "name": "HomePage",
+      "urlPatterns": [
+        "/"
+      ],
+      "pages": [
+        "https://muuktest.com/"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Managed QA Automation & Regression Testing | MuukTest",
+      "sharedHeadings": [
+        "Make testing keep up with the way you build software.",
+        "Most teams come to us in the middle of one of these.",
+        "You need a testing system, and hiring takes months.",
+        "Your AI-written tests became a maintenance job.",
+        "Development got faster. Testing didn’t.",
+        "AI changes keep breaking your existing app.",
+        "Start where your testing is stuck.",
+        "Build from scratch",
+        "Fix what you have",
+        "Move to Playwright",
+        "Test AI features",
+        "Generating tests is one step. Keeping a testing system reliable is the job.",
+        "We build it, you own it",
+        "We build it and run it",
+        "We work alongside your team",
+        "More PRs. More tests. More failures. Which ones actually matter?",
+        "What it looks like in practice.",
+        "Everything you need to know to get started.",
+        "Got a testing project that can’t wait?"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "case-study",
+          "count": 1,
+          "example": {
+            "from": "https://muuktest.com/",
+            "to": "https://muuktest.com/case-studies/groweriq?cta=home-results-groweriq",
+            "href": "https://muuktest.com/case-studies/groweriq?cta=home-results-groweriq",
+            "text": "Read the GrowerIQ case study",
+            "hidden": true
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Slope"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Slope']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://muuktest.com/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Pienso"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Pienso']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://muuktest.com/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Counter Tools"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='Counter Tools']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://muuktest.com/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "GrowerIQ"
+          ],
+          "region": "main",
+          "xpath": "//button[normalize-space()='GrowerIQ']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://muuktest.com/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Previous customer"
+          ],
+          "region": "main",
+          "disabled": true,
+          "browserDisabled": true,
+          "xpath": "//button[@aria-label='Previous customer']",
+          "stability": "Strong",
+          "covered": true,
+          "pages": 1,
+          "seenOn": "https://muuktest.com/"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Next customer"
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Next customer']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://muuktest.com/"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "How is MuukTest different from other test automation comp..."
+          ],
+          "region": "main",
+          "xpath": "//summary[starts-with(normalize-space(),'How is MuukTest different from other')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://muuktest.com/"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "Should we hire a senior SDET or bring in an external team?"
+          ],
+          "region": "main",
+          "xpath": "//summary[starts-with(normalize-space(),'Should we hire a senior SDET or bring in')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://muuktest.com/"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "Can you fix our existing test suite instead of starting o..."
+          ],
+          "region": "main",
+          "xpath": "//summary[starts-with(normalize-space(),'Can you fix our existing test suite')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://muuktest.com/"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "Can you build it and hand it over to our team?"
+          ],
+          "region": "main",
+          "xpath": "//summary[starts-with(normalize-space(),'Can you build it and hand it over to our')]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://muuktest.com/"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "How much does MuukTest cost?"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='How much does MuukTest cost?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://muuktest.com/"
+        },
+        {
+          "kind": "expander",
+          "words": [
+            "What types of testing do you cover?"
+          ],
+          "region": "main",
+          "xpath": "//summary[normalize-space()='What types of testing do you cover?']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://muuktest.com/"
+        }
+      ],
+      "why": {
+        "rule": "start-page",
+        "says": "the start page: always a page type of its own, since every test starts there"
+      }
+    },
+    {
+      "id": "cookie-policy",
+      "name": "CookiePolicyPage",
+      "urlPatterns": [
+        "/cookie-policy"
+      ],
+      "pages": [
+        "https://muuktest.com/cookie-policy"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Cookie Policy for MuukTest Website Visitors",
+      "sharedHeadings": [
+        "Cookie Policy",
+        "What is a cookie?",
+        "What Cookies, Web Beacons, and Pixels Do We Use?",
+        "How do I control cookies?",
+        "How We Use Web Beacons and Pixels",
+        "How We Respond to Opt-Out Preference Signals",
+        "Your Privacy Rights",
+        "Contact Information"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /privacy-policy, shares 100% of its layout and 3% of its headings)"
+      }
+    },
+    {
+      "id": "qa-guides",
+      "name": "QaGuidesPage",
+      "urlPatterns": [
+        "/qa-guides"
+      ],
+      "pages": [
+        "https://muuktest.com/qa-guides"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Effective QA Guides | AI Testing Tools ROI | MuukTest",
+      "sharedHeadings": [
+        "QA guides",
+        "All guides",
+        "The Real ROI of AI Testing Tools",
+        "Have questions?"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "blog-post",
+          "count": 3,
+          "example": {
+            "from": "https://muuktest.com/qa-guides",
+            "to": "https://muuktest.com/blog/test-strategy",
+            "href": "https://muuktest.com/blog/test-strategy",
+            "text": "Read Full Guide"
+          }
+        },
+        {
+          "template": "real-roi-of-ai",
+          "count": 1,
+          "example": {
+            "from": "https://muuktest.com/qa-guides",
+            "to": "https://muuktest.com/real-roi-of-ai-testing-guide",
+            "href": "https://muuktest.com/real-roi-of-ai-testing-guide",
+            "text": "Download Guide"
+          }
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /videos, shares 100% of its layout and 12% of its headings)"
+      }
+    },
+    {
+      "id": "amikoo-ai-qa-agents",
+      "name": "AmikooAiQaAgentsPage",
+      "urlPatterns": [
+        "/amikoo-ai-qa-agents"
+      ],
+      "pages": [
+        "https://muuktest.com/amikoo-ai-qa-agents"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Meet the MuukTest A-Team: AI QA Agents for Faster, Smarter Testing",
+      "sharedHeadings": [
+        "Meet the MuukTest A-Team",
+        "Five Specialized QA Agents, Working Together to Defeat Bugs & Bottlenecks",
+        "Explorer Agent – The Curious Trailblazer",
+        "The A-Team Outperforms DIY AI Tools and Outsourcing",
+        "FAQS",
+        "What exactly is the MuukTest A-Team?",
+        "How quickly can we get value after onboarding?",
+        "Do we still need manual testers on our team?",
+        "Does MuukTest replace our SDETs or QA team?",
+        "What makes this different from other AI testing tools?",
+        "What does the QA Coach actually do?",
+        "What types of teams get the most value from the A-Team?"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /book-a-demo, shares 94% of its layout and 6% of its headings)"
+      }
+    },
+    {
+      "id": "pricing",
+      "name": "PricingPage",
+      "urlPatterns": [
+        "/pricing"
+      ],
+      "pages": [
+        "https://muuktest.com/pricing"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "QA Automation Pricing | Scalable Solutions for Growing Teams | MuukTest",
+      "sharedHeadings": [
+        "Build a testing system. Not a bigger QA team.",
+        "Choose who runs your testing system",
+        "We build it, you own it",
+        "We build it and run it",
+        "We work alongside your team",
+        "Included in every engagement",
+        "Forward-deployed QA engineers",
+        "Tests you own",
+        "Runs where you need them",
+        "Failures you can act on",
+        "What affects the price",
+        "Hire a senior SDET, DIY with AI agents, or bring in MuukTest?",
+        "Compare",
+        "Hire a senior SDET",
+        "DIY with AI coding agents",
+        "MuukTest",
+        "Time to a working system",
+        "Who keeps it running",
+        "QA expertise",
+        "Who owns the tests",
+        "Cost shape",
+        "Best when",
+        "Tell us what you're trying to get done."
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /cookie-policy, shares 98% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "case-studies-list",
+      "name": "CaseStudiesListPage",
+      "urlPatterns": [
+        "/case-studies/page/{n}",
+        "/case-studies"
+      ],
+      "pages": [
+        "https://muuktest.com/case-studies",
+        "https://muuktest.com/case-studies/page/2"
+      ],
+      "repeated": true,
+      "knownUrls": 2,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "Our clients",
+        "Have questions?"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "case-study",
+          "count": 4,
+          "example": {
+            "from": "https://muuktest.com/case-studies",
+            "to": "https://muuktest.com/case-studies/pienso",
+            "href": "https://muuktest.com/case-studies/pienso",
+            "text": "Pienso"
+          }
+        },
+        {
+          "template": "case-studies-list",
+          "count": 1,
+          "example": {
+            "from": "https://muuktest.com/case-studies",
+            "to": "https://muuktest.com/case-studies/page/2",
+            "href": "https://muuktest.com/case-studies/page/2",
+            "text": "2"
+          }
+        }
+      ],
+      "why": {
+        "rule": "family-by-evidence",
+        "says": "its 2 pages read look alike (layout 98% the same, headings 40%), and something besides their layout says so; joined by: the layouts agree, with some headings shared (1 comparison)",
+        "joinedBy": [
+          {
+            "rule": "layout-and-some-headings",
+            "pairs": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "our-story",
+      "name": "OurStoryPage",
+      "urlPatterns": [
+        "/our-story"
+      ],
+      "pages": [
+        "https://muuktest.com/our-story"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Our Story: AI-Powered QA Automation | MuukTest",
+      "sharedHeadings": [
+        "Founded by QA Savants",
+        "Our Human + AI QA Approach",
+        "Trusted by teams shipping fast",
+        "How we work in MuukTest?",
+        "Deep Analysis",
+        "Build",
+        "Run",
+        "Ready to partner with us?",
+        "FAQS",
+        "What does MuukTest do?",
+        "Is MuukTest a QA tool or a testing company?",
+        "How is MuukTest different from QA outsourcing?",
+        "What types of companies work with MuukTest?",
+        "Do I need an existing QA team to work with MuukTest?",
+        "What technologies does MuukTest support?",
+        "How fast can MuukTest deliver results?",
+        "Who manages and maintains the automated tests?",
+        "Is MuukTest suitable for non-technical companies?",
+        "How can I get started with MuukTest?"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Go to slide"
+          ],
+          "region": "main",
+          "xpath": "(//section[@aria-label='Slider section']//span[@aria-label='Go to slide '])[1]",
+          "stability": "Fragile",
+          "pages": 1,
+          "seenOn": "https://muuktest.com/our-story"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Go to slide"
+          ],
+          "region": "main",
+          "xpath": "(//section[@aria-label='Slider section']//span[@aria-label='Go to slide '])[2]",
+          "stability": "Fragile",
+          "pages": 1,
+          "seenOn": "https://muuktest.com/our-story"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Go to slide"
+          ],
+          "region": "main",
+          "xpath": "(//section[@aria-label='Slider section']//span[@aria-label='Go to slide '])[3]",
+          "stability": "Fragile",
+          "pages": 1,
+          "seenOn": "https://muuktest.com/our-story"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Go to slide"
+          ],
+          "region": "main",
+          "xpath": "(//section[@aria-label='Slider section']//span[@aria-label='Go to slide '])[4]",
+          "stability": "Fragile",
+          "pages": 1,
+          "seenOn": "https://muuktest.com/our-story"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /solutions/end-to-end-testing, shares 100% of its layout and 3% of its headings)"
+      }
+    },
+    {
+      "id": "careers",
+      "name": "CareersPage",
+      "urlPatterns": [
+        "/careers"
+      ],
+      "pages": [
+        "https://muuktest.com/careers"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Careers in AI-Powered QA Automation | Join MuukTest",
+      "sharedHeadings": [
+        "Careers at MuukTest",
+        "Why work at MuukTest?",
+        "Our Mission",
+        "Our mission is to make high-quality software accessible to every team.",
+        "What We’re Building",
+        "Life at MuukTest",
+        "Fair Compensation",
+        "Flexible",
+        "Learning bonus:",
+        "Gym or sports-related",
+        "Our Values",
+        "Ownership",
+        "Quality First",
+        "Collaboration",
+        "Who we’re looking for",
+        "Diversity, Equity & Inclusion",
+        "FAQS",
+        "Is MuukTest a remote company?",
+        "What roles does Muuk Test typically hire for?",
+        "Do I need experience in QA automation to apply?",
+        "What technologies does MuukTest work with?",
+        "How does the hiring process work?",
+        "Open positions",
+        "Remote QA Automation Engineer",
+        "GTM Engineer (Marketing & Sales Operations) – Remote in Mexico"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "career",
+          "count": 2,
+          "example": {
+            "from": "https://muuktest.com/careers",
+            "to": "https://muuktest.com/career/qa_engineer_position",
+            "href": "https://muuktest.com/career/qa_engineer_position",
+            "text": "Apply now"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Go to slide"
+          ],
+          "region": "main",
+          "xpath": "(//section[@aria-label='Slider section']//span[@aria-label='Go to slide '])[1]",
+          "stability": "Fragile",
+          "pages": 1,
+          "seenOn": "https://muuktest.com/careers"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Go to slide"
+          ],
+          "region": "main",
+          "xpath": "(//section[@aria-label='Slider section']//span[@aria-label='Go to slide '])[2]",
+          "stability": "Fragile",
+          "pages": 1,
+          "seenOn": "https://muuktest.com/careers"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Go to slide"
+          ],
+          "region": "main",
+          "xpath": "(//section[@aria-label='Slider section']//span[@aria-label='Go to slide '])[3]",
+          "stability": "Fragile",
+          "pages": 1,
+          "seenOn": "https://muuktest.com/careers"
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /book-a-demo, shares 98% of its layout and 3% of its headings)"
+      }
+    },
+    {
+      "id": "blog-list",
+      "name": "BlogListPage",
+      "urlPatterns": [
+        "/blog/page/{n}",
+        "/blog"
+      ],
+      "pages": [
+        "https://muuktest.com/blog",
+        "https://muuktest.com/blog/page/55",
+        "https://muuktest.com/blog/page/54",
+        "https://muuktest.com/blog/page/3"
+      ],
+      "repeated": true,
+      "knownUrls": 4,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "BrowserStack Live vs. Automate: Which One Do You Need?",
+        "Latest post",
+        "Subscribe to our newsletter",
+        "Email*"
+      ],
+      "inMenu": true,
+      "linksTo": [
+        {
+          "template": "blog-post",
+          "count": 10,
+          "example": {
+            "from": "https://muuktest.com/blog",
+            "to": "https://muuktest.com/blog/how-a-project-manager-and-forward-deployed-qas-split-responsibility-on-a-playwright-engagement",
+            "href": "https://muuktest.com/blog/how-a-project-manager-and-forward-deployed-qas-split-responsibility-on-a-playwright-engagement",
+            "text": "How a Project Manager and Forward Deployed QAs Split Responsibility on a Playwr…"
+          }
+        },
+        {
+          "template": "blog-list",
+          "count": 5,
+          "example": {
+            "from": "https://muuktest.com/blog",
+            "to": "https://muuktest.com/blog/page/3",
+            "href": "https://muuktest.com/blog/page/3",
+            "text": "3"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "email field",
+          "words": [
+            "Email*",
+            "email"
+          ],
+          "region": "main",
+          "form": "a form: Submit",
+          "required": true,
+          "noValidate": true,
+          "xpath": "//input[@name='email']",
+          "stability": "Strong",
+          "covered": true,
+          "pages": 4,
+          "seenOn": "https://muuktest.com/blog"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Submit"
+          ],
+          "region": "main",
+          "form": "a form: Submit",
+          "noValidate": true,
+          "xpath": "//button[normalize-space()='Submit']",
+          "stability": "OK",
+          "pages": 4,
+          "seenOn": "https://muuktest.com/blog"
+        }
+      ],
+      "why": {
+        "rule": "family-by-evidence",
+        "says": "its 4 pages read look alike (layout 99% the same, headings 38%), and something besides their layout says so; joined by: the layouts agree, with some headings shared (6 comparisons)",
+        "joinedBy": [
+          {
+            "rule": "layout-and-some-headings",
+            "pairs": 6
+          }
+        ]
+      }
+    },
+    {
+      "id": "videos",
+      "name": "VideosPage",
+      "urlPatterns": [
+        "/videos"
+      ],
+      "pages": [
+        "https://muuktest.com/videos"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Automated QA Videos | Tutorials and Insights | MuukTest",
+      "sharedHeadings": [
+        "QA videos",
+        "All videos",
+        "MuukTest Code Preview | Watch Your AI Automated Tests Come to Life",
+        "How MuukTest Automates QA with AI | MuukTest Demo",
+        "From Zero to Fully Automated Regression Suite in Days with Amikoo AI",
+        "Test Automation for Audio: Solving the Microphone Challenge with MuukTest",
+        "MuukTest Demo: Handling Emerging Windows in Payment Flows",
+        "How to Automate Testing for Non-Deterministic or AI-Powered Software",
+        "How to Automate Browser Storage Deletion with MuukTest",
+        "Simulating Live Video Streams in Test Automation with MuukTest",
+        "How to Automate Identity Verification with Emails Using MuukTest + Mailinator",
+        "Test Automation Services Powered By AI Software - MuukTest",
+        "Webinar: The Testing Game: Common Pitfalls & Biases in Managing Testing",
+        "Best software quality strategy for startups with a limited or no QA team.",
+        "MuukTest - Extension",
+        "MuukTest - Execution Videos",
+        "MuukTest - Smart Selectors",
+        "MuukTest - Easy Edit Test",
+        "MuukTest - Generate Execution Report",
+        "MuukTest - Cloud Execution",
+        "MuukTest - How to use the extension?",
+        "MuukTest - Portal Overview",
+        "MuukTest - How to create a test and execute it",
+        "Have questions?"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /qa-guides, shares 100% of its layout and 12% of its headings)"
+      }
+    },
+    {
+      "id": "contact",
+      "name": "ContactPage",
+      "urlPatterns": [
+        "/contact"
+      ],
+      "pages": [
+        "https://muuktest.com/contact"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Contact MuukTest | Get in Touch with Our QA Experts",
+      "sharedHeadings": [
+        "Have a question? We’re happy to help.",
+        "First name*",
+        "Last Name*",
+        "Work Email*",
+        "Message*",
+        "How Did You Hear About MuukTest?",
+        "Prefer a quick walkthrough instead?"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "text field",
+          "words": [
+            "First name*",
+            "firstname"
+          ],
+          "region": "main",
+          "form": "a form: Send Message",
+          "required": true,
+          "noValidate": true,
+          "xpath": "//input[@name='firstname']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://muuktest.com/contact"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "Last Name*",
+            "lastname"
+          ],
+          "region": "main",
+          "form": "a form: Send Message",
+          "required": true,
+          "noValidate": true,
+          "xpath": "//input[@name='lastname']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://muuktest.com/contact"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Work Email*",
+            "email"
+          ],
+          "region": "main",
+          "form": "a form: Send Message",
+          "required": true,
+          "noValidate": true,
+          "xpath": "//input[@name='email']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://muuktest.com/contact"
+        },
+        {
+          "kind": "text area",
+          "words": [
+            "Message*",
+            "message"
+          ],
+          "region": "main",
+          "form": "a form: Send Message",
+          "required": true,
+          "noValidate": true,
+          "xpath": "//textarea[@name='message']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://muuktest.com/contact"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "How Did You Hear About MuukTest?",
+            "how_did_you_hear_about_muuktest_"
+          ],
+          "region": "main",
+          "form": "a form: Send Message",
+          "noValidate": true,
+          "xpath": "//input[@name='how_did_you_hear_about_muuktest_']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://muuktest.com/contact"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Send Message"
+          ],
+          "region": "main",
+          "form": "a form: Send Message",
+          "noValidate": true,
+          "xpath": "//button[normalize-space()='Send Message']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://muuktest.com/contact"
+        }
+      ],
+      "why": {
+        "rule": "layout-only",
+        "says": "laid out like /real-roi-of-ai-testing-guide, but no title or heading says they are one kind of page, and their addresses share no part: each is its own"
+      }
+    },
+    {
+      "id": "book-ademo",
+      "name": "BookADemoPage",
+      "urlPatterns": [
+        "/book-a-demo"
+      ],
+      "pages": [
+        "https://muuktest.com/book-a-demo"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Book a Demo | Contact us Today | Muuk Test",
+      "sharedHeadings": [
+        "Start your QA transformation today",
+        "FAQS",
+        "Can MuukTest integrate with our existing development tools?",
+        "What if we already have an in-house QA team?",
+        "How much does MuukTest cost?"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "layout-only",
+        "says": "laid out like /contact-us, but no title or heading says they are one kind of page, and their addresses share no part: each is its own"
+      }
+    },
+    {
+      "id": "contact-us",
+      "name": "ContactUsPage",
+      "urlPatterns": [
+        "/contact-us"
+      ],
+      "pages": [
+        "https://muuktest.com/contact-us"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Contact MuukTest for AI-Powered QA Automation",
+      "sharedHeadings": [
+        "Learn how MuukTest can help you ship with confidence today",
+        "Speak with an expert",
+        "First name*",
+        "Last Name*",
+        "Work Email*",
+        "How Did You Hear About MuukTest?*",
+        "FAQS",
+        "Everything you need to know to get started.",
+        "What is test automation and why do I need it?",
+        "What types of automated testing does MuukTest offer?",
+        "What makes MuukTest different from other test automation companies?",
+        "What if we already have an in-house QA team?",
+        "Can MuukTest integrate with our existing development tools?",
+        "How much does MuukTest cost?"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "text field",
+          "words": [
+            "First name*",
+            "firstname"
+          ],
+          "region": "main",
+          "form": "a form: Book it!",
+          "required": true,
+          "noValidate": true,
+          "xpath": "//input[@name='firstname']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://muuktest.com/contact-us"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "Last Name*",
+            "Last Name",
+            "lastname"
+          ],
+          "region": "main",
+          "form": "a form: Book it!",
+          "required": true,
+          "noValidate": true,
+          "xpath": "//input[@name='lastname']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://muuktest.com/contact-us"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Work Email*",
+            "Work Email",
+            "email"
+          ],
+          "region": "main",
+          "form": "a form: Book it!",
+          "required": true,
+          "noValidate": true,
+          "xpath": "//input[@name='email']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://muuktest.com/contact-us"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "How Did You Hear About MuukTest?*",
+            "How Did You Hear About MuukTest?",
+            "how_did_you_hear_about_muuktest_"
+          ],
+          "region": "main",
+          "form": "a form: Book it!",
+          "required": true,
+          "noValidate": true,
+          "xpath": "//input[@name='how_did_you_hear_about_muuktest_']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://muuktest.com/contact-us"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Book it!"
+          ],
+          "region": "main",
+          "form": "a form: Book it!",
+          "noValidate": true,
+          "xpath": "//button[normalize-space()='Book it!']",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://muuktest.com/contact-us"
+        }
+      ],
+      "why": {
+        "rule": "layout-only",
+        "says": "laid out like /book-a-demo, but no title or heading says they are one kind of page, and their addresses share no part: each is its own"
+      }
+    },
+    {
+      "id": "terms-and-conditions",
+      "name": "TermsAndConditionsPage",
+      "urlPatterns": [
+        "/terms-and-conditions"
+      ],
+      "pages": [
+        "https://muuktest.com/terms-and-conditions"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "MuukTest Terms and Conditions for SaaS Services",
+      "sharedHeadings": [
+        "Terms and Conditions"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /cookie-policy, shares 100% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "terms-of-use",
+      "name": "TermsOfUsePage",
+      "urlPatterns": [
+        "/terms-of-use"
+      ],
+      "pages": [
+        "https://muuktest.com/terms-of-use"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "MuukTest Terms of Service for Websites",
+      "sharedHeadings": [
+        "Terms of Use",
+        "1. Introduction",
+        "2. Additional Terms",
+        "3. Updates to these Terms",
+        "4. Accounts",
+        "5. Ownership of the Sites & Your Limited License",
+        "A) MuukLabs Content",
+        "B) Your Limited License to Use the Sites",
+        "C) Trademarks",
+        "D) Litigation Purposes",
+        "6. Video Content; Cookies",
+        "7. Artificial Intelligence Tools",
+        "A. AI Tools",
+        "B. License to Input and Output",
+        "C. User Acknowledgments; Consent; Responsibilities",
+        "D.Third-Party Platform Integrations",
+        "E. Disclaimers",
+        "8. User Content; Your License to MuukLabs",
+        "A. User Content Disclaimer",
+        "B. User Content License",
+        "C. Private Submissions",
+        "D. Use of Third-Party User Content",
+        "9. User Conduct",
+        "10. Transactions",
+        "11. Errors, Inaccuracies, and Omissions",
+        "12. Links To External Sites",
+        "13. Linking to the Sites",
+        "14. Privacy",
+        "15. Disclaimer Of Warranties & Limitation of Liability",
+        "A. Disclaimer of Warranties",
+        "B. Limitation Of Liability",
+        "C. Additional Rights",
+        "16. Indemnification",
+        "17. Dispute Resolution and Agreement to Arbitrate",
+        "A. Informal Resolution Process",
+        "B. Individual Arbitration",
+        "C. Mass Arbitration",
+        "D. Exceptions",
+        "18. Choice Of Law and Forum",
+        "A. Choice of Law",
+        "B. Choice of Forum",
+        "19. Termination",
+        "20. Changes to the Sites",
+        "21. Miscellaneous",
+        "A. Interpretation",
+        "B. Waiver",
+        "C. Severability",
+        "D. Entire Agreement",
+        "E. Assignment",
+        "F. No Relationship",
+        "G. Jurisdictional Compliance",
+        "H. Notice to California Residents",
+        "I. Admissibility",
+        "22. Contact Us"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /cookie-policy, shares 100% of its layout and 0% of its headings)"
+      }
+    },
+    {
+      "id": "privacy-policy",
+      "name": "PrivacyPolicyPage",
+      "urlPatterns": [
+        "/privacy-policy"
+      ],
+      "pages": [
+        "https://muuktest.com/privacy-policy"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "Privacy Policy & Data Use | MuukLabs",
+      "sharedHeadings": [
+        "Privacy Policy",
+        "WHAT DO WE MEAN BY “PERSONAL INFORMATION”?",
+        "WHAT PERSONAL INFORMATION DO WE COLLECT?",
+        "HOW DO WE USE YOUR INFORMATION?",
+        "JOB APPLICANT INFORMATION",
+        "CATEGORIES OF PERSONAL INFORMATION DISCLOSED FOR A BUSINESS PURPOSE",
+        "PUBLIC POSTING AREAS AND SOCIAL MEDIA",
+        "HOW DO WE PROTECT YOUR INFORMATION?",
+        "DATA RETENTION",
+        "COOKIES, WEB BEACONS AND PIXELS",
+        "HOW DOES OUR SITE HANDLE DO NOT TRACK SIGNALS?",
+        "OPT-OUT PREFERENCE SIGNALS",
+        "“SALE” AND “SHARING” OF PERSONAL INFORMATION",
+        "CHILDREN’S INFORMATION",
+        "DISCLAIMER REGARDING VIDEO CONTENT",
+        "SESSION REPLAY TECHNOLOGY",
+        "THIRD PARTY LINKS",
+        "YOUR STATE PRIVACY RIGHTS",
+        "SUBMIT A CONSUMER PRIVACY REQUEST",
+        "OUR RESPONSE TO PRIVACY RIGHTS REQUEST",
+        "APPEALS",
+        "INTERNATIONAL DATA TRANSFERS",
+        "ADDITIONAL RIGHTS",
+        "PRIVACY POLICY UPDATES",
+        "CONTACT US"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /cookie-policy, shares 100% of its layout and 3% of its headings)"
+      }
+    },
+    {
+      "id": "approach",
+      "name": "ApproachPage",
+      "urlPatterns": [
+        "/approach/*"
+      ],
+      "pages": [
+        "https://muuktest.com/approach/startups",
+        "https://muuktest.com/approach/scaleups",
+        "https://muuktest.com/approach/diy-testing-tools",
+        "https://muuktest.com/approach/ai-automation-services",
+        "https://muuktest.com/approach/traditional-qa-outsourcing"
+      ],
+      "repeated": true,
+      "knownUrls": 6,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "FAQS"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Go to slide"
+          ],
+          "region": "main",
+          "xpath": "//section[@aria-label='Slider section']//div[ul/li[normalize-space()='Seamless CI/CD integration']]/div/span[1]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://muuktest.com/approach/scaleups"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Go to slide"
+          ],
+          "region": "main",
+          "xpath": "//section[@aria-label='Slider section']//div[ul/li[normalize-space()='Seamless CI/CD integration']]/div/span[2]",
+          "stability": "OK",
+          "pages": 1,
+          "seenOn": "https://muuktest.com/approach/scaleups"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Go to slide"
+          ],
+          "region": "main",
+          "xpath": "(//section[@aria-label='Slider section']//span[@aria-label='Go to slide '])[1]",
+          "stability": "Fragile",
+          "pages": 3,
+          "seenOn": "https://muuktest.com/approach/diy-testing-tools"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Go to slide"
+          ],
+          "region": "main",
+          "xpath": "(//section[@aria-label='Slider section']//span[@aria-label='Go to slide '])[2]",
+          "stability": "Fragile",
+          "pages": 3,
+          "seenOn": "https://muuktest.com/approach/diy-testing-tools"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Go to slide"
+          ],
+          "region": "main",
+          "xpath": "(//section[@aria-label='Slider section']//span[@aria-label='Go to slide '])[3]",
+          "stability": "Fragile",
+          "pages": 3,
+          "seenOn": "https://muuktest.com/approach/diy-testing-tools"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Go to slide"
+          ],
+          "region": "main",
+          "xpath": "(//section[@aria-label='Slider section']//span[@aria-label='Go to slide '])[4]",
+          "stability": "Fragile",
+          "pages": 3,
+          "seenOn": "https://muuktest.com/approach/diy-testing-tools"
+        }
+      ],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 5 pages read look alike (layout 98% the same, headings 5%) and share the address pattern /approach/*; joined by: a listing: nearly the same layout, in one folder pattern (10 comparisons)",
+        "joinedBy": [
+          {
+            "rule": "listing-folder",
+            "pairs": 10
+          }
+        ]
+      }
+    },
+    {
+      "id": "solution",
+      "name": "SolutionPage",
+      "urlPatterns": [
+        "/solutions/*"
+      ],
+      "pages": [
+        "https://muuktest.com/solutions/integration-testing",
+        "https://muuktest.com/solutions/functional-testing",
+        "https://muuktest.com/solutions/end-to-end-testing",
+        "https://muuktest.com/solutions/exploratory-testing",
+        "https://muuktest.com/solutions/regression-testing",
+        "https://muuktest.com/solutions/load-performance-stress"
+      ],
+      "repeated": true,
+      "knownUrls": 6,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "FAQS"
+      ],
+      "inMenu": true,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Go to slide"
+          ],
+          "region": "main",
+          "xpath": "(//section[@aria-label='Slider section']//span[@aria-label='Go to slide '])[1]",
+          "stability": "Fragile",
+          "pages": 5,
+          "seenOn": "https://muuktest.com/solutions/integration-testing"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Go to slide"
+          ],
+          "region": "main",
+          "xpath": "(//section[@aria-label='Slider section']//span[@aria-label='Go to slide '])[2]",
+          "stability": "Fragile",
+          "pages": 5,
+          "seenOn": "https://muuktest.com/solutions/integration-testing"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Go to slide"
+          ],
+          "region": "main",
+          "xpath": "(//section[@aria-label='Slider section']//span[@aria-label='Go to slide '])[3]",
+          "stability": "Fragile",
+          "pages": 3,
+          "seenOn": "https://muuktest.com/solutions/functional-testing"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Go to slide"
+          ],
+          "region": "main",
+          "xpath": "(//span[@aria-label='Go to slide '])[1]",
+          "stability": "Fragile",
+          "pages": 1,
+          "seenOn": "https://muuktest.com/solutions/exploratory-testing"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Go to slide"
+          ],
+          "region": "main",
+          "xpath": "(//span[@aria-label='Go to slide '])[2]",
+          "stability": "Fragile",
+          "pages": 1,
+          "seenOn": "https://muuktest.com/solutions/exploratory-testing"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Go to slide"
+          ],
+          "region": "main",
+          "xpath": "(//span[@aria-label='Go to slide '])[3]",
+          "stability": "Fragile",
+          "pages": 1,
+          "seenOn": "https://muuktest.com/solutions/exploratory-testing"
+        }
+      ],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 6 pages read look alike (layout 98% the same, headings 11%) and share the address pattern /solutions/*; joined by: a listing: nearly the same layout, in one folder pattern (12 comparisons); the layouts agree, with some headings shared (3 comparisons)",
+        "joinedBy": [
+          {
+            "rule": "listing-folder",
+            "pairs": 12
+          },
+          {
+            "rule": "layout-and-some-headings",
+            "pairs": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "blog-post",
+      "name": "BlogPostPage",
+      "urlPatterns": [
+        "/blog/*"
+      ],
+      "pages": [
+        "https://muuktest.com/blog/test-environment",
+        "https://muuktest.com/blog/api-lifecycle",
+        "https://muuktest.com/blog/interviewing-for-an-sdet-the-questions-to-ask-before-you-compare-that-hire-to-managed-qa",
+        "https://muuktest.com/blog/software-testing-skills",
+        "https://muuktest.com/blog/how-a-project-manager-and-forward-deployed-qas-split-responsibility-on-a-playwright-engagement",
+        "https://muuktest.com/blog/hateoas-apis",
+        "https://muuktest.com/blog/advantages-of-automation-testing",
+        "https://muuktest.com/blog/test-design",
+        "https://muuktest.com/blog/bug-advocacy",
+        "https://muuktest.com/blog/qa-functional-testing",
+        "https://muuktest.com/blog/testing-phases",
+        "https://muuktest.com/blog/api-automation-testing-tools",
+        "https://muuktest.com/blog/automated-testing-strategy",
+        "https://muuktest.com/blog/qaas",
+        "https://muuktest.com/blog/what-is-api-testing",
+        "https://muuktest.com/blog/xpath-preceding-sibling",
+        "https://muuktest.com/blog/manual-testing-vs-automation-testing",
+        "https://muuktest.com/blog/what-happens-to-your-automated-test-suite-when-your-only-sdet-leaves",
+        "https://muuktest.com/blog/how-to-write-test-cases",
+        "https://muuktest.com/blog/software-testing-services-company",
+        "https://muuktest.com/blog/qa-metrics",
+        "https://muuktest.com/blog/software-testing-process-guide",
+        "https://muuktest.com/blog/from-traditional-quality-assurance-to-a-modern-quality-oriented-way",
+        "https://muuktest.com/blog/software-test-life-cycle",
+        "https://muuktest.com/blog/how-to-present-three-qa-staffing-options-to-leadership-in-one-meeting",
+        "https://muuktest.com/blog/limitations-of-ai-testing-tools",
+        "https://muuktest.com/blog/building-testability-in-software-engineering",
+        "https://muuktest.com/blog/qa-managers",
+        "https://muuktest.com/blog/what-is-regression-testing",
+        "https://muuktest.com/blog/what-happens-when-your-headcount-freeze-forces-a-qa-staffing-decision",
+        "https://muuktest.com/blog/software-testing-automation",
+        "https://muuktest.com/blog/test-strategy",
+        "https://muuktest.com/blog/continuous-testing-and-ci-cd-pipelines",
+        "https://muuktest.com/blog/software-test-automation",
+        "https://muuktest.com/blog/database-testing",
+        "https://muuktest.com/blog/quality-assurance-testing-company",
+        "https://muuktest.com/blog/api-testing-glossary",
+        "https://muuktest.com/blog/test-maintenance-finding-defects",
+        "https://muuktest.com/blog/white-box-testing-techniques",
+        "https://muuktest.com/blog/impact-of-poor-software-quality",
+        "https://muuktest.com/blog/smoke-testing",
+        "https://muuktest.com/blog/what-is-exploratory-testing",
+        "https://muuktest.com/blog/ai-only-qa-limitations",
+        "https://muuktest.com/blog/test-automation-qa",
+        "https://muuktest.com/blog/end-to-end-test-coverage",
+        "https://muuktest.com/blog/checking-references-for-an-embedded-qa-provider-before-you-sign",
+        "https://muuktest.com/blog/outsource-test-automation",
+        "https://muuktest.com/blog/testing-legacy-code-best-practices-and-strategies",
+        "https://muuktest.com/blog/bi-testing",
+        "https://muuktest.com/blog/hiring-qa-testers",
+        "https://muuktest.com/blog/agentic-qa",
+        "https://muuktest.com/blog/manual-vs-automated-regression-testing",
+        "https://muuktest.com/blog/avoid-qa-bottlenecks"
+      ],
+      "repeated": true,
+      "knownUrls": 182,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "Table of contents",
+        "Read our next article"
+      ],
+      "inMenu": false,
+      "linksTo": [
+        {
+          "template": "blog-post",
+          "count": 58,
+          "example": {
+            "from": "https://muuktest.com/blog/test-environment",
+            "to": "https://muuktest.com/blog/hiring-qa-testers",
+            "href": "https://muuktest.com/blog/hiring-qa-testers",
+            "text": "Hiring QA Testers"
+          }
+        },
+        {
+          "template": "case-study",
+          "count": 2,
+          "example": {
+            "from": "https://muuktest.com/blog/advantages-of-automation-testing",
+            "to": "https://muuktest.com/case-studies/spiffy",
+            "href": "/case-studies/spiffy",
+            "text": "Spiffy",
+            "newTab": true
+          }
+        },
+        {
+          "template": "blog-why-ai-tests",
+          "count": 1,
+          "example": {
+            "from": "https://muuktest.com/blog/api-automation-testing-tools",
+            "to": "https://muuktest.com/blog/blog/why-ai-tests-fail-hard-20",
+            "href": "https://muuktest.com/blog/blog/why-ai-tests-fail-hard-20",
+            "text": "The Hard 20% of Testing: Where AI Tools Break Down"
+          }
+        }
+      ],
+      "controls": [
+        {
+          "kind": "button",
+          "words": [
+            "Previous slide"
+          ],
+          "region": "main",
+          "disabled": true,
+          "browserDisabled": true,
+          "xpath": "//button[@aria-label='Previous slide']",
+          "stability": "Strong",
+          "covered": true,
+          "pages": 1,
+          "seenOn": "https://muuktest.com/blog/outsource-test-automation"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Next slide"
+          ],
+          "region": "main",
+          "xpath": "//button[@aria-label='Next slide']",
+          "stability": "Strong",
+          "pages": 1,
+          "seenOn": "https://muuktest.com/blog/outsource-test-automation"
+        }
+      ],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 53 pages read look alike (layout 74% the same, headings 6%) and share the address pattern /blog/*; joined by: a listing: nearly the same layout, in one folder pattern (164 comparisons); the layouts agree, with some headings shared (20 comparisons); 1194 comparisons held by no rule",
+        "joinedBy": [
+          {
+            "rule": "listing-folder",
+            "pairs": 164
+          },
+          {
+            "rule": "layout-and-some-headings",
+            "pairs": 20
+          }
+        ],
+        "apart": 1194
+      }
+    },
+    {
+      "id": "case-study",
+      "name": "CaseStudyPage",
+      "urlPatterns": [
+        "/case-studies/*",
+        "/case-studies/*?"
+      ],
+      "pages": [
+        "https://muuktest.com/case-studies/groweriq?cta=home-results-groweriq",
+        "https://muuktest.com/case-studies/counter-tools",
+        "https://muuktest.com/case-studies/slope",
+        "https://muuktest.com/case-studies/pienso",
+        "https://muuktest.com/case-studies/spiffy"
+      ],
+      "repeated": true,
+      "knownUrls": 10,
+      "titlePattern": null,
+      "sharedHeadings": [
+        "Introduction",
+        "Conclusion",
+        "Read our next article"
+      ],
+      "inMenu": false,
+      "linksTo": [
+        {
+          "template": "case-study",
+          "count": 9,
+          "example": {
+            "from": "https://muuktest.com/case-studies/groweriq?cta=home-results-groweriq",
+            "to": "https://muuktest.com/case-studies/spiffy",
+            "href": "https://muuktest.com/case-studies/spiffy",
+            "text": "Spiffy"
+          }
+        }
+      ],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 5 pages read look alike (layout 96% the same, headings 41%) and share the address pattern /case-studies/*; joined by: the layouts agree, with some headings shared (6 comparisons); the headings agree, with some layout shared (4 comparisons)",
+        "joinedBy": [
+          {
+            "rule": "layout-and-some-headings",
+            "pairs": 6
+          },
+          {
+            "rule": "headings-agree",
+            "pairs": 4
+          }
+        ]
+      }
+    },
+    {
+      "id": "career",
+      "name": "CareerPage",
+      "urlPatterns": [
+        "/career/*"
+      ],
+      "pages": [
+        "https://muuktest.com/career/gtm-engineer",
+        "https://muuktest.com/career/qa_engineer_position"
+      ],
+      "repeated": true,
+      "knownUrls": 2,
+      "titlePattern": null,
+      "sharedHeadings": [],
+      "inMenu": false,
+      "linksTo": [],
+      "why": {
+        "rule": "family-by-address",
+        "says": "its 2 pages read look alike (layout 92% the same, headings 0% alike once each page's own name is set aside; none is on every page) and share the address pattern /career/*; joined by: a listing: nearly the same layout, in one folder pattern (1 comparison)",
+        "joinedBy": [
+          {
+            "rule": "listing-folder",
+            "pairs": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "real-roi-of-ai",
+      "name": "RealRoiOfAiPage",
+      "urlPatterns": [
+        "/real-roi-of-ai-testing-guide"
+      ],
+      "pages": [
+        "https://muuktest.com/real-roi-of-ai-testing-guide"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "The Real ROI of AI Testing: From Hype to Impact",
+      "sharedHeadings": [
+        "QA guide",
+        "The Real ROI of AI Testing Tools",
+        "AI testing tools promise speed and coverage, but many teams still ship bugs.",
+        "Why download",
+        "What you’ll learn",
+        "Get your copy!",
+        "First name*",
+        "Last Name*",
+        "Work Email*",
+        "Company Name"
+      ],
+      "inMenu": false,
+      "linksTo": [],
+      "controls": [
+        {
+          "kind": "text field",
+          "words": [
+            "First name*",
+            "firstname"
+          ],
+          "region": "main",
+          "form": "a form: Download Guide",
+          "required": true,
+          "noValidate": true,
+          "xpath": "//input[@name='firstname']",
+          "stability": "Strong",
+          "covered": true,
+          "pages": 1,
+          "seenOn": "https://muuktest.com/real-roi-of-ai-testing-guide"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "Last Name*",
+            "lastname"
+          ],
+          "region": "main",
+          "form": "a form: Download Guide",
+          "required": true,
+          "noValidate": true,
+          "xpath": "//input[@name='lastname']",
+          "stability": "Strong",
+          "covered": true,
+          "pages": 1,
+          "seenOn": "https://muuktest.com/real-roi-of-ai-testing-guide"
+        },
+        {
+          "kind": "email field",
+          "words": [
+            "Work Email*",
+            "email"
+          ],
+          "region": "main",
+          "form": "a form: Download Guide",
+          "required": true,
+          "noValidate": true,
+          "xpath": "//input[@name='email']",
+          "stability": "Strong",
+          "covered": true,
+          "pages": 1,
+          "seenOn": "https://muuktest.com/real-roi-of-ai-testing-guide"
+        },
+        {
+          "kind": "text field",
+          "words": [
+            "Company Name",
+            "company"
+          ],
+          "region": "main",
+          "form": "a form: Download Guide",
+          "noValidate": true,
+          "xpath": "//input[@name='company']",
+          "stability": "Strong",
+          "covered": true,
+          "pages": 1,
+          "seenOn": "https://muuktest.com/real-roi-of-ai-testing-guide"
+        },
+        {
+          "kind": "button",
+          "words": [
+            "Download Guide"
+          ],
+          "region": "main",
+          "form": "a form: Download Guide",
+          "noValidate": true,
+          "xpath": "//button[normalize-space()='Download Guide']",
+          "stability": "OK",
+          "covered": true,
+          "pages": 1,
+          "seenOn": "https://muuktest.com/real-roi-of-ai-testing-guide"
+        }
+      ],
+      "why": {
+        "rule": "layout-only",
+        "says": "laid out like /contact, but no title or heading says they are one kind of page, and their addresses share no part: each is its own"
+      }
+    },
+    {
+      "id": "blog-why-ai-tests",
+      "name": "BlogWhyAiTestsPage",
+      "urlPatterns": [
+        "/blog/blog/why-ai-tests-fail-hard-20"
+      ],
+      "pages": [
+        "https://muuktest.com/blog/blog/why-ai-tests-fail-hard-20"
+      ],
+      "repeated": false,
+      "knownUrls": 1,
+      "titlePattern": "The Hard 20%: Where AI Testing Tools Break Down",
+      "sharedHeadings": [
+        "Why DIY AI Testing Tools Struggle with the Hard 20%",
+        "Table of contents",
+        "What Makes the Hard 20% of Testing Hard",
+        "Why AI Tools Break Down in High-Risk Areas",
+        "Why Flakiness Snowballs in AI-Generated Test Suites",
+        "The Business Cost of Missing the Hard 20%",
+        "Why High-Impact Tests Need Human Insight",
+        "The Path Forward for Reliable Testing",
+        "What makes the “hard 20%” of testing so difficult for AI automation tools?",
+        "Why do AI-generated tests become flaky in complex or high-risk scenarios?",
+        "Can AI testing tools validate backend logic or multi-system integrations?",
+        "How can teams improve coverage of the hard 20% without abandoning AI tools?",
+        "Read our next article",
+        "Mastering Test Strategy: An Example-Driven Guide",
+        "How to Achieve Faster Test Execution Cycles: A Practical Guide",
+        "Understanding Each Other: How Cross-Team Communication Can Be Improved"
+      ],
+      "inMenu": false,
+      "linksTo": [
+        {
+          "template": "blog-post",
+          "count": 2,
+          "example": {
+            "from": "https://muuktest.com/blog/blog/why-ai-tests-fail-hard-20",
+            "to": "https://muuktest.com/blog/limitations-of-ai-testing-tools",
+            "href": "/blog/limitations-of-ai-testing-tools",
+            "text": "Why DIY AI Testing Tools Only Cover the Easy 80%",
+            "newTab": true
+          }
+        }
+      ],
+      "why": {
+        "rule": "unlike-others",
+        "says": "no other page read is enough like it (the closest, /blog/limitations-of-ai-testing-tools, shares 96% of its layout and 6% of its headings)"
+      }
+    }
+  ],
+  "skipped": [
+    {
+      "url": "https://muuktest.com/v2",
+      "reason": "answered 404 (a broken link)"
+    },
+    {
+      "url": "https://muuktest.com/case-studies/pienso?cta=home-results-pienso",
+      "reason": "duplicate of https://muuktest.com/case-studies/pienso"
+    },
+    {
+      "url": "https://muuktest.com/case-studies/slope?cta=home-results-slope",
+      "reason": "duplicate of https://muuktest.com/case-studies/slope"
+    },
+    {
+      "url": "https://muuktest.com/case-studies/counter-tools?cta=home-results-counter-tools",
+      "reason": "duplicate of https://muuktest.com/case-studies/counter-tools"
+    },
+    {
+      "url": "https://muuktest.com/customers",
+      "reason": "duplicate of https://muuktest.com/case-studies"
+    },
+    {
+      "url": "https://muuktest.com/test-automation-services",
+      "reason": "duplicate of https://muuktest.com/"
+    },
+    {
+      "url": "https://muuktest.com/quickstart",
+      "reason": "duplicate of https://muuktest.com/pricing"
+    },
+    {
+      "url": "https://muuktest.com/customers/pienso",
+      "reason": "duplicate of https://muuktest.com/case-studies/pienso"
+    },
+    {
+      "url": "https://muuktest.com/customers/groweriq",
+      "reason": "answered 404 (a broken link)"
+    },
+    {
+      "url": "https://muuktest.com/customers/slope",
+      "reason": "duplicate of https://muuktest.com/case-studies/slope"
+    },
+    {
+      "url": "https://muuktest.com/cs/c/?cta_guid=e132f1e4-6d87-4d72-b893-528cdf614b40&signature=secret-removed&portal_id=6035238&pageId=155742969701&placement_guid=43b3a3d7-0db5-4699-9a75-11bf4a591436&click=59aef909-b700-4832-bed3-dd839bb33891&redirect_url=APefjpF3oWX8k5kMfRypdBo7tXHu2t_0zCwn84PzevhrFNgiFffnFNh0TJDQvc2g6uJPvMYo4ZqlpYp6wiAKrSIYSb-TOYJO0x8WTrrOPjxtA2-lGusuqv3IKRBnkkDpP87xpgzWuJkPoszcUml8jh513CxPueu_nt2SsGCswJ2ZeAmoaTxSyrztIe4q1dJNUGRZZ3aIGxPlMVXHIA_H1biuAutQPEuxe3MgVm9XczYUtaq9DIjqxdUv37mAMMq1OG62iva0KUEsDeX5IhNgfcwTBEHy-hp6GQ&hsutk=43f9be3bc25406fbb8ff20ae1632bbbc&canon=https%3A%2F%2Fmuuktest.com%2Fblog%2Fadvantages-of-automation-testing&ts=1797295163248&contentType=blog-post",
+      "reason": "duplicate of https://muuktest.com/book-a-demo"
+    },
+    {
+      "url": "https://muuktest.com/lp/api-testing-guide",
+      "reason": "duplicate of https://muuktest.com/blog/api-testing-tool"
+    },
+    {
+      "url": "https://muuktest.com/qa-testing-services/",
+      "reason": "duplicate of https://muuktest.com/"
+    },
+    {
+      "url": "https://muuktest.com/blog/test-cases-in-software-testing",
+      "reason": "duplicate of https://muuktest.com/blog/how-to-write-test-cases"
+    },
+    {
+      "url": "https://muuktest.com/blog/software-testing-life-cycle",
+      "reason": "answered 404 (a broken link)"
+    },
+    {
+      "url": "https://muuktest.com/customers/counter-tools",
+      "reason": "duplicate of https://muuktest.com/case-studies/counter-tools"
+    },
+    {
+      "url": "https://muuktest.com/blog/microservices-testing",
+      "reason": "answered 404 (a broken link)"
+    }
+  ],
+  "consent": "#hs-eu-confirmation-button",
+  "userAgent": "Mozilla/5.0 (compatible; SuiteBuilder/1.0; +https://github.com/Ghost-in-the-Kernel-Labs/Ghost-in-the-Kernel-Labs-suite-builder-docs)",
+  "brokenLinks": [
+    {
+      "url": "https://muuktest.com/v2",
+      "status": 404,
+      "linkedFrom": [
+        "https://muuktest.com/qa-guides",
+        "https://muuktest.com/amikoo-ai-qa-agents",
+        "https://muuktest.com/pricing",
+        "https://muuktest.com/case-studies",
+        "https://muuktest.com/our-story"
+      ]
+    },
+    {
+      "url": "https://muuktest.com/customers/groweriq",
+      "status": 404,
+      "linkedFrom": [
+        "https://muuktest.com/blog/advantages-of-automation-testing"
+      ]
+    },
+    {
+      "url": "https://muuktest.com/blog/software-testing-life-cycle",
+      "status": 404,
+      "linkedFrom": [
+        "https://muuktest.com/blog/software-test-life-cycle",
+        "https://muuktest.com/blog/software-testing-automation"
+      ]
+    },
+    {
+      "url": "https://muuktest.com/blog/microservices-testing",
+      "status": 404,
+      "linkedFrom": [
+        "https://muuktest.com/v2",
+        "https://muuktest.com/customers/groweriq",
+        "https://muuktest.com/blog/software-testing-life-cycle"
+      ]
+    }
+  ],
+  "findings": [
+    {
+      "code": "SITE-02",
+      "severity": "major",
+      "listed": [
+        "link",
+        "links"
+      ],
+      "title": "4 broken links: the site links to addresses that answer an error",
+      "where": [
+        {
+          "url": "https://muuktest.com/v2",
+          "says": "answered 404; linked from /qa-guides, /amikoo-ai-qa-agents, /pricing, /case-studies, /our-story and 24 more; in the menu Home: 59 pages link / from it, 29 link this one: a stale menu on /qa-guides, /amikoo-ai-qa-agents, /pricing, /case-studies, /our-story and 24 more",
+          "link": {
+            "paths": [
+              "/v2"
+            ],
+            "status": 404,
+            "answer": "answered 404",
+            "from": [
+              "/qa-guides",
+              "/amikoo-ai-qa-agents",
+              "/pricing",
+              "/case-studies",
+              "/our-story"
+            ],
+            "more": 24,
+            "why": "broken; in the menu Home: 59 pages link / from it, 29 link this one: a stale menu on /qa-guides, /amikoo-ai-qa-agents, /pricing, /case-studies, /our-story and 24 more",
+            "inMenu": true
+          }
+        },
+        {
+          "url": "https://muuktest.com/blog/microservices-testing",
+          "says": "answered 404; linked from /v2, /customers/groweriq, /blog/software-testing-life-cycle",
+          "link": {
+            "paths": [
+              "/blog/microservices-testing"
+            ],
+            "status": 404,
+            "answer": "answered 404",
+            "from": [
+              "/v2",
+              "/customers/groweriq",
+              "/blog/software-testing-life-cycle"
+            ],
+            "more": 0,
+            "why": "broken"
+          }
+        },
+        {
+          "url": "https://muuktest.com/blog/software-testing-life-cycle",
+          "says": "answered 404; linked from /blog/software-test-life-cycle, /blog/software-testing-automation",
+          "link": {
+            "paths": [
+              "/blog/software-testing-life-cycle"
+            ],
+            "status": 404,
+            "answer": "answered 404",
+            "from": [
+              "/blog/software-test-life-cycle",
+              "/blog/software-testing-automation"
+            ],
+            "more": 0,
+            "why": "broken"
+          }
+        },
+        {
+          "url": "https://muuktest.com/customers/groweriq",
+          "says": "answered 404; linked from /blog/advantages-of-automation-testing",
+          "link": {
+            "paths": [
+              "/customers/groweriq"
+            ],
+            "status": 404,
+            "answer": "answered 404",
+            "from": [
+              "/blog/advantages-of-automation-testing"
+            ],
+            "more": 0,
+            "why": "broken"
+          }
+        }
+      ],
+      "why": "A visitor who follows one of these links reaches an error instead of the page promised.",
+      "fix": "Point each link at a page that exists, or bring the page back (or redirect its old address to where it went)."
+    },
+    {
+      "code": "SITE-33",
+      "severity": "major",
+      "listed": [
+        "link",
+        "links"
+      ],
+      "title": "3 links to other sites lead nowhere: the pages are gone",
+      "where": [
+        {
+          "url": "https://6035238.hs-sites.com/customers",
+          "says": "answered 404; linked from /v2, /customers/groweriq, /blog/software-testing-life-cycle, /blog/microservices-testing",
+          "link": {
+            "paths": [],
+            "status": 404,
+            "answer": "answered 404",
+            "from": [
+              "/v2",
+              "/customers/groweriq",
+              "/blog/software-testing-life-cycle",
+              "/blog/microservices-testing"
+            ],
+            "more": 0,
+            "why": "broken"
+          },
+          "offSite": true
+        },
+        {
+          "url": "https://amplication.com/blog/rest-apis-what-why-and-how",
+          "says": "answered 404; linked from /blog/api-testing-glossary",
+          "link": {
+            "paths": [],
+            "status": 404,
+            "answer": "answered 404",
+            "from": [
+              "/blog/api-testing-glossary"
+            ],
+            "more": 0,
+            "why": "broken"
+          },
+          "offSite": true
+        },
+        {
+          "url": "https://www.automationqa.co/blog/top-8-trends-and-strategies-for-test-automation-tools",
+          "says": "its name no longer resolves: the site is gone; linked from /blog/test-automation-qa",
+          "link": {
+            "paths": [],
+            "status": null,
+            "answer": "its name no longer resolves: the site is gone",
+            "from": [
+              "/blog/test-automation-qa"
+            ],
+            "more": 0,
+            "why": "broken"
+          },
+          "offSite": true
+        }
+      ],
+      "why": "Sites move and close: a visitor who follows one of these links meets an error page, or nothing at all, on someone else's site, reached from this one.",
+      "fix": "Point each link at where the page lives now, or take it out. The suite's link report asks every one again on each run, and fails when one that answered stops."
+    },
+    {
+      "code": "SITE-07",
+      "severity": "major",
+      "title": "3 links and buttons on 3 pages have nothing for a screen reader to say",
+      "where": [
+        {
+          "url": "https://muuktest.com/blog/white-box-testing-techniques",
+          "says": "`<a href=\"#section-5\">`"
+        },
+        {
+          "url": "https://muuktest.com/blog/end-to-end-test-coverage",
+          "says": "`<a href=\"#section-4\">`"
+        },
+        {
+          "url": "https://muuktest.com/blog/hiring-qa-testers",
+          "says": "`<a href=\"#section-1\">`"
+        }
+      ],
+      "listed": [
+        "link or button",
+        "links and buttons"
+      ],
+      "why": "A blind visitor hears only \"link\" or \"button\", with no idea where it goes or what it does. Accessibility audits flag it under WCAG 4.1.2 (Name, Role, Value), the standard that laws such as the ADA and the European Accessibility Act are commonly measured by; an automated read shows a likely barrier, not a legal finding, so a person confirms each one.",
+      "fix": "Give each one words: visible text, an aria-label, or an alt on the image inside it (an icon link to a cart: aria-label=\"Cart\")."
+    },
+    {
+      "code": "SITE-03",
+      "severity": "minor",
+      "listed": [
+        "link",
+        "links"
+      ],
+      "title": "13 of the site's own links redirect before they arrive",
+      "where": [
+        {
+          "url": "https://muuktest.com/customers",
+          "says": "301 to /case-studies"
+        },
+        {
+          "url": "https://muuktest.com/test-automation-services",
+          "says": "301, 301 to /"
+        },
+        {
+          "url": "https://muuktest.com/quickstart",
+          "says": "301 to /pricing"
+        },
+        {
+          "url": "https://muuktest.com/customers/pienso",
+          "says": "301 to /case-studies/pienso"
+        },
+        {
+          "url": "https://muuktest.com/customers/slope",
+          "says": "301 to /case-studies/slope"
+        },
+        {
+          "url": "https://muuktest.com/cs/c/?cta_guid=e132f1e4-6d87-4d72-b893-528cdf614b40&signature=secret-removed&portal_id=6035238&pageId=155742969701&placement_guid=43b3a3d7-0db5-4699-9a75-11bf4a591436&click=59aef909-b700-4832-bed3-dd839bb33891&redirect_url=APefjpF3oWX8k5kMfRypdBo7tXHu2t_0zCwn84PzevhrFNgiFffnFNh0TJDQvc2g6uJPvMYo4ZqlpYp6wiAKrSIYSb-TOYJO0x8WTrrOPjxtA2-lGusuqv3IKRBnkkDpP87xpgzWuJkPoszcUml8jh513CxPueu_nt2SsGCswJ2ZeAmoaTxSyrztIe4q1dJNUGRZZ3aIGxPlMVXHIA_H1biuAutQPEuxe3MgVm9XczYUtaq9DIjqxdUv37mAMMq1OG62iva0KUEsDeX5IhNgfcwTBEHy-hp6GQ&hsutk=43f9be3bc25406fbb8ff20ae1632bbbc&canon=https%3A%2F%2Fmuuktest.com%2Fblog%2Fadvantages-of-automation-testing&ts=1797295163248&contentType=blog-post",
+          "says": "301 to /book-a-demo"
+        },
+        {
+          "url": "https://muuktest.com/blog/api-testing-tool",
+          "says": "301 to /blog/api-automation-testing-tools"
+        },
+        {
+          "url": "https://muuktest.com/lp/api-testing-guide",
+          "says": "301, 301 to /blog/api-automation-testing-tools"
+        },
+        {
+          "url": "https://muuktest.com/qa-testing-services/",
+          "says": "301 to /"
+        },
+        {
+          "url": "https://muuktest.com/blog/test-cases-in-software-testing",
+          "says": "301 to /blog/how-to-write-test-cases"
+        },
+        {
+          "url": "https://muuktest.com/customers/counter-tools",
+          "says": "301 to /case-studies/counter-tools"
+        },
+        {
+          "url": "https://muuktest.com/customers/spiffy",
+          "says": "301 to /case-studies/spiffy"
+        },
+        {
+          "url": "https://muuktest.com/blog/end-to-end-test-coverage/",
+          "says": "301 to /blog/end-to-end-test-coverage"
+        }
+      ],
+      "why": "Every click on one of these links costs an extra round trip before the page starts loading, and search engines see one page at two addresses.",
+      "fix": "Link to each page's final address (with or without its trailing slash, as the server serves it)."
+    },
+    {
+      "code": "SITE-15",
+      "severity": "minor",
+      "title": "4 pages have no main heading; 1 page has several main headings (h1)",
+      "where": [
+        {
+          "url": "https://muuktest.com/case-studies/groweriq?cta=home-results-groweriq",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://muuktest.com/case-studies/counter-tools",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://muuktest.com/case-studies/slope",
+          "says": "no h1 with words shown"
+        },
+        {
+          "url": "https://muuktest.com/blog/advantages-of-automation-testing",
+          "says": "2 h1: `16 Advantages of Automation Testing (With Real Business Examples)`, `FAQs`"
+        },
+        {
+          "url": "https://muuktest.com/case-studies/spiffy",
+          "says": "no h1 with words shown"
+        }
+      ],
+      "why": "Screen reader users jump to the h1 to learn what a page is, and search engines read it as the page's subject; none, or several competing, says neither.",
+      "fix": "Give each page one h1 naming what it shows; the site's name in the header is not it."
+    },
+    {
+      "code": "SITE-16",
+      "severity": "minor",
+      "title": "2 links on 3 pages point to a part of the page that is not there",
+      "where": [
+        {
+          "url": "https://muuktest.com/qa-guides",
+          "says": "`<a href=\"#section-3\">`, on 2 pages: /qa-guides, /videos"
+        },
+        {
+          "url": "https://muuktest.com/careers",
+          "says": "`<a href=\"#section-11\">`"
+        }
+      ],
+      "listed": [
+        "link",
+        "links"
+      ],
+      "why": "A visitor clicks and nothing happens: the link names a #part no element on the page has.",
+      "fix": "Give the part it means the id the link names, or point the link at the right one."
+    },
+    {
+      "code": "SITE-17",
+      "severity": "minor",
+      "title": "2 pages have no description for search results",
+      "where": [
+        {
+          "url": "https://muuktest.com/our-story",
+          "says": "no meta description"
+        },
+        {
+          "url": "https://muuktest.com/contact-us",
+          "says": "no meta description"
+        }
+      ],
+      "why": "Search results show the description under the title; without one, the search engine picks a line of the page, often the menu or a cookie notice.",
+      "fix": "Give each page a <meta name=\"description\"> of a sentence or two saying what it offers."
+    },
+    {
+      "code": "SITE-18",
+      "severity": "minor",
+      "title": "2 addresses go through a chain of redirects",
+      "where": [
+        {
+          "url": "https://muuktest.com/",
+          "says": "/test-automation-services → /automated-software-testing-services → / (301, 301)"
+        },
+        {
+          "url": "https://muuktest.com/blog/api-automation-testing-tools",
+          "says": "/lp/api-testing-guide → /blog/api-automation-testing → /blog/api-automation-testing-tools (301, 301)"
+        }
+      ],
+      "why": "Each redirect is another round trip before the page starts to load, and search engines may give up on a long chain.",
+      "fix": "Redirect each old address straight to the final one, and link to the final address.",
+      "listed": [
+        "address",
+        "addresses"
+      ]
+    },
+    {
+      "code": "SITE-35",
+      "severity": "minor",
+      "listed": [
+        "host",
+        "hosts"
+      ],
+      "title": "Requests to 1 host of other sites failed during the crawl, as seen from the crawler's machine and network",
+      "where": [
+        {
+          "url": "https://muuktest.com/",
+          "says": "`analytics.propensity-abm.com`: 46 pages asked it for data and the request failed (403); the name resolves from here, so the request failed for another reason"
+        }
+      ],
+      "why": "A script on the page asked another site's host for data (a third party's logging, analytics or a widget) and got an error or no answer. This was seen from the crawler's own machine and network only: an ad blocker, the region, DNS filtering or the crawler's own network can cause the same failure, and it may not fail for real visitors. The crawl cannot tell whether a page needs the answer. Where the crawl looked the name up from here, the line says so; \"does not resolve\" is stronger than \"the request failed\" (the host is probably gone), but it too is seen from here. It stops no build and no test.",
+      "fix": "If a name does not resolve, the host is probably gone: remove its snippet or tag from the site. Otherwise open the page from an ordinary browser and network; if the request works there, there is nothing to fix."
+    },
+    {
+      "code": "SITE-24",
+      "severity": "minor",
+      "unconfirmed": true,
+      "listed": [
+        "missing header",
+        "missing headers"
+      ],
+      "title": "2 security headers no page sends: unconfirmed (what every free site checker reports)",
+      "where": [
+        {
+          "url": "https://muuktest.com/",
+          "says": "no page of the site sends X-Frame-Options or frame-ancestors (without it, another site can frame the page to trick a click)"
+        },
+        {
+          "url": "https://muuktest.com/",
+          "says": "no page of the site sends X-Content-Type-Options: nosniff (without it, a browser may guess a file's type from its content)"
+        }
+      ],
+      "why": "Each header closes off one way the site could be misused (a downgrade to http, a script slipped in, the site framed in another to trick a click). A missing one is a weaker defence, not a sign the site has been attacked; security reviews ask for them, and each costs a line of server configuration.",
+      "fix": "Add the missing headers in the web server or the CDN (one setting each), starting with X-Frame-Options or frame-ancestors."
+    },
+    {
+      "code": "SITE-29",
+      "severity": "minor",
+      "unconfirmed": true,
+      "listed": [
+        "address",
+        "addresses"
+      ],
+      "title": "The site publishes no security.txt, the file that tells security researchers whom to contact: unconfirmed (what every free site checker reports)",
+      "where": [
+        {
+          "url": "https://muuktest.com/.well-known/security.txt",
+          "says": "answered 404"
+        }
+      ],
+      "why": "Researchers who find a security problem look for /.well-known/security.txt to know whom to tell (RFC 9116); without it they may not report it, or report it publicly.",
+      "fix": "Publish /.well-known/security.txt with a Contact line (an email address or a form) and an Expires line."
+    },
+    {
+      "code": "SITE-40",
+      "severity": "info",
+      "unconfirmed": true,
+      "title": "190 scripts and style sheets from other sites' hosts did not load on 93 pages, as seen by an automated visitor: unconfirmed (other sites may block automated visitors); check in a browser",
+      "where": [
+        {
+          "url": "https://muuktest.com/",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/cookie-policy",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/qa-guides",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/amikoo-ai-qa-agents",
+          "says": "4 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB), static.hsappstatic.net/MeetingsPublic/static-1.61830/html/public-$hub… (ERR_BLOCKED_BY_ORB) and 1 more"
+        },
+        {
+          "url": "https://muuktest.com/pricing",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/case-studies",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/our-story",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/careers",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/videos",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/contact",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/book-a-demo",
+          "says": "4 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB), static.hsappstatic.net/MeetingsPublic/static-1.61830/html/public-$hub… (ERR_BLOCKED_BY_ORB) and 1 more"
+        },
+        {
+          "url": "https://muuktest.com/contact-us",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/terms-and-conditions",
+          "says": "2 requests: www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB), s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/terms-of-use",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/privacy-policy",
+          "says": "2 requests: www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB), s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/approach/startups",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/approach/scaleups",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/approach/diy-testing-tools",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/approach/ai-automation-services",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/approach/traditional-qa-outsourcing",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/solutions/integration-testing",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/solutions/functional-testing",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/solutions/end-to-end-testing",
+          "says": "2 requests: www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB), s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/solutions/exploratory-testing",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/solutions/regression-testing",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/solutions/load-performance-stress",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/test-environment",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/api-lifecycle",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/interviewing-for-an-sdet-the-questions-to-ask-before-you-compare-that-hire-to-managed-qa",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/page/55",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/page/54",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/case-studies/groweriq?cta=home-results-groweriq",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/case-studies/counter-tools",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/page/3",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/case-studies/slope",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/case-studies/pienso",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/career/gtm-engineer",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/real-roi-of-ai-testing-guide",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/career/qa_engineer_position",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/case-studies/page/2",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/software-testing-skills",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/how-a-project-manager-and-forward-deployed-qas-split-responsibility-on-a-playwright-engagement",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/hateoas-apis",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/advantages-of-automation-testing",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/test-design",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/bug-advocacy",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/qa-functional-testing",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/testing-phases",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/api-automation-testing-tools",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/blog/why-ai-tests-fail-hard-20",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/automated-testing-strategy",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/qaas",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/what-is-api-testing",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/xpath-preceding-sibling",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/manual-testing-vs-automation-testing",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/what-happens-to-your-automated-test-suite-when-your-only-sdet-leaves",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/how-to-write-test-cases",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/software-testing-services-company",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/qa-metrics",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/software-testing-process-guide",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/from-traditional-quality-assurance-to-a-modern-quality-oriented-way",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/software-test-life-cycle",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/how-to-present-three-qa-staffing-options-to-leadership-in-one-meeting",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/limitations-of-ai-testing-tools",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/building-testability-in-software-engineering",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/qa-managers",
+          "says": "2 requests: www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB), s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/what-is-regression-testing",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/what-happens-when-your-headcount-freeze-forces-a-qa-staffing-decision",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/software-testing-automation",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/test-strategy",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/continuous-testing-and-ci-cd-pipelines",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/software-test-automation",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/database-testing",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/quality-assurance-testing-company",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/case-studies/spiffy",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/api-testing-glossary",
+          "says": "2 requests: www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB), s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/test-maintenance-finding-defects",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/white-box-testing-techniques",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/impact-of-poor-software-quality",
+          "says": "2 requests: www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB), s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/smoke-testing",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/what-is-exploratory-testing",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/ai-only-qa-limitations",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/test-automation-qa",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/end-to-end-test-coverage",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/checking-references-for-an-embedded-qa-provider-before-you-sign",
+          "says": "2 requests: www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB), s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/outsource-test-automation",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/testing-legacy-code-best-practices-and-strategies",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/bi-testing",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/hiring-qa-testers",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/agentic-qa",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/manual-vs-automated-regression-testing",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        },
+        {
+          "url": "https://muuktest.com/blog/avoid-qa-bottlenecks",
+          "says": "2 requests: s3-us-west-2.amazonaws.com/b2bjsstore/b/RGNLKQHQ136Q/reb2b.js.gz (ERR_BLOCKED_BY_ORB), www.googletagmanager.com/gtm.js (ERR_BLOCKED_BY_ORB)"
+        }
+      ],
+      "why": "Another site's script or style sheet (a video player, a widget, an analytics tag) failed while the crawler read the page. Many such services refuse or slow an automated visitor while they serve a person, so this is not said as a fact about the site; when it also fails in a browser, the part of the page that uses it does not work.",
+      "fix": "Open the page in an ordinary browser with the developer tools' network tab and console. If the request fails there too, check the embed's address and the account with that service, or remove the embed."
+    }
+  ]
+}

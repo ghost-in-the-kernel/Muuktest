@@ -1,0 +1,47 @@
+{
+  "tool": "suite-builder",
+  "version": "1.39.0",
+  "generator": {
+    "deterministic": true,
+    "models": "none"
+  },
+  "build": {
+    "commit": "5723cf8240d11d9f8245e4b2f77b4ec92dcfde91",
+    "branch": "main"
+  },
+  "framework": "playwright",
+  "generatedAt": "2026-12-15T00:50:27.708Z",
+  "command": "suite-builder build https://muuktest.com/",
+  "templates": "crawl/muuktest.com.templates.json",
+  "crawl": "crawl/muuktest.com.crawl.json",
+  "crawlFileSaved": "2026-12-15T00:50:24.930Z",
+  "pages": {
+    "ship": "all",
+    "crawl": "73af207dadc9dddc",
+    "signedIn": false,
+    "roles": []
+  },
+  "accounts": [
+    {
+      "role": "user",
+      "file": "secrets/user.login",
+      "environment": [
+        "SUITE_USER_USERNAME",
+        "SUITE_USER_PASSWORD"
+      ],
+      "docked": "<Suite Builder's secrets folder, DOCK.md's last line>/<site>/user.login"
+    },
+    {
+      "role": "admin",
+      "file": "secrets/admin.login",
+      "environment": [
+        "SUITE_ADMIN_USERNAME",
+        "SUITE_ADMIN_PASSWORD"
+      ],
+      "docked": "<Suite Builder's secrets folder, DOCK.md's last line>/<site>/admin.login"
+    }
+  ],
+  "classes": [
+    "audit"
+  ]
+}

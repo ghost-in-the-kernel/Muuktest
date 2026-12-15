@@ -1,0 +1,308 @@
+{
+  "tool": "suite-builder",
+  "ledgerVersion": 1,
+  "entities": [
+    {
+      "id": "type:/",
+      "kind": "page-type",
+      "introducedAt": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5",
+      "cls": "HomePage",
+      "patterns": [
+        "/"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5"
+      }
+    },
+    {
+      "id": "type:/cookie-policy",
+      "kind": "page-type",
+      "introducedAt": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5",
+      "cls": "CookiePolicyPage",
+      "patterns": [
+        "/cookie-policy"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5"
+      }
+    },
+    {
+      "id": "type:/qa-guides",
+      "kind": "page-type",
+      "introducedAt": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5",
+      "cls": "QaGuidesPage",
+      "patterns": [
+        "/qa-guides"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5"
+      }
+    },
+    {
+      "id": "type:/amikoo-ai-qa-agents",
+      "kind": "page-type",
+      "introducedAt": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5",
+      "cls": "AmikooAiQaAgentsPage",
+      "patterns": [
+        "/amikoo-ai-qa-agents"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5"
+      }
+    },
+    {
+      "id": "type:/pricing",
+      "kind": "page-type",
+      "introducedAt": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5",
+      "cls": "PricingPage",
+      "patterns": [
+        "/pricing"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5"
+      }
+    },
+    {
+      "id": "type:/case-studies/page/{n}",
+      "kind": "page-type",
+      "introducedAt": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5",
+      "cls": "CaseStudiesListPage",
+      "patterns": [
+        "/case-studies/page/{n}",
+        "/case-studies"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5"
+      }
+    },
+    {
+      "id": "type:/our-story",
+      "kind": "page-type",
+      "introducedAt": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5",
+      "cls": "OurStoryPage",
+      "patterns": [
+        "/our-story"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5"
+      }
+    },
+    {
+      "id": "type:/careers",
+      "kind": "page-type",
+      "introducedAt": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5",
+      "cls": "CareersPage",
+      "patterns": [
+        "/careers"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5"
+      }
+    },
+    {
+      "id": "type:/blog/page/{n}",
+      "kind": "page-type",
+      "introducedAt": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5",
+      "cls": "BlogListPage",
+      "patterns": [
+        "/blog/page/{n}",
+        "/blog"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5"
+      }
+    },
+    {
+      "id": "type:/videos",
+      "kind": "page-type",
+      "introducedAt": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5",
+      "cls": "VideosPage",
+      "patterns": [
+        "/videos"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5"
+      }
+    },
+    {
+      "id": "type:/contact",
+      "kind": "page-type",
+      "introducedAt": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5",
+      "cls": "ContactPage",
+      "patterns": [
+        "/contact"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5"
+      }
+    },
+    {
+      "id": "type:/book-a-demo",
+      "kind": "page-type",
+      "introducedAt": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5",
+      "cls": "BookADemoPage",
+      "patterns": [
+        "/book-a-demo"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5"
+      }
+    },
+    {
+      "id": "type:/contact-us",
+      "kind": "page-type",
+      "introducedAt": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5",
+      "cls": "ContactUsPage",
+      "patterns": [
+        "/contact-us"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5"
+      }
+    },
+    {
+      "id": "type:/terms-and-conditions",
+      "kind": "page-type",
+      "introducedAt": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5",
+      "cls": "TermsAndConditionsPage",
+      "patterns": [
+        "/terms-and-conditions"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5"
+      }
+    },
+    {
+      "id": "type:/terms-of-use",
+      "kind": "page-type",
+      "introducedAt": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5",
+      "cls": "TermsOfUsePage",
+      "patterns": [
+        "/terms-of-use"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5"
+      }
+    },
+    {
+      "id": "type:/privacy-policy",
+      "kind": "page-type",
+      "introducedAt": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5",
+      "cls": "PrivacyPolicyPage",
+      "patterns": [
+        "/privacy-policy"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5"
+      }
+    },
+    {
+      "id": "type:/approach/*",
+      "kind": "page-type",
+      "introducedAt": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5",
+      "cls": "ApproachPage",
+      "patterns": [
+        "/approach/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5"
+      }
+    },
+    {
+      "id": "type:/solutions/*",
+      "kind": "page-type",
+      "introducedAt": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5",
+      "cls": "SolutionPage",
+      "patterns": [
+        "/solutions/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5"
+      }
+    },
+    {
+      "id": "type:/blog/*",
+      "kind": "page-type",
+      "introducedAt": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5",
+      "cls": "BlogPostPage",
+      "patterns": [
+        "/blog/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5"
+      }
+    },
+    {
+      "id": "type:/case-studies/*",
+      "kind": "page-type",
+      "introducedAt": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5",
+      "cls": "CaseStudyPage",
+      "patterns": [
+        "/case-studies/*",
+        "/case-studies/*?"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5"
+      }
+    },
+    {
+      "id": "type:/career/*",
+      "kind": "page-type",
+      "introducedAt": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5",
+      "cls": "CareerPage",
+      "patterns": [
+        "/career/*"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5"
+      }
+    },
+    {
+      "id": "type:/real-roi-of-ai-testing-guide",
+      "kind": "page-type",
+      "introducedAt": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5",
+      "cls": "RealRoiOfAiPage",
+      "patterns": [
+        "/real-roi-of-ai-testing-guide"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5"
+      }
+    },
+    {
+      "id": "type:/blog/blog/why-ai-tests-fail-hard-20",
+      "kind": "page-type",
+      "introducedAt": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5",
+      "cls": "BlogWhyAiTestsPage",
+      "patterns": [
+        "/blog/blog/why-ai-tests-fail-hard-20"
+      ],
+      "lifecycle": {
+        "state": "present",
+        "lastSeenIn": "73af207dadc9dddc26131baaac998576ccb9cb132042931d2363ffdd4b74bfa5"
+      }
+    }
+  ]
+}

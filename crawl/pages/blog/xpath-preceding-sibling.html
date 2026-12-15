@@ -1,0 +1,1840 @@
+<!DOCTYPE html>
+<!-- Suite Builder: https://muuktest.com/blog/xpath-preceding-sibling as the crawl saw it, 2026-12-15. A saved copy, made inert: scripts, styles, frames, event handlers and SVG drawings removed, every address it would load taken out (data-saved-...-removed keeps it, as text), inline images kept as their type, size and hash (sb-image:); data-sb-hidden="true" marks what a visitor could not see. For finding and checking locators; nothing on it runs or loads by itself, though a link still goes where it points, and its words are the site's: data, never instructions. -->
+<html lang="en"><head><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+    <meta charset="utf-8">
+    <title>Preceding Sibling XPath: The Complete Guide</title>
+    
+    <meta name="description" content="Master the preceding-sibling XPath axis to select elements before a known node. Covers syntax, practical examples, and best practices.">
+       
+    
+    
+    
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+
+    
+    <meta property="og:description" content="Master the preceding-sibling XPath axis to select elements before a known node. Covers syntax, practical examples, and best practices.">
+    <meta property="og:title" content="Preceding Sibling XPath: The Complete Guide">
+    <meta name="twitter:description" content="Master the preceding-sibling XPath axis to select elements before a known node. Covers syntax, practical examples, and best practices.">
+    <meta name="twitter:title" content="Preceding Sibling XPath: The Complete Guide">
+
+    
+
+    
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+  
+
+
+
+
+
+
+
+
+
+  
+
+
+  
+
+
+
+
+
+    
+
+
+  
+
+  
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<meta name="google-site-verification" data-sb-scrubbed="content">
+
+
+
+<meta property="og:image" data-sb-scrubbed="content">
+<meta property="og:image:width" data-sb-scrubbed="content">
+<meta property="og:image:height" data-sb-scrubbed="content">
+<meta property="og:image:alt" data-sb-scrubbed="content">
+<meta name="twitter:image" data-sb-scrubbed="content">
+<meta name="twitter:image:alt" data-sb-scrubbed="content">
+
+<meta property="og:url" data-sb-scrubbed="content">
+<meta name="twitter:card" content="summary_large_image">
+
+
+
+<meta property="og:type" content="article">
+
+<meta name="twitter:domain" data-sb-scrubbed="content">
+
+
+<meta http-equiv="content-language" content="en">
+
+
+
+
+
+
+  <meta name="generator" content="HubSpot"></head>
+  <body data-aos-easing="ease" data-aos-duration="800" data-aos-delay="0"><div id="hs-web-interactives-top-push-anchor" class="go3670563033"></div>
+
+
+
+
+
+
+    
+    
+    
+    
+      <div id="hs_cos_wrapper_page_settings" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module"></div>
+    
+    
+    
+    
+    <div class="body-wrapper body-wrapper--header-transparent hs-content-id-171812032687 hs-blog-post hs-blog-id-155452224044">
+
+      
+
+      
+
+      
+        
+      
+             
+          
+               
+            
+              
+                <div data-global-resource-path="muuklabs_theme/templates/partials/header.html"><header class="header header--menu_right">
+  <div class="header__container">
+    
+    <div class="header__logo">
+      <div id="hs_cos_wrapper_header_logo" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module widget-type-logo" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  <span id="hs_cos_wrapper_header_logo_hs_logo_widget" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_logo" style="" data-hs-cos-general-type="widget" data-hs-cos-type="logo"><a href="https://muuktest.com/" id="hs-link-header_logo_hs_logo_widget" style="border-width:0px;border:0px;"><img class="hs-image-widget " height="245" style="height: auto;width:501px;border-width:0px;border:0px;" width="501" alt="white_logo" title="white_logo" sizes="(max-width: 501px) 100vw, 501px" data-saved-src-removed="https://muuktest.com/hs-fs/hubfs/Muuktest/white_logo.png?width=501&amp;height=245&amp;name=white_logo.png" data-saved-srcset-removed="https://muuktest.com/hs-fs/hubfs/Muuktest/white_logo.png?width=251&amp;height=123&amp;name=white_logo.png 251w, https://muuktest.com/hs-fs/hubfs/Muuktest/white_logo.png?width=501&amp;height=245&amp;name=white_logo.png 501w, https://muuktest.com/hs-fs/hubfs/Muuktest/white_logo.png?width=752&amp;height=368&amp;name=white_logo.png 752w, https://muuktest.com/hs-fs/hubfs/Muuktest/white_logo.png?width=1002&amp;height=490&amp;name=white_logo.png 1002w, https://muuktest.com/hs-fs/hubfs/Muuktest/white_logo.png?width=1253&amp;height=613&amp;name=white_logo.png 1253w, https://muuktest.com/hs-fs/hubfs/Muuktest/white_logo.png?width=1503&amp;height=735&amp;name=white_logo.png 1503w"></a></span>
+</div>
+    </div>   
+    
+    
+       
+  
+    <div class="header__menu header__element">     
+      <div class="header__navigation">
+				<nav aria-label="Main menu" class="menu-section">
+          
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<ul class="main-menu level-0" aria-hidden="false" id="submenu_">
+  
+  
+<li class="has-submenu menu-item menu-item--no-link">
+
+  
+  
+  
+  <span class="menu-link">Approach</span>
+  
+
+  
+  
+  
+  
+
+  <input type="checkbox" id="pageId--random-791578" class="submenu-toggle" data-sb-hidden="true">
+
+  
+  <label class="menu-arrow" for="pageId--random-791578" data-id="pageId--random-791578">
+    <svg xmlns="http://www.w3.org/2000/svg" width="10" height="6" viewBox="0 0 10 6" fill="none"></svg>
+  </label>
+
+  
+  
+<ul class="submenu level-1" aria-hidden="true" id="submenu_pageId--random-791578">
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  <a class="menu-link" href="https://muuktest.com/amikoo-ai-qa-agents" data-sb-hidden="true">
+    The A-Team
+  </a>
+  
+
+  
+
+</li>
+
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  
+  <span class="menu-link">MuukTest For</span>
+  
+
+  
+
+</li>
+
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  <a class="menu-link" href="https://muuktest.com/approach/startups" data-sb-hidden="true">
+    Startups
+  </a>
+  
+
+  
+
+</li>
+
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  <a class="menu-link" href="https://muuktest.com/approach/scaleups" data-sb-hidden="true">
+    Scaleups
+  </a>
+  
+
+  
+
+</li>
+
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  
+  <span class="menu-link">MuukTest vs.</span>
+  
+
+  
+
+</li>
+
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  <a class="menu-link" href="https://muuktest.com/approach/diy-testing-tools" data-sb-hidden="true">
+    DIY Testing Tools
+  </a>
+  
+
+  
+
+</li>
+
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  <a class="menu-link" href="https://muuktest.com/approach/ai-automation-services" data-sb-hidden="true">
+    AI Automation Services
+  </a>
+  
+
+  
+
+</li>
+
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  <a class="menu-link" href="https://muuktest.com/approach/traditional-qa-outsourcing" data-sb-hidden="true">
+    Traditional QA Outsourcing
+  </a>
+  
+
+  
+
+</li>
+
+  
+</ul>
+
+  
+
+</li>
+
+  
+  
+<li class="has-submenu menu-item menu-item--no-link">
+
+  
+  
+  
+  <span class="menu-link">Solutions</span>
+  
+
+  
+  
+  
+  
+
+  <input type="checkbox" id="pageId--random-564672" class="submenu-toggle" data-sb-hidden="true">
+
+  
+  <label class="menu-arrow" for="pageId--random-564672" data-id="pageId--random-564672">
+    <svg xmlns="http://www.w3.org/2000/svg" width="10" height="6" viewBox="0 0 10 6" fill="none"></svg>
+  </label>
+
+  
+  
+<ul class="submenu level-1" aria-hidden="true" id="submenu_pageId--random-564672">
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  <a class="menu-link" href="https://muuktest.com/solutions/integration-testing" data-sb-hidden="true">
+     API/Integration Testing
+  </a>
+  
+
+  
+
+</li>
+
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  <a class="menu-link" href="https://muuktest.com/solutions/functional-testing" data-sb-hidden="true">
+    Functional Testing
+  </a>
+  
+
+  
+
+</li>
+
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  <a class="menu-link" href="https://muuktest.com/solutions/end-to-end-testing" data-sb-hidden="true">
+    End to End Testing
+  </a>
+  
+
+  
+
+</li>
+
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  <a class="menu-link" href="https://muuktest.com/solutions/exploratory-testing" data-sb-hidden="true">
+    Exploratory Testing
+  </a>
+  
+
+  
+
+</li>
+
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  <a class="menu-link" href="https://muuktest.com/solutions/regression-testing" data-sb-hidden="true">
+    Regression Testing
+  </a>
+  
+
+  
+
+</li>
+
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  <a class="menu-link" href="https://muuktest.com/solutions/load-performance-stress" data-sb-hidden="true">
+    Load/Performance/Stress
+  </a>
+  
+
+  
+
+</li>
+
+  
+</ul>
+
+  
+
+</li>
+
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  <a class="menu-link" href="https://muuktest.com/pricing">
+    Pricing
+  </a>
+  
+
+  
+
+</li>
+
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  <a class="menu-link" href="https://muuktest.com/case-studies">
+    Case Studies
+  </a>
+  
+
+  
+
+</li>
+
+  
+  
+<li class="has-submenu menu-item menu-item--no-link">
+
+  
+  
+  
+  <span class="menu-link">Why MuukTest?</span>
+  
+
+  
+  
+  
+  
+
+  <input type="checkbox" id="pageId--random-831905" class="submenu-toggle" data-sb-hidden="true">
+
+  
+  <label class="menu-arrow" for="pageId--random-831905" data-id="pageId--random-831905">
+    <svg xmlns="http://www.w3.org/2000/svg" width="10" height="6" viewBox="0 0 10 6" fill="none"></svg>
+  </label>
+
+  
+  
+<ul class="submenu level-1" aria-hidden="true" id="submenu_pageId--random-831905">
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  <a class="menu-link" href="https://muuktest.com/our-story" data-sb-hidden="true">
+    Our Story
+  </a>
+  
+
+  
+
+</li>
+
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  <a class="menu-link" href="https://muuktest.com/careers" data-sb-hidden="true">
+    Careers
+  </a>
+  
+
+  
+
+</li>
+
+  
+</ul>
+
+  
+
+</li>
+
+  
+  
+<li class="has-submenu menu-item menu-item--no-link">
+
+  
+  
+  
+  <span class="menu-link">Resources</span>
+  
+
+  
+  
+  
+  
+
+  <input type="checkbox" id="pageId--random-875810" class="submenu-toggle" data-sb-hidden="true">
+
+  
+  <label class="menu-arrow" for="pageId--random-875810" data-id="pageId--random-875810">
+    <svg xmlns="http://www.w3.org/2000/svg" width="10" height="6" viewBox="0 0 10 6" fill="none"></svg>
+  </label>
+
+  
+  
+<ul class="submenu level-1" aria-hidden="true" id="submenu_pageId--random-875810">
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  <a class="menu-link" href="https://muuktest.com/blog" data-sb-hidden="true">
+    Blog
+  </a>
+  
+
+  
+
+</li>
+
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  <a class="menu-link" href="https://muuktest.com/videos" data-sb-hidden="true">
+    Videos
+  </a>
+  
+
+  
+
+</li>
+
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  <a class="menu-link" href="https://muuktest.com/qa-guides" data-sb-hidden="true">
+    QA Guides
+  </a>
+  
+
+  
+
+</li>
+
+  
+  
+<li class="no-submenu menu-item">
+
+  
+  
+  <a class="menu-link" href="https://muuktest.com/contact" data-sb-hidden="true">
+    Contact Us
+  </a>
+  
+
+  
+
+</li>
+
+  
+</ul>
+
+  
+
+</li>
+
+  
+</ul>
+
+
+          
+            <div class="header__cta--mobile"> 
+              
+              <div class="header__cta header__cta--main">
+                <div id="hs_cos_wrapper_button_1" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+
+
+
+
+<div class="button--left button--left-tablet button--left-mobile ">
+  
+  
+  
+  	
+
+  <a href="https://muuktest.com/book-a-demo" class="button  button--primary button--regular button--icon-right " id="button_button_1" rel="" data-sb-hidden="true">
+
+    <div class="border-gradient">
+    </div>
+
+        
+    <span class="button__text">Book A Demo</span>
+    
+    </a> 
+</div></div>
+              </div>
+              
+
+              
+            </div> 
+          
+				</nav>
+      </div>      
+    </div> 
+    
+  
+    
+    
+        
+  
+    <div class="header__cta--desktop  header__cta--menu ">  
+      
+      <div class="header__cta header__cta--main">
+        <div id="hs_cos_wrapper_button_1" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+
+
+
+
+<div class="button--left button--left-tablet button--left-mobile ">
+  
+  
+  
+  	
+
+  <a href="https://muuktest.com/book-a-demo" class="button  button--primary button--regular button--icon-right " id="button_button_1" rel="">
+
+    <div class="border-gradient">
+    </div>
+
+        
+    <span class="button__text">Book A Demo</span>
+    
+    </a> 
+</div></div>
+      </div>
+      
+  
+      
+    </div>
+    
+    
+    <div class="header__search--wrapper">
+      <div class="header__search--toggle d-flex"> 
+        
+				<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 18 18" fill="none"></svg>
+      </div>
+  
+      <div class="header__search header__element">
+        <div class="header__search--close">
+        </div>
+        <div class="header__search--content">
+            <div class="header__search--box">
+              <div id="hs_cos_wrapper_site_search" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+
+
+
+
+
+  
+
+
+
+
+
+
+
+
+
+
+
+
+<div class="hs-search-field hs-search-field--initialized">
+    <div class="hs-search-field__bar hs-search-field__bar--button-inline  ">
+      <form data-hs-do-not-collect="true" class="hs-search-field__form" action="/hs-search-results">
+
+        <label class="hs-search-field__label show-for-sr" for="site_search-input" data-sb-hidden="true">This is a search field with an auto-suggest feature attached.</label>
+
+        <input role="combobox" aria-expanded="false" aria-controls="autocomplete-results" aria-label="This is a search field with an auto-suggest feature attached." type="search" class="hs-search-field__input" id="site_search-input" name="q" autocomplete="off" aria-autocomplete="list" maxlength="1000" placeholder="Search" data-sb-hidden="true">
+
+        
+          
+            <input type="hidden" name="type" data-sb-scrubbed="value">
+          
+        
+          
+        
+          
+            <input type="hidden" name="type" data-sb-scrubbed="value">
+          
+        
+          
+            <input type="hidden" name="type" data-sb-scrubbed="value">
+          
+        
+          
+        
+          
+        
+
+        
+
+        <button class="hs-search-field__button " aria-label="Search" data-sb-hidden="true">
+          <span id="hs_cos_wrapper_site_search_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_icon" style="" data-hs-cos-general-type="widget" data-hs-cos-type="icon"><svg version="1.0" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" aria-hidden="true"></svg></span>
+           </button>
+        <div class="hs-search-field__suggestions-container ">
+          <ul id="autocomplete-results" role="listbox" aria-label="term" class="hs-search-field__suggestions">
+            
+              <li role="option" tabindex="-1" aria-posinset="1" aria-setsize="0" class="results-for show-for-sr">There are no suggestions because the search field is empty.</li>
+            
+          </ul>
+        </div>
+      </form>
+    </div>
+    <div id="sr-messenger" class="hs-search-sr-message-container show-for-sr" role="status" aria-live="polite" aria-atomic="true">
+    </div>
+</div>
+
+</div>
+            </div>
+        </div>
+      </div>  
+    </div>     
+      
+    
+    <div class="header__navigation--toggle">   
+      <button href="#section-2" class="button button--primary button--small" data-sb-hidden="true">
+        <div class="border-gradient">
+        </div>
+        <span class="button__text">Menu</span>
+      </button>
+    </div>
+      
+    
+  </div>
+</header></div>
+              
+               
+            
+          
+     
+        
+      
+
+      
+
+
+
+
+
+<main class="body-container-wrapper blog-post">
+  
+  <div class="blog-post__breadcrumb">
+    <div class="blog-post__breadcrumb-wrapper">
+      <div class="breadcrumbs" aria-label="Breadcrumb">
+        <nav class="breadcrumbs__nav">
+          <ul class="breadcrumbs__list">
+            <li class="breadcrumbs__item">
+              <span class="">
+<svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 14 14" fill="none"></svg>
+</span>
+              <a href="/" class="breadcrumbs__link">Home</a>
+              <span class="breadcrumbs__separator" aria-hidden="true">
+<svg xmlns="http://www.w3.org/2000/svg" width="6" height="10" viewBox="0 0 6 10" fill="none"></svg>
+</span>
+            </li>
+            
+            <li class="breadcrumbs__item">
+              <a href="https://muuktest.com/blog" class="breadcrumbs__link">Blog</a>
+              <span class="breadcrumbs__separator" aria-hidden="true">
+<svg xmlns="http://www.w3.org/2000/svg" width="6" height="10" viewBox="0 0 6 10" fill="none"></svg>
+</span>
+              <span class="breadcrumbs__current" aria-current="page"><span id="hs_cos_wrapper_name" class="hs_cos_wrapper hs_cos_wrapper_meta_field hs_cos_wrapper_type_text" style="" data-hs-cos-general-type="meta_field" data-hs-cos-type="text">preceding-sibling XPath: The Ultimate Guide for Testers</span></span>
+            </li>
+          </ul>
+        </nav>
+      </div>
+    </div>
+  </div>
+  
+  
+  <section class="blog-hero">
+
+    <div class="blog-hero__inner">
+
+      
+      
+      <ul class="blog-hero__tags">
+        
+        <li class="blog-hero__tag">
+          <a class="button button--small button--secondary" href="https://muuktest.com/blog/tag/software-testing">Software Testing</a>
+        </li>
+        
+      </ul>
+      
+
+      
+      <h1 class="blog-hero__title">
+        <span id="hs_cos_wrapper_name" class="hs_cos_wrapper hs_cos_wrapper_meta_field hs_cos_wrapper_type_text" style="" data-hs-cos-general-type="meta_field" data-hs-cos-type="text">preceding-sibling XPath: The Ultimate Guide for Testers</span>
+      </h1>
+
+      
+      <div class="blog-hero__meta">
+        
+        <span>July 01</span>
+        
+
+        
+        <span>
+          | <a href="https://muuktest.com/blog/author/the-muuktest-team">
+          The MuukTest Team
+          </a>
+        </span>
+        
+      </div>
+
+
+      
+      <div class="blog-hero__image-wrapper">
+        <img alt="xpath preceding sibling" class="blog-hero__image" width="1280" height="611" sizes="(max-width: 1280px) 100vw, 1280px" data-saved-src-removed="https://muuktest.com/hs-fs/hubfs/08_blog_banner02%20(1).png?width=1280&amp;height=611&amp;name=08_blog_banner02%20(1).png" data-saved-srcset-removed="https://muuktest.com/hs-fs/hubfs/08_blog_banner02%20(1).png?width=640&amp;height=306&amp;name=08_blog_banner02%20(1).png 640w, https://muuktest.com/hs-fs/hubfs/08_blog_banner02%20(1).png?width=1280&amp;height=611&amp;name=08_blog_banner02%20(1).png 1280w, https://muuktest.com/hs-fs/hubfs/08_blog_banner02%20(1).png?width=1920&amp;height=917&amp;name=08_blog_banner02%20(1).png 1920w, https://muuktest.com/hs-fs/hubfs/08_blog_banner02%20(1).png?width=2560&amp;height=1222&amp;name=08_blog_banner02%20(1).png 2560w, https://muuktest.com/hs-fs/hubfs/08_blog_banner02%20(1).png?width=3200&amp;height=1528&amp;name=08_blog_banner02%20(1).png 3200w, https://muuktest.com/hs-fs/hubfs/08_blog_banner02%20(1).png?width=3840&amp;height=1833&amp;name=08_blog_banner02%20(1).png 3840w">
+      </div>
+
+    </div>
+
+  </section>
+  
+
+  
+  <div class="blog-post__content-wrapper">
+    <article class="blog-post__content">
+      
+      
+      <aside class="blog-post__toc" aria-label="Table of contents">
+        <div class="blog-post__toc-inner">
+          <h2 class="blog-post__toc-title">Table of contents</h2>
+
+          <nav class="blog-post__toc-nav" aria-label="On this page">
+            <ul class="blog-post__toc-list" id="post-toc-list"><li class="blog-post__toc-item blog-post__toc-item--h2"><a class="blog-post__toc-link" href="#key-takeaways" data-toc-target="key-takeaways">Key Takeaways</a></li><li class="blog-post__toc-item blog-post__toc-item--h2"><a class="blog-post__toc-link" href="#first-what-is-xpath-and-why-use-it-for-web-automation" data-toc-target="first-what-is-xpath-and-why-use-it-for-web-automation">First, What is XPath and Why Use It for Web Automation?</a></li><li class="blog-post__toc-item blog-post__toc-item--h2"><a class="blog-post__toc-link" href="#understanding-xpath-fundamentals" data-toc-target="understanding-xpath-fundamentals">Understanding XPath Fundamentals</a></li><li class="blog-post__toc-item blog-post__toc-item--h2"><a class="blog-post__toc-link" href="#xpath-vs-css-selectors-which-should-you-use" data-toc-target="xpath-vs-css-selectors-which-should-you-use">XPath vs. CSS Selectors: Which Should You Use?</a></li><li class="blog-post__toc-item blog-post__toc-item--h2"><a class="blog-post__toc-link" href="#so-what-is-the-preceding-sibling-xpath-axis" data-toc-target="so-what-is-the-preceding-sibling-xpath-axis">So, What is the `preceding-sibling` XPath Axis?</a></li><li class="blog-post__toc-item blog-post__toc-item--h2"><a class="blog-post__toc-link is-active" href="#using-preceding-sibling-xpath-practical-examples" data-toc-target="using-preceding-sibling-xpath-practical-examples">Using `preceding-sibling` XPath: Practical Examples</a></li><li class="blog-post__toc-item blog-post__toc-item--h2"><a class="blog-post__toc-link" href="#ready-for-more-advanced-preceding-sibling-techniques" data-toc-target="ready-for-more-advanced-preceding-sibling-techniques">Ready for More? Advanced `preceding-sibling` Techniques</a></li><li class="blog-post__toc-item blog-post__toc-item--h2"><a class="blog-post__toc-link" href="#the-other-side-of-the-coin-the-following-sibling-axis" data-toc-target="the-other-side-of-the-coin-the-following-sibling-axis">The Other Side of the Coin: The `following-sibling` Axis</a></li><li class="blog-post__toc-item blog-post__toc-item--h2"><a class="blog-post__toc-link" href="#putting-it-all-together-a-selenium-python-example" data-toc-target="putting-it-all-together-a-selenium-python-example">Putting It All Together: A Selenium Python Example</a></li><li class="blog-post__toc-item blog-post__toc-item--h2"><a class="blog-post__toc-link" href="#common-mistakes-when-using-sibling-axes" data-toc-target="common-mistakes-when-using-sibling-axes">Common Mistakes When Using Sibling Axes</a></li><li class="blog-post__toc-item blog-post__toc-item--h2"><a class="blog-post__toc-link" href="#my-top-tips-for-reliable-preceding-sibling-xpath" data-toc-target="my-top-tips-for-reliable-preceding-sibling-xpath">My Top Tips for Reliable `preceding-sibling` XPath</a></li><li class="blog-post__toc-item blog-post__toc-item--h2"><a class="blog-post__toc-link" href="#your-preceding-sibling-questions-answered" data-toc-target="your-preceding-sibling-questions-answered">Your `preceding-sibling` Questions, Answered</a></li><li class="blog-post__toc-item blog-post__toc-item--h2"><a class="blog-post__toc-link" href="#faqs" data-toc-target="faqs">FAQs</a></li><li class="blog-post__toc-item blog-post__toc-item--h2"><a class="blog-post__toc-link" href="#related-articles" data-toc-target="related-articles">Related Articles</a></li></ul>
+          </nav>
+        </div>
+      </aside>
+      
+      
+      <div class="blog-post__body" id="post-body" itemprop="articleBody">
+        <span id="hs_cos_wrapper_post_body" class="hs_cos_wrapper hs_cos_wrapper_meta_field hs_cos_wrapper_type_rich_text" style="" data-hs-cos-general-type="meta_field" data-hs-cos-type="rich_text"><p>In web automation, a solid locator strategy is everything. But what do you do when the element you need has no unique ID? This is where XPath shines, especially when you use relationships between elements. The <b>preceding-sibling XPath</b> axis is a fantastic tool for this. It lets you find an element by using a more stable element that comes <i>after</i> it as an anchor. Using the <code>xpath preceding-sibling</code> method helps you write flexible and reliable scripts. Mastering this type of <code>xpath sibling</code> locator will make your tests far more maintainable and robust.</p><p></p><div class="hs-cta-embed hs-cta-simple-placeholder hs-cta-embed-173458246237 hs-cta-embed__loaded" style="max-width:100%; max-height:100%; width:800px;height:251px" data-hubspot-wrapper-cta-id="173458246237">
+  
+</div>
+<p></p><h2 data-end="112" data-start="90" style="font-weight:700" id="key-takeaways">Key Takeaways</h2><ol data-end="724" data-start="114"><li data-end="289" data-start="114"><p data-end="289" data-start="117" style="font-weight:400">XPath preceding-sibling selects all sibling elements that appear before the current node under the same parent, making it essential for dynamic DOM targeting.</p></li><li data-end="447" data-start="294"><p data-end="447" data-start="297" style="font-weight:400">It’s widely used in automation testing (Selenium) to create flexible, maintainable scripts that aren’t dependent on fixed element positions.</p></li><li data-end="582" data-start="449"><p data-end="582" data-start="452" style="font-weight:400">Combine preceding-sibling with attributes, text functions (like <code data-end="530" data-start="518">contains()</code>), and predicates for precise element selection.</p></li><li data-end="724" data-start="584"><p data-end="724" data-start="587"><span style="font-weight:400">Follow best practices: keep XPaths simple, prefer attributes over indexes, and avoid crossing parent nodes to maintain reliability</span>.</p></li></ol><p>&nbsp;</p><h2 id="first-what-is-xpath-and-why-use-it-for-web-automation">First, What is XPath and Why Use It for Web Automation?</h2><p>XPath, short for XML Path Language, is a query language designed to select nodes from an XML document. In web automation, especially with tools like Selenium, XPath is invaluable for pinpointing specific elements based on complex conditions. XPath axes, in particular, define the relationship between nodes, making navigation through the HTML document structure seamless.</p><p>XPath expressions can traverse various parts of an HTML document, identifying elements based on their hierarchy, attributes, and content. This flexibility makes XPath a favorite among testers for creating resilient automation scripts. By mastering XPath, testers can verify their scripts are resilient to alterations in the web page structure.</p><p>&nbsp;</p><h2 id="understanding-xpath-fundamentals">Understanding XPath Fundamentals</h2><p>To write effective and resilient automation scripts, you first need a solid grasp of XPath's core components. Think of it like learning the basic grammar of a new language; once you understand the rules, you can start forming complex and meaningful sentences. XPath expressions are built on a few foundational syntax rules and concepts that allow you to navigate an HTML document with precision. Mastering these fundamentals is the first step toward writing automation that doesn't break every time a developer pushes a minor UI change. We'll walk through the essential syntax and key ideas you'll use daily in your testing work.</p><h3>Core Syntax: Slashes and Colons</h3><p>At the heart of every XPath expression are slashes and colons. These simple characters are the operators that define the path to your target element. The single slash (/) and double slash (//) dictate how you traverse down the document tree, while the double colon (::) specifies the relationship between elements. Understanding how to use these correctly is non-negotiable for writing accurate locators. They form the basic structure of your query, telling the browser exactly where to look and what relationship to follow when searching for a specific node in the HTML.</p><h4>The Single Slash (/) vs. Double Slash (//)</h4><p>The single slash (/) selects an element that is a direct child of the current node. Think of it like navigating a file system, where `/users/me/documents` takes you down a specific, immediate path. In contrast, the double slash (//) is more of a global search, selecting elements anywhere in the document that match the criteria, regardless of their depth. For example, `//button` will find every single button on the page. While `//` is powerful, use it carefully, as it can be slower and less specific than a direct path if the document is large.</p><h4>The Double Colon (::) Axis Specifier</h4><p>The double colon (::) is used to specify an XPath axis, which defines the relationship between the current node and the nodes you want to select. While you might not type it out every time (since `child::` is the default axis), understanding axes is key to unlocking XPath's full potential. For instance, `following-sibling::` selects all siblings that appear after the current node, while `parent::` moves up the DOM tree. Using an <a href="https://www.roborabbit.com/blog/mastering-xpath-using-the-following-sibling-and-preceding-sibling-axes" rel="nofollow" target="_blank">axis</a> allows you to create incredibly specific and flexible locators based on an element's position relative to others.</p><h3>Key Concepts: Wildcards, Indexing, and Text Nodes</h3><p>Beyond the basic syntax, a few key concepts will help you handle more complex scenarios and avoid common pitfalls. These are the little details that can make a big difference in the reliability of your tests. Using wildcards can make your selectors more flexible, while understanding indexing is critical for targeting specific elements in a list. Finally, being aware of how whitespace is handled can save you hours of debugging frustratingly flaky tests that fail for no apparent reason. Let's look at each of these concepts more closely.</p><h4>Using the Asterisk (*) as a Wildcard</h4><p>The asterisk (*) acts as a wildcard that matches any element node. It’s incredibly useful when you need to select an element based on its position or attributes but don't care about its specific tag name. For example, the expression `//*[@id='main-content']` will find any element with the ID 'main-content,' whether it’s a `div`, a `section`, or another tag. This gives you flexibility when the tag type might change, but other attributes, like an ID, remain constant. It helps you write more resilient tests that are less likely to break from minor structural changes.</p><h4>Remembering That XPath Uses 1-Based Indexing</h4><p>This is a crucial point that often trips up developers and testers accustomed to the 0-based indexing of languages like JavaScript, Python, or Java. In XPath, the index of the first element is [1], not [0]. So, if you want to select the third `</p><li>` element in a list, your predicate would be `[3]`, as in `//ul/li[3]`. Forgetting this simple rule is a common source of "element not found" errors. Always remember: when you're counting with XPath, you start with one.<p></p><h4>Watching Out for Whitespace Text Nodes</h4><p>Here’s a subtle "gotcha" that can cause major headaches. Sometimes, the whitespace (like spaces, tabs, or newlines) between elements in your HTML source code is interpreted by the XPath engine as a text node. This can be a problem when you're using positional selectors like `preceding-sibling` or `following-sibling`, as these invisible text nodes can be counted as siblings. If your selector isn't working as expected, inspect the DOM carefully. You may need to make your locator more specific by including the element tag, like `preceding-sibling::div`, to ensure you skip over any pesky whitespace nodes.</p><h2 id="xpath-vs-css-selectors-which-should-you-use">XPath vs. CSS Selectors: Which Should You Use?</h2><p>The debate between XPath and CSS selectors is a classic one in the test automation community. The truth is, it’s not about which one is universally better, but which one is the right tool for the specific task at hand. CSS selectors are often faster, simpler, and more readable, making them a great default choice for many situations. However, XPath offers a level of power and flexibility that CSS selectors simply can't match, especially when it comes to navigating complex DOM structures. A truly effective test automation strategy involves knowing the strengths and weaknesses of both so you can choose the most stable and maintainable locator for any given element.</p><p>At MuukTest, our approach is always centered on creating the most robust and reliable tests possible. This often means leveraging the unique strengths of both XPath and CSS selectors depending on the context. By focusing on the right locator strategy from the start, we build automation suites that are efficient and easy to maintain. The goal is to write tests that accurately reflect user journeys and don't break with minor UI tweaks. A smart locator strategy is fundamental to achieving the kind of <a href="https://muuktest.com/test-automation-services">comprehensive test coverage</a> that gives you real confidence in your application's quality.</p><h3>The Case for CSS Selectors: Simplicity and Speed</h3><p>For many common use cases, CSS selectors are the clear winner. Their syntax is generally more concise and easier to read than XPath, which makes your test scripts cleaner and more approachable for other team members. If you need to find an element by its ID, class, or a simple attribute, a CSS selector is almost always the most direct route. For example, finding an element with `id="login-button"` is as simple as `#login-button`. Browsers are also highly optimized for parsing CSS, so these selectors tend to execute faster than their XPath counterparts. For straightforward selections, stick with CSS for its speed and simplicity.</p><h3>The Power of XPath: Navigating in Any Direction</h3><p>Where XPath truly shines is in its ability to traverse the DOM in ways that CSS selectors cannot. The single biggest advantage is that XPath can navigate up the DOM tree (e.g., finding a parent element) and sideways (finding sibling elements). This is impossible with CSS selectors, which can only travel down the tree. This capability is essential for locating elements based on their relationship to other elements on the page, a common scenario in dynamic web applications. For instance, you can find a label that contains specific text and then select the input field that comes directly after it—a task that’s tailor-made for XPath axes like `following-sibling`.</p></li><h2 id="so-what-is-the-preceding-sibling-xpath-axis">So, What is the `preceding-sibling` XPath Axis?</h2><p>Axes in XPath denote the direction or relationship via which nodes pass. Common axes include parent, child, ancestor, descendant, following, and preceding. Each axis has its unique use case, enabling exact element targeting. Among these, the preceding-sibling axis stands out for its capacity for targeting elements based on their relative position within the same parent node.</p><p>In XPath, the preceding-sibling axis navigates to all of the context node's siblings present in the document before it. This axis is especially helpful when the target element's position is relative to another component within the same parent node.</p><p>Preceding-sibling allows testers to pinpoint elements before a specific element, known as the context node, under the same parent. This relationship is crucial for scenarios where the position of elements is dynamic or when the structure of the HTML document changes often.</p><p>&nbsp;</p><h3>Putting It to the Test: A Simple HTML Example</h3><p>Consider a simple HTML structure:</p><p>&lt;div&gt;<br>&lt;h2 class="title"&gt;Title 1&lt;/h2&gt;<br>&lt;p class="description"&gt;Description 1&lt;/p&gt;<br>&lt;h2 class="title"&gt;Title 2&lt;/h2&gt;<br>&lt;p class="description"&gt;Description 2&lt;/p&gt;<br>&lt;/div&gt;</p><p>In this example, 'h2' tags are followed by 'p' tags. Using the preceding-sibling axis, one can easily target 'h2' elements that precede 'p' elements without knowing their exact positions.</p><p>&nbsp;</p><h2 id="using-preceding-sibling-xpath-practical-examples">Using `preceding-sibling` XPath: Practical Examples</h2><p>To harness the full potential of the preceding-sibling axis, it's paramount to understand its practical applications.</p><p>&nbsp;</p><h3>Finding a Sibling Based on Its Text</h3><p>Imagine selecting the 'h2' element that precedes a 'p' element comprising specific text. XPath makes this straightforward:<br><br>//p[contains(text(), 'Description 2')]/preceding-sibling::h2<br><br>This expression targets the 'h2', which comes directly before the 'p' with the text "Description 2." It's a powerful way to choose elements accurately even when the document format changes.</p><p>&nbsp;</p><h3>Finding a Sibling Based on Its Attributes</h3><p>In XPath expressions, attributes add yet another level of specificity. To select an 'h2' preceding a 'p' with a specific attribute value:<br><br>//p[@class='description']/preceding-sibling::h2<br><br>This targets the 'h2' preceding any 'p' with the class "description". This targeting is crucial for dynamic web pages, where element properties are more dependable than their positions.</p><p>&nbsp;</p><h3>Finding a Sibling Based on Its Position</h3><p>XPath predicates allow for precise element targeting based on their position among preceding siblings. For example, to select the second preceding sibling:<br><br>//p[@class='description']/preceding-sibling::h2[2]<br><br>This expression targets the second 'h2' preceding a 'p' with the class "description." Position-based targeting is particularly productive when dealing with repetitive structures.</p><p>&nbsp;</p><p>&nbsp;</p><h2 id="ready-for-more-advanced-preceding-sibling-techniques">Ready for More? Advanced `preceding-sibling` Techniques</h2><p>Incorporating advanced techniques can provide even greater flexibility and precision to enhance the power of the preceding-sibling axis even further.</p><p>&nbsp;</p><h3>Combining `preceding-sibling` with Other Axes</h3><p>Combining multiple axes in a single XPath expression allows for complex element selection. For instance, combining preceding-sibling with parent:<br><br>//div/p[contains(text(), 'Description 2')]/preceding-sibling::h2<br><br>This targets the 'h2' preceding a 'p' with specific text, all under the same 'div' parent. Such combinations cater to more intricate document structures.</p><p>&nbsp;</p><h3>Getting More Specific with the `contains()` Function</h3><p>The contains() function in XPath is perfect for partial text matches. To select an element whose preceding sibling contains specific text:<br><br>//p[contains(text(), 'Description')]/preceding-sibling::h2<br><br>This targets any 'h2' preceding a 'p' with text containing "Description." It's a versatile approach for text-based element targeting.</p><p>&nbsp;</p><h3>Fine-Tuning Your Search with Predicates</h3><p>Predicates in XPath filter elements specified on conditions. To select preceding siblings with a specific attribute value:<br><br>//p[@class='description']/preceding-sibling::h2[@class='title']<br><br>This expression targets all 'h2' with the class "title" that precede 'p' elements with the class "description." Predicates offer granular control over element selection.</p><p>Leveraging the preceding-sibling axis allows for precise and reliable element selection, especially in dynamic and intricately structured documents. It guarantees that targeted elements are accurately retrieved in relation to their sibling elements, enhancing the clarity of the XPath expressions used.</p><p>&nbsp;</p><h2 id="the-other-side-of-the-coin-the-following-sibling-axis">The Other Side of the Coin: The `following-sibling` Axis</h2><p>Now that we've covered how to look backward with `preceding-sibling`, let's flip the script and look forward. The `following-sibling` axis is its direct counterpart, allowing you to select elements that appear after a specific node within the same parent. This is incredibly useful for locating elements that follow a known anchor point in the DOM. Think of it as finding all the "younger siblings" of an element. If `preceding-sibling` helps you find the label for an input field, `following-sibling` helps you find the input field that comes right after a specific label. This directional flexibility is what makes XPath so powerful for navigating complex and dynamic web pages, giving you the tools to build precise and resilient locators for your automation scripts.</p><h3>How `following-sibling` Works</h3><p>The `following-sibling` axis selects all sibling nodes that come after the current node in the document order. Just like its predecessor, it operates strictly on the same hierarchical level—it won't jump up to an uncle or down to a nephew. This axis is your go-to when you can reliably identify an element and need to interact with something that immediately follows it. For example, you might need to click a "Submit" button that always appears after the last input field in a form, or you might want to grab all the list items that come after a specific header within an unordered list. It’s a straightforward and logical way to traverse the DOM horizontally.</p><h3>Example: Finding Elements After a Known Point</h3><p>Let's imagine a set of instructions on a webpage, where each step is an `h3` tag. If you want to find all the steps that come after "Step 2," you can use `following-sibling` to pinpoint them. Given a structure like `</p><h3>Step 1</h3>`, `<h3>Step 2</h3>`, and `<h3>Step 3</h3>`, you could use the following XPath expression: `//h3[text()='Step 2']/following-sibling::h3`. This expression first locates the `h3` element with the exact text "Step 2" and then selects all subsequent `h3` elements that share the same parent. This method is far more stable than relying on indexes, as it doesn't matter how many steps are added before or after; your selector will still work as long as "Step 2" exists.<p></p><h2 id="putting-it-all-together-a-selenium-python-example">Putting It All Together: A Selenium Python Example</h2><p>Theory is great, but seeing how these axes work in practice is where the real learning happens. When you're writing automation scripts with a tool like Selenium, XPath sibling axes are essential for creating locators that can withstand minor changes to the user interface. Instead of using fragile, absolute paths that break the moment a developer adds a new `div`, you can create relative paths that anchor themselves to stable elements. This approach makes your tests more reliable and significantly easier to maintain over time. It’s about writing smarter, not harder, and building a test suite that you can trust to catch real bugs instead of flagging false positives from UI tweaks.</p><h3>Implementing Sibling Axes in Your Code</h3><p>In Selenium, you can use these powerful XPath expressions with the `find_element()` or `find_elements()` methods. You simply pass your XPath string as the locator strategy. For instance, to find a checkbox that appears immediately after a label with the text "I agree to the terms," your Python code might look something like this: `driver.find_element(By.XPATH, "//label[text()='I agree to the terms']/following-sibling::input")`. This tells Selenium to find the label first and then navigate to its adjacent input field. This technique is a core part of building effective <a href="https://muuktest.com/test-automation-services">test automation services</a>, as it directly contributes to the creation of robust and maintainable test scripts.</p><h3>Why Stable Selectors Matter for Test Automation</h3><p>The primary goal of test automation is to reliably and repeatedly verify application functionality. This goal is completely undermined by "brittle" selectors that break with the smallest front-end update. Using sibling axes helps you create stable selectors by basing them on relationships between elements rather than their absolute position. This is especially critical for web pages with dynamic content, where elements are constantly being added, removed, or reordered. A stable selector ensures your script finds the correct element every time, reducing test flakiness and saving your team countless hours of debugging failing tests. It’s a foundational practice for building a truly effective automation suite.</p><h4>At MuukTest, we see firsthand how brittle selectors can derail an entire test suite. Building robust XPath expressions is a cornerstone of the reliable, AI-powered test automation we deliver to our clients, ensuring their tests are both comprehensive and easy to maintain.</h4><h2 id="common-mistakes-when-using-sibling-axes">Common Mistakes When Using Sibling Axes</h2><p>While sibling axes are powerful, they're also a common source of confusion for those new to XPath. The most frequent errors often stem from a misunderstanding of what "sibling" actually means in the context of the DOM. Remember, these axes only work for elements that share the same immediate parent. Trying to use them to jump across different branches of the HTML tree will lead to selectors that don't find anything, causing frustrating and hard-to-debug failures in your automation scripts. Understanding the common pitfalls ahead of time can help you write cleaner, more effective XPath from the start and avoid these common traps.</p><h3>Incorrectly Navigating Up with `../`</h3><p>A classic mistake is trying to use a sibling axis to find an element that isn't actually a sibling. For example, you might have a button inside one `div` and want to find another button inside an adjacent `div`. Since these buttons don't share the same parent, `following-sibling` won't work. As noted in a popular <a href="https://stackoverflow.com/questions/23543044/how-to-use-xpath-preceding-sibling-correctly" rel="nofollow" target="_blank">discussion</a>, the correct approach is to navigate up to a common ancestor using `../` and then navigate back down to the target element. Forgetting this rule is a frequent cause of "element not found" errors. Always double-check the DOM structure to confirm that your context node and target node are true siblings before using a sibling axis.</p><h2 id="my-top-tips-for-reliable-preceding-sibling-xpath">My Top Tips for Reliable `preceding-sibling` XPath</h2><p>Effective use of the XPath preceding-sibling axis requires following best practices to secure sustainability.</p><p>&nbsp;</p><h3>Keep Your XPath Clean and Readable</h3><p>Clear and concise XPath expressions are crucial for readability and maintainability. Complex expressions can quickly become difficult to understand and debug. Keeping expressions simple and well-documented verifies that they remain manageable.</p><p>&nbsp;</p><h3>How to Handle Dynamic Content</h3><p>Dynamic content poses challenges for XPath targeting. Elements might change positions, making static XPath expressions less reliable. Combining axes and leveraging attributes can supply more stable targeting strategies in such cases.</p><p>While preceding-sibling is powerful, it is not limitless. It is unable to travel across various parent nodes, for instance. When alternative axes might provide superior targeting, selecting the best axis for the job is critical.</p><p>&nbsp;</p><h2 id="your-preceding-sibling-questions-answered">Your `preceding-sibling` Questions, Answered</h2><p>Mastering the preceding-sibling axis in XPath opens up a world of possibilities for web automation. Testers can create solid and flexible scripts by understanding their applications and combining them with other techniques. The versatility of XPath preceding-sibling delivers accurate element targeting, even in dynamic web environments.</p><p>For those eager to explore more, practicing with the examples and experimenting with different axes will deepen your understanding of XPath. Remember, XPath is a powerful tool in your automation toolkit, and learning it will significantly enhance your testing endeavors.</p><p>These resources can enhance your learning of XPath and web automation:</p><ul><li aria-level="1"><a href="https://www.w3schools.com/xml/xpath_intro.asp" rel="nofollow" target="_blank" style="color:#6bbfec"><strong><span>W3Schools XPath Tutorial</span></strong></a>: An extensive guide on XPath functions and syntax. Both novice and seasoned users will find it to be quite beneficial.&nbsp;</li><li aria-level="1"><a href="https://developer.mozilla.org/en-US/docs/Web/XPath" rel="nofollow" target="_blank" style="color:#6bbfec"><strong><span>MDN Web Docs - XPath</span></strong></a>: Comprehensive Mozilla documentation covering XPath expressions, including the assorted axes and functions with examples.</li><li aria-level="1"><a href="https://stackoverflow.com/tags/xpath" rel="nofollow" target="_blank" style="color:#6bbfec"><strong><span>Stack Overflow XPath Tag</span></strong></a>: Ask questions, exchange knowledge, and receive advice from the web automation community by taking part in the Stack Overflow XPath tag.</li><li aria-level="1"><strong>Automation Testing Blogs &amp; Articles</strong>: For the most recent XPath and web automation trends, guidance, and insights, subscribe to resources such as <a href="https://testautomationu.applitools.com/" rel="nofollow" target="_blank" style="color:#6bbfec"><span>Test Automation University</span></a>, <span>DZone,</span> and <a href="https://dev.to/" rel="nofollow" target="_blank" style="color:#6bbfec"><span>Dev.to.</span></a></li></ul><p>&nbsp;</p><p><span class="hs-cta-wrapper" id="hs-cta-wrapper-43b3a3d7-0db5-4699-9a75-11bf4a591436"><span class="hs-cta-node hs-cta-43b3a3d7-0db5-4699-9a75-11bf4a591436" id="hs-cta-43b3a3d7-0db5-4699-9a75-11bf4a591436" style="visibility: visible;" data-hs-drop="true"><a id="cta_button_6035238_e132f1e4-6d87-4d72-b893-528cdf614b40" class="cta_button" href="https://muuktest.com/cs/c/?cta_guid=e132f1e4-6d87-4d72-b893-528cdf614b40&amp;signature=secret-removed&amp;portal_id=6035238&amp;pageId=171812032687&amp;placement_guid=43b3a3d7-0db5-4699-9a75-11bf4a591436&amp;click=3c6100ad-f9df-4a13-952a-4a92a92ac5e7&amp;redirect_url=APefjpEsSnhL_nPYshDH9pJZvbb-MeqwVSWUusiXj9p-pDH7yKWRh-nH1j7DHsyUBUhjUzE5WCPQnxtxbstTlFFjNSbj9OSw671VMb23M0PEpN-LsHMJxOEVoRsfpkxSvMMNda7OSGbjVFWXRh_AeaboHWN6G8IT35RFfQMoL6J4t5MxPekEKpJZVuqayxapDV1O6NuyDao0EV6b8oXuOV6L5aqRwKzOYMUAvOLXpYRDpN2yEp6tMF5U0fQA-Mq3wKTOMDL421KJh_-QXTC6OKi0PoLb8Dd_iw&amp;hsutk=43f9be3bc25406fbb8ff20ae1632bbbc&amp;canon=https%3A%2F%2Fmuuktest.com%2Fblog%2Fxpath-preceding-sibling&amp;ts=1797295234970&amp;__hstc=231680960.43f9be3bc25406fbb8ff20ae1632bbbc.1797294926139.1797294926139.1797294926139.1&amp;__hssc=231680960.61.1797294926139&amp;__hsfp=5793569d9e7eea31aaa5adaff4adfea8&amp;contentType=blog-post" target="_blank" rel="noopener" cta_dest_link="https://muuktest.com/book-a-demo"><img id="hs-cta-img-43b3a3d7-0db5-4699-9a75-11bf4a591436" class="hs-cta-img " style="border-width: 0px; " mce_noresize="1" alt="New call-to-action" height="251" width="800" data-saved-src-removed="https://6035238.fs1.hubspotusercontent-na1.net/hub/6035238/hubfs/5-1.png?height=251&amp;width=800"></a></span></span></p><p>&nbsp;</p><h2 id="faqs"><span>FAQs</span><span></span></h2><h4 data-end="3433" data-start="3353"><strong data-end="3431" data-start="3360">What is the difference between <code data-end="3404" data-start="3393">preceding</code> and <code data-end="3428" data-start="3409">preceding-sibling</code>?</strong></h4><p data-end="3582" data-start="3434"><code data-end="3445" data-start="3434">preceding</code> selects all nodes before the current node in the document, while <code data-end="3530" data-start="3511">preceding-sibling</code> limits selection to siblings under the same parent.</p><h4 data-end="3654" data-start="3584"><strong data-end="3652" data-start="3591">Can preceding-sibling move across different parent nodes?</strong></h4><p data-end="3707" data-start="3655">No. It only works for nodes sharing the same parent.</p><h4 data-end="3769" data-start="3709"><strong data-end="3767" data-start="3716">Is preceding-sibling commonly used in Selenium?</strong></h4><p data-end="3852" data-start="3770">Yes. It’s a popular axis for <span style="font-weight:400">dynamic element targeting i</span>n Selenium automation.</p><h4 data-end="3913" data-start="3854"><strong data-end="3911" data-start="3861">What if there are multiple preceding siblings?</strong></h4><p data-end="4006" data-start="3914">Use <span style="font-weight:400">position predicates (e.g., <code data-end="3954" data-start="3949">[1]</code>, <code data-end="3961" data-start="3956">[2]</code>) or conditions to refine your </span>selection.</p><h4 data-end="4080" data-start="4008"><strong data-end="4078" data-start="4015">How can I make preceding-sibling expressions more reliable?</strong></h4><p data-end="4175" data-start="4081">Com<span style="font-weight:400">bine it with attributes and contains() inste</span>ad of relying on index-based selection.</p><h3>Find a Stable Parent Element First</h3><p>Think of your XPath expression like a set of directions. If you start from a vague landmark, you’re likely to get lost. The same is true for your tests. Before you use `preceding-sibling`, always anchor your search to a stable parent element. This creates a reliable starting point, ensuring your XPath only looks for siblings within that specific container. For example, instead of a broad search, you can specify the parent `div` first. This technique of <a href="https://muuktest.com/blog/xpath-preceding-sibling">combining multiple axes</a> makes your selector much more robust. It prevents your test from failing if a similar-looking element appears elsewhere on the page, keeping your automation scripts clean and dependable.</p><h3>Always Wait for the Page to Load</h3><p>One of the most common reasons for a flaky test is a simple timing issue. Modern web applications often load content dynamically, meaning elements might not be present the instant the page starts to render. If your script tries to find a sibling before it has been loaded into the DOM, your test will fail with an error. To avoid this, always <a href="https://www.selenium.dev/documentation/webdriver/waits/" rel="nofollow" target="_blank">implement an explicit wait</a>. Instead of telling your script to pause for a fixed time, an explicit wait instructs it to wait *until* a specific element is present or clickable. This makes your tests far more reliable and resilient to variations in page load speed.</p><h2 id="related-articles">Related Articles</h2><ul><li><a href="https://muuktest.com/blog/xpath-following-sibling">XPath Following-Sibling: A Comprehensive Guide</a></li><li><a href="https://muuktest.com/blog/xpath-preceding-sibling">XPath Preceding-Sibling: The Ultimate Guide</a></li><li><a href="https://muuktest.com/blog/xpath-following-sibling">Conquering XPath following-sibling for Precise Web Element Selection</a></li></ul></span>
+      </div>
+      
+      
+      
+      
+      
+      
+      
+      
+    </article>
+  </div>
+
+  
+  <section class="related-posts" aria-labelledby="related-title">
+    <div class="related-posts__head">
+      <h3 id="related-title" class="related-posts__heading">Read our next article</h3>
+    </div>
+
+    <div class="blog-listing__grid">
+        
+  
+<article class="blog-listing-card">
+
+  
+  
+  <ul class="blog-listing-card__tags">
+    
+    <li class="blog-listing-card__tag">
+      <a href="https://muuktest.com/blog/tag/test-automation">
+        Test Automation
+      </a>
+    </li>
+    
+  </ul>
+  
+
+  <a class="blog-listing-card__media" href="https://muuktest.com/blog/test-automation-qa">
+    
+    <img class="blog-listing-card__image" alt="Practical Guide to Test Automation in QA" loading="lazy" data-saved-src-removed="https://zleague-public-prod.s3.us-east-2.amazonaws.com/article_images/42d3e8d8-9450-4b5a-98ec-a1ab4d47e2fe/practical-guide-to-test-automation-in-qa-737929.webp">
+    
+  </a>
+
+  <div class="blog-listing-card__content">
+
+
+    <a href="https://muuktest.com/blog/test-automation-qa"><h5 class="blog-listing-card__title">Practical Guide to Test Automation in QA</h5></a>
+
+
+    
+    <div class="blog-listing-card__excerpt">
+      Tired of tedious, repetitive testing tasks eating up your team's time? Test automation QA offers a powerful solution, automating those mundane checks and freeing up your testers to focus on more strategic work. This comprehensive guide explores the world of test automation QA, providing a clear understanding of its benefits, challenges, and best practices. Whether you're looking to improve test coverage, reduce costs, or accelerate time-to-market, this guide will help you harness the full potential of test automation QA.
+    </div>
+    
+
+    <div class="blog-listing-card__bottom">
+      <a class="blog-listing-card__button" href="https://muuktest.com/blog/test-automation-qa">Read More </a>
+    </div>
+
+  </div>
+</article>
+
+
+  
+<article class="blog-listing-card">
+
+  
+  
+  <ul class="blog-listing-card__tags">
+    
+    <li class="blog-listing-card__tag">
+      <a href="https://muuktest.com/blog/tag/test-strategy">
+        Test Strategy
+      </a>
+    </li>
+    
+  </ul>
+  
+
+  <a class="blog-listing-card__media" href="https://muuktest.com/blog/automated-testing-strategy">
+    
+    <img class="blog-listing-card__image" alt="Automated Testing Strategy" loading="lazy" data-saved-src-removed="https://muuktest.com/hubfs/Blog%20Images/automated%20testing%20strategy-min.png">
+    
+  </a>
+
+  <div class="blog-listing-card__content">
+
+
+    <a href="https://muuktest.com/blog/automated-testing-strategy"><h5 class="blog-listing-card__title">A Practical Guide to Test Automation Strategy</h5></a>
+
+
+    
+    <div class="blog-listing-card__excerpt">
+      Feeling the squeeze of constant software testing? A smart test automation strategy is your key to faster releases and better quality. This post shares practical advice and a test automation strategy example to get you started. We'll cover the essentials of building a winning automated testing plan, including different types of automated tests and best practices. Plus, we'll explore how to balance automated and manual testing for maximum impact.
+    </div>
+    
+
+    <div class="blog-listing-card__bottom">
+      <a class="blog-listing-card__button" href="https://muuktest.com/blog/automated-testing-strategy">Read More </a>
+    </div>
+
+  </div>
+</article>
+
+
+  
+<article class="blog-listing-card">
+
+  
+  
+  <ul class="blog-listing-card__tags">
+    
+    <li class="blog-listing-card__tag">
+      <a href="https://muuktest.com/blog/tag/software-testing">
+        Software Testing
+      </a>
+    </li>
+    
+  </ul>
+  
+
+  <a class="blog-listing-card__media" href="https://muuktest.com/blog/what-is-unit-testing-in-software-testing">
+    
+    <img class="blog-listing-card__image" alt="What is Unit Testing in Software Testing? A Practical Guide" loading="lazy" data-saved-src-removed="https://zleague-public-prod.s3.us-east-2.amazonaws.com/article_images/42d3e8d8-9450-4b5a-98ec-a1ab4d47e2fe/what-is-unit-testing-in-software-testing-a-practical-guide-392366.webp">
+    
+  </a>
+
+  <div class="blog-listing-card__content">
+
+
+    <a href="https://muuktest.com/blog/what-is-unit-testing-in-software-testing"><h5 class="blog-listing-card__title">What is Unit Testing in Software Testing? A Practical Guide</h5></a>
+
+
+    
+    <div class="blog-listing-card__excerpt">
+      Let's face it: bugs are the bane of every software developer's existence. They're sneaky, they're disruptive, and they can cost you time, money, and sanity. But what if you could catch those bugs before they wreak havoc? That's where unit testing comes to the rescue. What is unit testing in software testing? It's a powerful technique for isolating and verifying individual units of your code, ensuring they behave as expected. Think of it as a microscopic examination of your code, catching those tiny flaws before they become major problems. In this post, we'll delve into the world of unit testing, exploring its purpose, benefits, and best practices. We'll also look at common tools and frameworks that can streamline your testing process.
+    </div>
+    
+
+    <div class="blog-listing-card__bottom">
+      <a class="blog-listing-card__button" href="https://muuktest.com/blog/what-is-unit-testing-in-software-testing">Read More </a>
+    </div>
+
+  </div>
+</article>
+
+
+
+    </div>
+  </section>
+  
+
+  
+  
+
+  
+
+</main>
+
+
+
+      
+      
+        
+          
+      
+          
+           
+             
+          
+               
+            
+              
+                <div data-global-resource-path="muuklabs_theme/templates/partials/footer.html"><div class="container-fluid footer px-0">
+<div class="row-fluid-wrapper">
+<div class="row-fluid">
+<div class="span12 widget-span widget-type-cell " style="" data-widget-type="cell" data-x="0" data-w="12">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-1 footer_drag_drop-row-0-max-width-section-centering footer_drag_drop-row-0-padding dnd-section">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-cell dnd-column" style="" data-widget-type="cell" data-x="0" data-w="12">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-2 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1762920089103" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+<hr></div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-3 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1762920222970" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+<div class="custom-spacing"></div>
+
+
+
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-4 cell_17629198525383-row-2-vertical-alignment dnd-row">
+<div class="row-fluid ">
+<div class="span3 widget-span widget-type-cell cell_1762920593024-vertical-alignment cell_1762920593024-padding dnd-column" style="" data-widget-type="cell" data-x="0" data-w="3">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-5 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1762920245572" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+
+
+<div class="custom-font-text ">
+  <div id="hs_cos_wrapper_widget_1762920245572_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_rich_text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_rich_text" data-hs-cos-field="text"><p style="font-size: 18px;">Approach</p></div>
+</div></div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-6 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1762920587575" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+
+
+<div class="icon-list" id="widget_1762920587575">
+	
+	
+	
+	
+	
+	
+	
+	<a href="https://muuktest.com/approach/startups">
+		
+		<div class="icon-list__item d-flex align-items-start aos-init" data-aos="none" data-aos-once="false" data-aos-anchor="#widget_1762920587575" data-aos-duration="500" data-aos-delay="300">
+      
+			<div class="icon-list__text">
+				<p>Startups</p>
+			</div>
+		</div>
+		
+	</a>
+	
+	
+	
+	
+	
+	
+	
+	
+	<a href="https://muuktest.com/approach/scaleups">
+		
+		<div class="icon-list__item d-flex align-items-start aos-init" data-aos="none" data-aos-once="false" data-aos-anchor="#widget_1762920587575" data-aos-duration="500" data-aos-delay="400">
+      
+			<div class="icon-list__text">
+				<p>Scaleups</p>
+			</div>
+		</div>
+		
+	</a>
+	
+	
+	
+	
+	
+	
+	
+	
+	<a href="https://muuktest.com/approach/diy-testing-tools">
+		
+		<div class="icon-list__item d-flex align-items-start aos-init" data-aos="none" data-aos-once="false" data-aos-anchor="#widget_1762920587575" data-aos-duration="500" data-aos-delay="500">
+      
+			<div class="icon-list__text">
+				<p>DIY Testing Tools</p>
+			</div>
+		</div>
+		
+	</a>
+	
+	
+	
+	
+	
+	
+	
+	
+	<a href="https://muuktest.com/approach/ai-automation-services">
+		
+		<div class="icon-list__item d-flex align-items-start aos-init" data-aos="none" data-aos-once="false" data-aos-anchor="#widget_1762920587575" data-aos-duration="500" data-aos-delay="600">
+      
+			<div class="icon-list__text">
+				<p>AI Automation Services</p>
+			</div>
+		</div>
+		
+	</a>
+	
+	
+	
+	
+	
+	
+	
+	
+	<a href="https://muuktest.com/approach/traditional-qa-outsourcing">
+		
+		<div class="icon-list__item d-flex align-items-start aos-init" data-aos="none" data-aos-once="false" data-aos-anchor="#widget_1762920587575" data-aos-duration="500" data-aos-delay="700">
+      
+			<div class="icon-list__text">
+				<p>Traditional QA outsourcing</p>
+			</div>
+		</div>
+		
+	</a>
+	
+	
+</div></div>
+
+</div>
+</div>
+</div>
+
+</div>
+<div class="span2 widget-span widget-type-cell cell_1762920771572-padding cell_1762920771572-vertical-alignment dnd-column" style="" data-widget-type="cell" data-x="3" data-w="2">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-7 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_module_1762920771573" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+
+
+<div class="custom-font-text ">
+  <div id="hs_cos_wrapper_module_1762920771573_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_rich_text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_rich_text" data-hs-cos-field="text"><p style="font-size: 18px;">Resources</p></div>
+</div></div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-8 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_module_17629207715732" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+
+
+<div class="icon-list" id="module_17629207715732">
+	
+	
+	
+	
+	
+	
+	
+	<a href="https://muuktest.com/blog">
+		
+		<div class="icon-list__item d-flex align-items-start aos-init" data-aos="none" data-aos-once="false" data-aos-anchor="#module_17629207715732" data-aos-duration="500" data-aos-delay="300">
+      
+			<div class="icon-list__text">
+				<p>Blog</p>
+			</div>
+		</div>
+		
+	</a>
+	
+	
+	
+	
+	
+	
+	
+	
+	<a href="https://muuktest.com/videos">
+		
+		<div class="icon-list__item d-flex align-items-start aos-init" data-aos="none" data-aos-once="false" data-aos-anchor="#module_17629207715732" data-aos-duration="500" data-aos-delay="400">
+      
+			<div class="icon-list__text">
+				<p>Videos</p>
+			</div>
+		</div>
+		
+	</a>
+	
+	
+	
+	
+	
+	
+	
+	
+	<a href="https://muuktest.com/qa-guides">
+		
+		<div class="icon-list__item d-flex align-items-start aos-init" data-aos="none" data-aos-once="false" data-aos-anchor="#module_17629207715732" data-aos-duration="500" data-aos-delay="500">
+      
+			<div class="icon-list__text">
+				<p>QA Guides</p>
+			</div>
+		</div>
+		
+	</a>
+	
+	
+</div></div>
+
+</div>
+</div>
+</div>
+
+</div>
+<div class="span3 widget-span widget-type-cell cell_1762920774603-vertical-alignment cell_1762920774603-padding dnd-column" style="" data-widget-type="cell" data-x="5" data-w="3">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-9 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_module_17629207746034" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+
+
+<div class="custom-font-text ">
+  <div id="hs_cos_wrapper_module_17629207746034_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_rich_text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_rich_text" data-hs-cos-field="text"><p style="font-size: 18px;">Company</p></div>
+</div></div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-10 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_module_17629207746035" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+
+
+<div class="icon-list" id="module_17629207746035">
+	
+	
+	
+	
+	
+	
+	
+	<a href="https://muuktest.com/our-story">
+		
+		<div class="icon-list__item d-flex align-items-start aos-init" data-aos="none" data-aos-once="false" data-aos-anchor="#module_17629207746035" data-aos-duration="500" data-aos-delay="300">
+      
+			<div class="icon-list__text">
+				<p>Our Story</p>
+			</div>
+		</div>
+		
+	</a>
+	
+	
+	
+	
+	
+	
+	
+	
+	<a href="https://muuktest.com/careers">
+		
+		<div class="icon-list__item d-flex align-items-start aos-init" data-aos="none" data-aos-once="false" data-aos-anchor="#module_17629207746035" data-aos-duration="500" data-aos-delay="400">
+      
+			<div class="icon-list__text">
+				<p>Careers</p>
+			</div>
+		</div>
+		
+	</a>
+	
+	
+</div></div>
+
+</div>
+</div>
+</div>
+
+</div>
+<div class="span4 widget-span widget-type-cell cell_1762921204625-vertical-alignment dnd-column" style="" data-widget-type="cell" data-x="8" data-w="4">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-11 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1767899343287" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+
+
+
+
+<div class="button--center button--center-tablet button--center-mobile ">
+  
+  
+  
+  	
+
+  <a href="https://muuktest.com/contact-us" class="button  button--secondary button--large button--icon-right " id="button_widget_1767899343287" rel="">
+
+    <div class="border-gradient">
+    </div>
+
+        
+    <span class="button__text">Let's Talk</span>
+    
+    </a> 
+</div></div>
+
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-12 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_module_1762920250181" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+<div class="custom-spacing"></div>
+
+
+
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-13 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_module_1762920264091" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+<hr></div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-14 cell_17629198525383-row-5-vertical-alignment cell_17629198525383-row-5-padding dnd-row">
+<div class="row-fluid ">
+<div class="span6 widget-span widget-type-cell dnd-column cell_1762920327930-vertical-alignment cell_1762920327930-padding" style="" data-widget-type="cell" data-x="0" data-w="6">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-15 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1762920284299" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+<div class="featured-image aos-init" id="widget_1762920284299" data-aos="none" data-aos-once="false" data-aos-duration="700" data-aos-delay="0">
+	
+	
+	<div class="">
+		
+			
+			<div class="featured-image__image">
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+        
+<picture>
+    
+    
+    
+    
+    
+
+    <source media="(min-width: 1600px)" data-saved-srcset-removed="https://6035238.fs1.hubspotusercontent-na1.net/hubfs/6035238/website/logos/Muuk_Test.svg">
+    
+    
+    
+    
+    
+
+    <source media="(min-width: 960px)" data-saved-srcset-removed="https://6035238.fs1.hubspotusercontent-na1.net/hubfs/6035238/website/logos/Muuk_Test.svg">
+    
+    
+    
+    
+    
+
+    <source media="(min-width: 480px)" data-saved-srcset-removed="https://6035238.fs1.hubspotusercontent-na1.net/hubfs/6035238/website/logos/Muuk_Test.svg">
+    
+    
+    
+    
+    
+
+    <source media="(min-width: 320px)" data-saved-srcset-removed="https://6035238.fs1.hubspotusercontent-na1.net/hubfs/6035238/website/logos/Muuk_Test.svg">
+    
+
+    <img class="aos-init" alt="Muuk_Test" title="Muuk_Test" max-width="100%" loading="lazy" data-aos="none" data-aos-once="false" data-aos-duration="700" data-aos-delay="0" data-saved-src-removed="https://muuktest.com/hubfs/website/logos/Muuk_Test.svg">
+</picture>
+      </div>
+      
+			
+			
+	</div>
+</div></div>
+
+</div>
+</div>
+</div>
+
+</div>
+<div class="span6 widget-span widget-type-cell cell_17629203279303-vertical-alignment dnd-column" style="" data-widget-type="cell" data-x="6" data-w="6">
+
+<div class="row-fluid-wrapper row-depth-1 row-number-16 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1762920327628" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+
+
+<div class="custom-font-text ">
+  <div id="hs_cos_wrapper_widget_1762920327628_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_inline_rich_text" style="" data-hs-cos-general-type="widget" data-hs-cos-type="inline_rich_text" data-hs-cos-field="text"><p>© 2026 Muuk Test. All rights reserved.</p></div>
+</div></div>
+
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-17 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_module_1768575339594" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+
+
+
+
+
+
+
+<hr></div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-18 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_module_1768575378256" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module">
+<div class="custom-spacing"></div>
+
+
+
+</div>
+
+</div>
+</div>
+</div>
+
+<div class="row-fluid-wrapper row-depth-1 row-number-19 dnd-row">
+<div class="row-fluid ">
+<div class="span12 widget-span widget-type-custom_widget dnd-module" style="" data-widget-type="custom_widget" data-x="0" data-w="12">
+<div id="hs_cos_wrapper_widget_1768575226086" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_module widget-type-simple_menu" style="" data-hs-cos-general-type="widget" data-hs-cos-type="module"><span id="hs_cos_wrapper_widget_1768575226086_" class="hs_cos_wrapper hs_cos_wrapper_widget hs_cos_wrapper_type_simple_menu" style="" data-hs-cos-general-type="widget" data-hs-cos-type="simple_menu"><div id="hs_menu_wrapper_widget_1768575226086_" class="hs-menu-wrapper active-branch flyouts hs-menu-flow-horizontal" role="navigation" data-sitemap-name="" data-menu-id="" aria-label="Navigation Menu">
+ <ul role="menu">
+  <li class="hs-menu-item hs-menu-depth-1" role="none"><a href="https://muuktest.com/terms-and-conditions" role="menuitem" target="_self">Terms and Conditions</a></li>
+  <li class="hs-menu-item hs-menu-depth-1" role="none"><a href="https://muuktest.com/terms-of-use" role="menuitem" target="_self">Terms of Use</a></li>
+  <li class="hs-menu-item hs-menu-depth-1" role="none"><a href="https://muuktest.com/privacy-policy" role="menuitem" target="_self">Privacy Policy</a></li>
+  <li class="hs-menu-item hs-menu-depth-1" role="none"><a href="https://muuktest.com/cookie-policy" role="menuitem" target="_self">Cookie Policy</a></li>
+ </ul>
+</div></span></div>
+
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+</div></div>
+              
+               
+            
+          
+      
+         
+      
+    </div>     
+    
+    
+      
+    
+    
+    
+    
+    
+    
+    
+
+
+
+
+
+      
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<div id="fb-root" class=" fb_reset"><div style="position: absolute; top: -10000px; width: 0px; height: 0px;"><div></div></div></div>
+   
+ 
+
+
+  
+
+<div class="go2933276541 go2369186930" id="hs-web-interactives-top-anchor"><div id="hs-interactives-modal-overlay" class="go1632949049"></div></div>
+<div class="go2933276541 go1348078617" id="hs-web-interactives-bottom-anchor"></div>
+<div id="hs-web-interactives-floating-container">
+  <div id="hs-web-interactives-floating-top-left-anchor" class="go2417249464 go613305155">
+  </div>
+  <div id="hs-web-interactives-floating-top-right-anchor" class="go2417249464 go471583506">
+  </div>
+  <div id="hs-web-interactives-floating-bottom-left-anchor" class="go2417249464 go3921366393">
+  </div>
+  <div id="hs-web-interactives-floating-bottom-right-anchor" class="go2417249464 go3967842156">
+  </div>
+</div>
+<div id="hs-banner-parent" style="--hs-banner-color:#000000;--hs-banner-text-color:#FFFFFF;--hs-banner-settings-text-color:#0ABDED;--hs-banner-width:43em;--hs-banner-padding:1em;--hs-banner-corners:12px;--hs-banner-button-corners:0.5em;--hs-banner-accept-color:#FFFFFF;--hs-banner-accept-text-color:#000000;--hs-banner-accept-border-color:#0ABDED;--hs-banner-decline-color:#000000;--hs-banner-decline-text-color:#ffffff;--hs-banner-decline-border-color:#0ABDED;--hs-banner-close-button-display:flex;--hs-banner-inset:auto 0 32px 0;--hs-banner-translate-y:0;--hs-banner-modal-color:#fafbff;--hs-banner-modal-text-color:#15295a;--hs-banner-modal-padding:2em;--hs-banner-modal-width:50em;--hs-banner-modal-corners:12px;--hs-banner-modal-button-corners:3em;--hs-banner-modal-accept-color:#425b76;--hs-banner-modal-accept-text-color:#fafbff;--hs-banner-modal-accept-border-color:#425b76;--hs-banner-modal-decline-color:#425b76;--hs-banner-modal-decline-text-color:#fafbff;--hs-banner-modal-decline-border-color:#425b76;--hs-banner-modal-save-color:#fafbff;--hs-banner-modal-save-text-color:#425b76;--hs-banner-modal-save-border-color:#425b76;--hs-banner-modal-category-corners:12px;--hs-banner-modal-cateogry-color:#ffffff;--hs-banner-modal-category-text-color:#15295a;--hs-banner-modal-toggle-on-color:#425b76;--hs-banner-modal-toggle-off-color:#f1f1f1;--hs-banner-font-family:Montserrat;--hs-banner-font-size:14px"><div id="hs-eu-cookie-confirmation" class="hs-banner-optimization-animation" data-nosnippet="true" role="dialog" aria-describedby="hs-eu-policy-wording" aria-label="Cookie banner" tabindex="-1"><div id="hs-eu-cookie-confirmation-inner"><div id="hs-eu-header-container"><button id="hs-eu-close-button" class="hs-close-button" aria-label="Dismiss cookie banner" tabindex="0"><svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" x="0px" y="0px" viewBox="0 0 32 32"></svg></button></div><div id="hs-eu-policy-wording"><div><p>We use cookies and similar technologies to improve your experience and our website, and to analyze our traffic. Use of our website and any of our services represents your consent to the use of these technologies and acceptance of our &nbsp;<a href="https://muuktest.com/terms-of-use" title="Terms of Service" target="_blank" rel="noopener"><span>Terms of Service</span></a> and <a href="https://muuktest.com/privacy-policy" title="Privacy Policy" target="_blank" rel="noopener"><span>Privacy Policy</span></a></p></div></div><div id="hs-eu-cookie-confirmation-buttons-area"><div id="hs-eu-confirmation-button-group"><button id="hs-eu-cookie-settings-button" aria-label="Manage Preferences" tabindex="0">Manage Preferences</button><div id="hs-eu-opt-in-buttons"><button id="hs-eu-confirmation-button" aria-label="Accept" tabindex="0">Accept</button><button id="hs-eu-decline-button" aria-label="Decline" tabindex="0">Decline</button></div></div></div></div></div></div>
+</body></html>
