@@ -560,7 +560,7 @@ bbb4aa05a3f8a1c9d1d7372f0e61f909ad995c11e507e2b010ab66af55746835  src/test/java/
 #lines e4994cc6e3748d811962e3b0f2238eb11990164fe3b08d6408e5de8d1607533abe6e6df568f0e5526333e3b087184065d10be3b0  src/test/java/com/muuktest/tests/framework/Story.java
 5d3b7198b82876171ee224e1dcbec8127474aaa0935cf58b2c9faa3598f5289c  src/test/java/com/muuktest/tests/framework/StoryTest.java
 #lines f0249dd08d811962e3b04df4892047d1!4e27!3289e3b08d6426829109df983be1533a30b74925e3b0e3c486eab8c1ffab6cb3c98b2a4428d8e3b0!b761!ab16d10be3b0  src/test/java/com/muuktest/tests/framework/StoryTest.java
-178f58c7af31c8e6aba083717eb391b1a29c68243c11e0c2cbcbfe57592d3c9b  src/test/java/com/muuktest/tests/framework/SuiteRules.java
+76136ca171e250e3dd5c143ce05cc617c7128bd5203c3787bd57d0a16be8ebb6  src/test/java/com/muuktest/tests/framework/SuiteRules.java
 9d21fb992f1e120f318080e7068dda6137067215639f865c678c6da2665b5cf8  src/test/java/com/muuktest/tests/framework/SuiteRulesTest.java
 6a5f4e5ca460fb9809fb3bf266352cb564ed05fe113a5dc094140836b03cbd45  src/test/java/com/muuktest/tests/framework/package-info.java
 #lines 583c9dd08d818d643dc5b2c274a9fe7d81cb4430ee3b533a1962e3b0!0559!efa5e3b0  src/test/java/com/muuktest/tests/framework/package-info.java

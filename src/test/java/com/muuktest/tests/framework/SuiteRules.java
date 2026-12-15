@@ -1757,14 +1757,15 @@ public final class SuiteRules {
             if (start > 0 && body.charAt(start - 1) == '.'
                     && !(start >= 5 && body.startsWith("this.", start - 5)
                     && (start == 5 || !Character.isJavaIdentifierPart(body.charAt(start - 6))))) continue;
-            String helper = declaredBody(code, body.substring(start, i));
-            if (helper != null && checks(code, helper, depth + 1)) return true;
+            for (String helper : declaredBodies(code, body.substring(start, i))) if (
+                    checks(code, helper, depth + 1)) return true;
         }
         return false;
     }
 
-    /** Returns the body of the method with this name that the class declares, or null. */
-    private static String declaredBody(String code, String name) {
+    /** Returns the body of each method with this name in the class. */
+    private static List<String> declaredBodies(String code, String name) {
+        List<String> bodies = new ArrayList<>();
         for (int at = code.indexOf(" " + name + "("); at >= 0; at = code.indexOf(" " + name + "(", at + 1)) {
             int before = at;
             while (before > 0 && Character.isWhitespace(code.charAt(before - 1))) before--;
@@ -1772,9 +1773,9 @@ public final class SuiteRules {
                     || !(Character.isJavaIdentifierPart(code.charAt(before - 1)) || code.charAt(before - 1) == '>'
                     || code.charAt(before - 1) == ']')) continue;
             String body = bodyAfter(code, at + name.length() + 1);
-            if (body != null) return body;
+            if (body != null) bodies.add(body);
         }
-        return null;
+        return bodies;
     }
 
     /**

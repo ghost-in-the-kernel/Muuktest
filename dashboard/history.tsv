@@ -1,0 +1,4 @@
+# The suite's runs, a line each, oldest first; dashboard.html is made from it. kind: tests (a load run: load). selection: which tests ran.
+when	kind	id	result	passed	failed	skipped	page	note	selection
+2026-12-15 01:06:39	tests	2026-12-15_010639	failed	178	1	0	dashboard/reports/2026-12-15_010639.html		all tests
+2026-12-15 02:33:05	tests	2026-12-15_023305	failed	178	1	0	dashboard/reports/2026-12-15_023305.html		all tests

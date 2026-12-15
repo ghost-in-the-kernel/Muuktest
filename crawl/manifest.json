@@ -6,12 +6,12 @@
     "models": "none"
   },
   "build": {
-    "commit": "5723cf8240d11d9f8245e4b2f77b4ec92dcfde91",
+    "commit": "d3352daa7f8f566366b0520cc293819445b13450",
     "branch": "main"
   },
   "framework": "playwright",
-  "generatedAt": "2026-12-15T00:50:27.708Z",
-  "command": "suite-builder build https://muuktest.com/",
+  "generatedAt": "2026-12-15T02:17:37.597Z",
+  "command": "suite-builder build muuktest-com-tests",
   "templates": "crawl/muuktest.com.templates.json",
   "crawl": "crawl/muuktest.com.crawl.json",
   "crawlFileSaved": "2026-12-15T00:50:24.930Z",
